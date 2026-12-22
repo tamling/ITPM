@@ -22,3 +22,8 @@ p > img {
   border-radius: 4px;
   padding: 0.6rem;
 }
+
+// Phones: a table wider than the screen scrolls on its own, not the page.
+@media (max-width: 576px) {
+  main .table { display: block; overflow-x: auto; }
+}

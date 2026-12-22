@@ -13,3 +13,8 @@ $web-font-path: false;
   overflow-wrap: normal;
   word-break: normal;
 }
+
+// Phones: a table wider than the screen scrolls on its own, not the page.
+@media (max-width: 576px) {
+  main .table { display: block; overflow-x: auto; }
+}
