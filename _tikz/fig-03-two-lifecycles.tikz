@@ -1,0 +1,19 @@
+% BU5300_Lecture3_v1.9.tex: Project lifecycle and development lifecycle
+\begin{tikzpicture}[font=\scriptsize]
+    % project lifecycle as a time line with four phases
+    \draw[kgrey,thick,-{Stealth[length=2mm]}] (0,0) -- (11.4,0) node[right,ktiny]{time};
+    \foreach \x in {0,11.0}{\draw[kgrey,thick] (\x,-0.12) -- (\x,0.12);}
+    \foreach \x in {2.2,4.4,9.0}{\node[diamond,fill=ink,inner sep=1.7pt] at (\x,0) {};}
+    \foreach \a/\b/\t in {0/2.2/Initiation,2.2/4.4/Planning,4.4/9.0/Execution,9.0/11.0/Closeout}{
+      \node[klab,font=\scriptsize\bfseries,above=1pt] at ({(\a+\b)/2},1.0) {\t};}
+    \node[ktiny,anchor=west] at (0,1.6) {Project lifecycle: Phases, gates (diamonds), project products (dots)};
+    % development lifecycle inside execution, with iterations
+    \fill[kristiania!15] (4.5,0.25) rectangle (8.9,0.95);
+    \node[ktiny,text=kristiania,font=\tiny\bfseries] at (6.7,0.8) {development lifecycle};
+    \foreach \x in {5.2,6.2,7.2,8.2}{\draw[kristiania,thick,-{Stealth[length=1.4mm]}] (\x+0.22,0.47) arc (0:330:0.2);}
+    % project-level products as events
+    \foreach \x/\t in {1.1/business case,3.3/plan,9.6/hand-over,10.5/lessons learned}{
+      \node[kdot=6pt] at (\x,0) {};}
+    \foreach \x/\t in {1.1/business case,3.3/plan,9.6/hand-over}{\node[ktiny,below=4pt] at (\x,0) {\t};}
+    \node[ktiny,below=12pt] at (10.5,0) {lessons learned};
+  \end{tikzpicture}

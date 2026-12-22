@@ -1,0 +1,11 @@
+% BU5300_Lecture3_v1.9.tex: The Unified Process
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \a/\b/\n/\c/\t/\f in {0/1.8/1/kristiania!25/Inception/{Scope and\\business case},1.8/4.6/2/kristiania!40/Elaboration/{Architecture and\\the main risks},4.6/9.4/4/kristiania!60/Construction/{Building the system\\in iterations},9.4/11.2/2/kristiania!40/Transition/{Deployment\\to users}}{
+      \fill[\c] (\a,0) rectangle (\b,0.55);
+      \pgfmathsetmacro{\w}{(\b-\a)/\n}
+      \ifnum\n>1 \foreach \k in {2,...,\n}{\draw[white,thick] ({\a+(\k-1)*\w},0) -- ({\a+(\k-1)*\w},0.55);}\fi
+      \node[klab,font=\scriptsize\bfseries,above=2pt] at ({(\a+\b)/2},0.55) {\t};
+      \node[ktiny,below=2pt,text=ink] at ({(\a+\b)/2},0) {\f};}
+    \foreach \b in {1.8,4.6,9.4,11.2}{\node[diamond,fill=ink,inner sep=1.6pt] at (\b,0.275) {};}
+    \draw[kgrey,->] (0,-0.75) -- (11.6,-0.75) node[right,ktiny]{time};
+  \end{tikzpicture}

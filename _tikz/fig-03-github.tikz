@@ -1,0 +1,21 @@
+% BU5300_Lecture3_v1.9.tex: In the tool: The lifecycle in GitHub
+\begin{tikzpicture}[font=\scriptsize]
+    % main branch
+    \draw[kgrey,very thick] (0,0) -- (11.0,0);
+    \node[ktiny,anchor=east] at (-0.1,0) {main};
+    \foreach \x in {0.3,7.4,10.2}{\node[kdot=7pt] at (\x,0) {};}
+    % feature branch with commits
+    \draw[kristiania,very thick] (1.4,0) .. controls (1.9,0) and (1.9,0.62) .. (2.5,0.62) -- (6.0,0.62) .. controls (6.7,0.62) and (6.8,0) .. (7.4,0);
+    \foreach \x in {2.9,3.9,4.9}{\node[kring=7pt] at (\x,0.62) {};}
+    \node[ktiny,anchor=south] at (3.9,0.72) {branch: Commits};
+    % issue
+    \kdoc{0.15,0.3}{0.75}
+    \node[klab,font=\tiny,anchor=west] at (0.55,0.6) {issue \#12};
+    % pull request with checks and review
+    \node[pill,font=\tiny,anchor=south west] (pr) at (5.5,0.85) {pull request "Closes \#12": Checks \kcheck\enspace Review \kcheck};
+    \draw[kristiania,thin] (5.8,0.85) -- (5.8,0.62);
+    % release
+    \node[chip,font=\tiny,anchor=south] at (10.2,0.2) {release v0.2\\[-1pt]tag and notes};
+    % lifecycle stages
+    \foreach \x/\t in {0.7/requirement,3.9/build,5.8/test and review,7.4/merge,10.2/delivery}{\node[ktiny,anchor=north] at (\x,-0.12) {\t};}
+  \end{tikzpicture}

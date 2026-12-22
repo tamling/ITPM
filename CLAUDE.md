@@ -5,7 +5,7 @@
 >   §4.2 ("wording preserved exactly") therefore cannot apply: The chapters
 >   are connected text written from the slides and notes. Nothing is added
 >   that the deck does not support; page numbers are kept.
-> - Work goes chapter by chapter (§1). Chapters 1 and 2 are drafted and wait
+> - Work goes chapter by chapter (§1). Chapters 1 to 3 are drafted and wait
 >   for review; no further chapter without an explicit release.
 > - `legacy/` does not exist: This repo is public and the decks carry
 >   internal notes. Never commit a deck or quote internal notes.

@@ -7,3 +7,4 @@ by name or handle.
 
 - Set up the book; Chapter 1 drafted from Lecture 1 (v1.10).
 - Chapter 2 drafted from Lecture 2 (v1.8).
+- Chapter 3 drafted from Lecture 3 (v1.9).

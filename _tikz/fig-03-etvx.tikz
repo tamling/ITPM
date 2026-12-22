@@ -1,0 +1,21 @@
+% BU5300_Lecture3_v1.9.tex: Entry and exit criteria: The ETVX pattern
+\begin{tikzpicture}[font=\scriptsize,
+      gate/.style={circle,fill=kristiania,text=white,font=\tiny\bfseries,minimum size=1.1cm,inner sep=0pt}]
+    % entry gate
+    \draw[kgrey,fill=gray!10,rounded corners=3pt] (-0.22,-0.48) rectangle (0.22,0.48);
+    \fill[gray!35] (0,0.27) circle (0.11); \fill[gray!35] (0,0) circle (0.11); \fill[riskLow] (0,-0.27) circle (0.11);
+    \node[klab,font=\scriptsize\bfseries,anchor=south] at (0,0.52) {Entry};
+    \node[ktiny,anchor=north] at (0,-0.52) {criteria hold};
+    % task-validation cycle
+    \node[gate] (t) at (2.9,0) {Task};
+    \node[gate] (v) at (5.7,0) {Validation};
+    \draw[carr=32] (t) to node[ktiny,above]{output} (v);
+    \draw[carr=32] (v) to node[ktiny,below]{Fail: Rework} (t);
+    \draw[arr] (0.35,0) -- node[ktiny,above]{start} (t.west);
+    % exit gate
+    \draw[kgrey,fill=gray!10,rounded corners=3pt] (8.38,-0.48) rectangle (8.82,0.48);
+    \fill[gray!35] (8.6,0.27) circle (0.11); \fill[gray!35] (8.6,0) circle (0.11); \fill[riskLow] (8.6,-0.27) circle (0.11);
+    \node[klab,font=\scriptsize\bfseries,anchor=south] at (8.6,0.52) {Exit};
+    \node[ktiny,anchor=north] at (8.6,-0.52) {criteria met};
+    \draw[arr] (v.east) -- node[ktiny,above]{Pass} (8.25,0);
+  \end{tikzpicture}

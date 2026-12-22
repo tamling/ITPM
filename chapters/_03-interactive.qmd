@@ -1,0 +1,212 @@
+::: {#exr-03-families-interactive}
+## Four families, interactive
+
+Sort each model or description to its family. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "p",
+   "label": "Predictive"
+  },
+  {
+   "id": "n",
+   "label": "Incremental"
+  },
+  {
+   "id": "i",
+   "label": "Iterative"
+  },
+  {
+   "id": "a",
+   "label": "Agile"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Waterfall model",
+   "b": "p"
+  },
+  {
+   "t": "V model",
+   "b": "p"
+  },
+  {
+   "t": "One plan, delivered release by release",
+   "b": "n"
+  },
+  {
+   "t": "Spiral model",
+   "b": "i"
+  },
+  {
+   "t": "Unified Process",
+   "b": "i"
+  },
+  {
+   "t": "Scrum",
+   "b": "a"
+  }
+ ],
+ "explain": "Predictive: one delivery, fixed plan. Incremental: fixed plan, several deliveries. Iterative: repeat to improve. Agile: repeat and deliver often.",
+ "ref": "sec-03-lifecycles",
+ "reflabel": "Lifecycles"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-03-criteria-interactive}
+## Evidence for a choice, interactive
+
+Sort each piece of evidence by the approach it favours. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "p",
+   "label": "Favours predictive"
+  },
+  {
+   "id": "a",
+   "label": "Favours agile"
+  }
+ ],
+ "chips": [
+  {
+   "t": "The requirements are laid down in a regulation",
+   "b": "p"
+  },
+  {
+   "t": "The technology has been in use for years",
+   "b": "p"
+  },
+  {
+   "t": "Every step must be documented for the authority",
+   "b": "p"
+  },
+  {
+   "t": "Nobody knows yet which functions users need",
+   "b": "a"
+  },
+  {
+   "t": "Users are willing to test every week",
+   "b": "a"
+  },
+  {
+   "t": "The market changes from month to month",
+   "b": "a"
+  }
+ ],
+ "explain": "Clear requirements, a stable environment and strict documentation duties favour a predictive approach; uncertainty, continuous customer involvement and fast change favour an agile one.",
+ "ref": "sec-03-choosing",
+ "reflabel": "Choosing an approach"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-03-github-interactive}
+## One change in GitHub, interactive
+
+Put the way of one change in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Describe the requirement in an issue",
+  "Build the change on a branch",
+  "Open a pull request",
+  "Pass the review and the automated checks",
+  "Merge into the main version",
+  "Publish a release"
+ ],
+ "explain": "The issue is the requirement, the branch holds the work, and the review and checks act as exit criteria before the merge. The release delivers the change.",
+ "ref": "sec-03-agile-and-devops",
+ "reflabel": "Agile lifecycles and DevOps",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-03-prime-interactive}
+## The PRIME model, interactive
+
+Click the steps of the PRIME model in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Collect the objective and the project documents",
+  "Give the model a clear, unambiguous prompt",
+  "Check facts, tone and fit",
+  "Adjust the prompt or edit the output",
+  "Decide on the final form and its use"
+ ],
+ "explain": "Prepare, relay, inspect, modify, execute. Inspecting and modifying have to find and correct invented content; a person takes the final decision.",
+ "ref": "sec-03-generative-ai",
+ "reflabel": "Building with generative AI",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-03-healthcare-interactive}
+## What changed for the second period, interactive
+
+Select everything the agency did for the second enrolment period of HealthCare.gov. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "Cut about half of the requested items",
+   "ok": true
+  },
+  {
+   "t": "Froze the code and corrected only errors found in testing",
+   "ok": true
+  },
+  {
+   "t": "Used the new application with a part of the users first",
+   "ok": true
+  },
+  {
+   "t": "Had a fallback ready for a system that was late",
+   "ok": true
+  },
+  {
+   "t": "Moved the start date until all requested items were ready",
+   "ok": false
+  },
+  {
+   "t": "Launched without a load test to save time",
+   "ok": false
+  }
+ ],
+ "explain": "The date stayed fixed and the scope gave way. A code freeze, a soft launch and a contingency plan lowered the risk of the release.",
+ "ref": "sec-03-in-practice",
+ "reflabel": "In practice: HealthCare.gov"
+}
+</script>
+</div>
+```
+:::

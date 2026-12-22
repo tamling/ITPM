@@ -1,0 +1,6 @@
+% BU5300_Lecture3_v1.9.tex: The waterfall model
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t [count=\i] in {Requirements,Design,Build,Test,Operation}{
+      \node[flowfill,minimum width=2.1cm,minimum height=0.36cm,inner sep=1pt] (w\i) at ({(\i-1)*2.4},{-(\i-1)*0.46}) {\t};}
+    \foreach \a/\b in {1/2,2/3,3/4,4/5}{\draw[arr] (w\a.east) -| (w\b.north);}
+  \end{tikzpicture}

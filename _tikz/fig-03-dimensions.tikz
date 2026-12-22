@@ -1,0 +1,9 @@
+% BU5300_Lecture3_v1.9.tex: Two dimensions: Change and delivery
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,->] (0,0) -- (7.6,0) node[below left]{frequency of delivery};
+    \draw[kgrey,->] (0,0) -- (0,2.75) node[right]{degree of change};
+    \node[kq=gray!6] at (1.9,0.68) {\textbf{Predictive}\\one delivery, fixed plan\\{\tiny\textcolor{kgrey}{Waterfall, V model}}};
+    \node[kq=gray!6] at (5.5,0.68) {\textbf{Incremental}\\frequent smaller deliveries\\{\tiny\textcolor{kgrey}{Incremental delivery}}};
+    \node[kq=gray!6] at (1.9,1.95) {\textbf{Iterative}\\repeat to improve\\{\tiny\textcolor{kgrey}{Spiral, evolutionary}}\\[-2pt]{\tiny\textcolor{kgrey}{prototyping, Unified Process}}};
+    \node[kq=kristiania,text=white] at (5.5,1.95) {\textbf{Agile}\\iterate and deliver\\{\tiny Scrum, DevOps}};
+  \end{tikzpicture}

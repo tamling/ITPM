@@ -1,0 +1,24 @@
+% BU5300_Lecture3_v1.9.tex: Case: HealthCare.gov launch 2013
+\begin{tikzpicture}[font=\scriptsize]
+    % axis with a break after 2011 (not to scale)
+    \draw[kgrey,thick] (-0.3,0) -- (1.3,0); \draw[kgrey,thick] (1.6,0) -- (12.0,0);
+    \draw[kgrey] (1.25,-0.12) -- (1.37,0.12); \draw[kgrey] (1.53,-0.12) -- (1.65,0.12);
+    % repair period between launch and 1 December
+    \fill[kristiania!25] (7.2,-0.08) rectangle (9.6,0.08);
+    \foreach \x in {0.4,3.1,5.1,9.6,11.5}{\node[kdot=7pt] at (\x,0) {};}
+    \node[kdot=11pt] at (7.2,0) {};
+    % dates
+    \node[ktiny,below=3pt] at (0.4,0) {Sep 2011};
+    \node[ktiny,above=3pt] at (3.1,0) {Apr 2013};
+    \node[ktiny,above=3pt] (d3) at (5.1,0) {26 Sep 2013};
+    \node[font=\tiny\bfseries,text=kristiania,above=4pt] at (7.2,0) {1 Oct 2013};
+    \node[ktiny,below=3pt] at (9.6,0) {1 Dec 2013};
+    \node[ktiny,above=3pt] at (11.5,0) {28 Dec 2013};
+    % events
+    \node[klab,font=\tiny,above=3pt] at (0.4,0) {contracts for the\\[-1pt]marketplace and hub};
+    \node[klab,font=\tiny,below=3pt] at (3.1,0) {requirements phase extended,\\[-1pt]readiness review in Sep 2013};
+    \node[klab,font=\tiny,above=-1pt] at (d3.north) {load test: Capacity far below plan};
+    \node[klab,font=\tiny,below=4pt] at (7.2,0) {\textbf{launch}: 250,000 users at once,\\[-1pt]5 times the expected number};
+    \node[klab,font=\tiny,above=3pt] at (9.6,0) {uptime above 90\,\%\\[-1pt](early Nov: 42\,\%)};
+    \node[klab,font=\tiny,below=3pt] at (11.5,0) {1.2 million\\[-1pt]plan selections};
+  \end{tikzpicture}

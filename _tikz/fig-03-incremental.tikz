@@ -1,0 +1,18 @@
+% BU5300_Lecture3_v1.9.tex: Incremental delivery and the b model
+\begin{tikzpicture}[font=\scriptsize]
+  % one planned system of three parts, delivered release by release
+  \foreach \r/\x in {1/0,2/2.7,3/5.4}{
+    \foreach \k in {1,2,3}{
+      \pgfmathsetmacro{\bx}{\x+(\k-1)*0.68}
+      \ifnum\k>\r \draw[kgrey,dashed,rounded corners=1pt] (\bx,0.25) rectangle (\bx+0.6,0.7);
+      \else \fill[kristiania!55,rounded corners=1pt] (\bx,0.25) rectangle (\bx+0.6,0.7);
+        \foreach \s in {0.15,0.45}{\fill[kristiania!55] (\bx+\s-0.07,0.7) rectangle (\bx+\s+0.07,0.8);}\fi}
+    \node[klab,font=\scriptsize\bfseries] at (\x+0.97,0.05) {release \r};
+    \node[ktiny] at (\x+0.34*\r-0.04,0.93) {in use};}
+  % operation with the enhancement cycle of the b model
+  \draw[kristiania,very thick,-{Stealth[length=2.2mm]}] (9.1,0.45) ++(40:0.55) arc (40:320:0.55);
+  \node[font=\tiny\bfseries,text=ink] at (9.1,0.45) {operation};
+  \node[ktiny] at (9.1,1.2) {b model: Enhancement cycle};
+  \draw[kgrey,->] (0,-0.25) -- (10.3,-0.25) node[right,ktiny]{time};
+  \node[ktiny,anchor=west] at (-0.1,1.2) {Dashed: Planned for a later release};
+\end{tikzpicture}

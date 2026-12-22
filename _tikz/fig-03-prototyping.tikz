@@ -1,0 +1,18 @@
+% BU5300_Lecture3_v1.9.tex: Prototyping
+\begin{tikzpicture}[font=\scriptsize]
+  % throwaway: prototype -> users learn -> requirements; prototype discarded
+  \node[klab,font=\scriptsize\bfseries,anchor=east] at (0.6,0.42) {Throwaway};
+  \kdoc{1.0,0.15}{0.9} \node[ktiny] at (1.2,0.03) {prototype};
+  \draw[arr] (1.6,0.42) -- (2.4,0.42);
+  \kperson{2.85,0.2}{kgrey}{1.0} \kperson{3.27,0.2}{kgrey}{1.0} \node[ktiny] at (3.06,0.03) {users try it};
+  \draw[arr] (3.65,0.42) -- (4.45,0.42);
+  \kdoc{4.7,0.15}{0.9} \node[ktiny] at (4.9,0.03) {requirements};
+  \kdoc{6.6,0.15}{0.9} \node[font=\huge] at (6.8,0.42) {\kcross}; \node[ktiny] at (6.8,0.03) {prototype discarded};
+  % evolutionary: the same artefact grows into the product
+  \node[klab,font=\scriptsize\bfseries,anchor=east] at (0.6,-0.45) {Evolutionary};
+  \kdoc{1.05,-0.75}{0.7} \node[ktiny] at (1.21,-0.87) {v0.1};
+  \draw[arr] (1.6,-0.45) -- (2.4,-0.45);
+  \kdoc{2.82,-0.75}{0.85} \node[ktiny] at (3.01,-0.87) {v0.2};
+  \draw[arr] (3.4,-0.45) -- (4.2,-0.45);
+  \kdoc{4.6,-0.75}{1.05} \node[ktiny] at (4.84,-0.87) {product};
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+% BU5300_Lecture3_v1.9.tex: The V model
+\begin{tikzpicture}[font=\scriptsize,y=0.85cm,
+      leg/.style={kristiania,very thick,postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Stealth[length=2.4mm]}}}}]
+    \draw[leg] (1.05,2.1) -- (4.2,0);
+    \draw[leg] (4.2,0) -- (7.35,2.1);
+    \foreach \y/\l/\r in {2.1/Business need/Acceptance test,1.575/Requirements/System test,1.05/Architecture/Integration test,0.525/Detailed design/Unit test}{
+      \pgfmathsetmacro{\xl}{4.2-1.5*\y} \pgfmathsetmacro{\xr}{4.2+1.5*\y}
+      \draw[kguide,dashed] (\xl+0.15,\y) -- (\xr-0.15,\y);
+      \node[kdot=7pt] at (\xl,\y) {}; \node[kdot=7pt] at (\xr,\y) {};
+      \node[klab,anchor=east] at (\xl-0.2,\y-0.06) {\l};
+      \node[klab,anchor=west] at (\xr+0.2,\y-0.06) {\r};}
+    \node[ktiny,fill=white,inner sep=1pt] at (4.2,2.1) {tests against};
+    \node[circle,fill=kristiania,inner sep=0pt,minimum size=10pt] at (4.2,0) {};
+    \node[klab,font=\scriptsize\bfseries,below=5pt] at (4.2,0) {Build};
+  \end{tikzpicture}

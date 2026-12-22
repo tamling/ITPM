@@ -1,0 +1,10 @@
+% BU5300_Lecture3_v1.9.tex: Working with generative AI: The PRIME model
+\begin{tikzpicture}[font=\scriptsize,node distance=0.45cm]
+    \node[flowfill,minimum width=1.5cm,minimum height=0.5cm] (p) {prepare};
+    \node[flowfill,minimum width=1.5cm,minimum height=0.5cm,right=of p] (r) {relay};
+    \node[flowfill,minimum width=1.5cm,minimum height=0.5cm,right=of r] (i) {inspect};
+    \node[flowfill,minimum width=1.5cm,minimum height=0.5cm,right=of i] (m) {modify};
+    \node[flowdark,minimum width=1.5cm,minimum height=0.5cm,right=of m] (e) {execute};
+    \draw[arr] (p)--(r); \draw[arr] (r)--(i); \draw[arr] (i)--(m); \draw[arr] (m)--(e);
+    \draw[arr] (m.south) -- ++(0,-0.3) -| node[pos=0.25,below,font=\tiny,text=kgrey]{iterate} (r.south);
+  \end{tikzpicture}

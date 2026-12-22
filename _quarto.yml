@@ -20,12 +20,13 @@ annotations: true
 book:
   title: "BU5300 — Course Script"
   # One chapter per lecture (Spring 2027, eleven lectures). Chapters are
-  # added one at a time after review; so far: Chapters 1-2.
+  # added one at a time after review; so far: Chapters 1-3.
   chapters:
     - index.qmd
     - how-to-use.qmd
     - chapters/01-projects-and-business-strategy.qmd
     - chapters/02-business-case-and-organisation.qmd
+    - chapters/03-development-lifecycles.qmd
   appendices:
     - appendix/how-to-annotate.qmd
 format:

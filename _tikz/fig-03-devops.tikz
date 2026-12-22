@@ -1,0 +1,10 @@
+% BU5300_Lecture3_v1.9.tex: DevOps and continuous delivery
+\begin{tikzpicture}[font=\scriptsize,node distance=0.45cm]
+  \node[flowfill,minimum width=1.3cm,minimum height=0.5cm] (c) {commit};
+  \node[flowfill,minimum width=1.3cm,minimum height=0.5cm,right=of c] (b) {build};
+  \node[flowfill,minimum width=1.3cm,minimum height=0.5cm,right=of b] (t) {test};
+  \node[flowdark,minimum width=1.3cm,minimum height=0.5cm,right=of t] (d) {deploy};
+  \node[flowfill,minimum width=1.3cm,minimum height=0.5cm,right=of d] (m) {monitor};
+  \foreach \u/\v in {c/b,b/t,t/d,d/m}{\draw[arr] (\u)--(\v);}
+  \draw[arr] (m.south) -- ++(0,-0.3) -| node[pos=0.25,below,font=\tiny,text=kgrey]{feedback} (c.south);
+\end{tikzpicture}

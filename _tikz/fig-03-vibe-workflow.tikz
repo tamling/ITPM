@@ -1,0 +1,9 @@
+% BU5300_Lecture3_v1.9.tex: Vibe coding: Workflow and evidence
+\begin{tikzpicture}[font=\scriptsize]
+  \node[klab,font=\scriptsize\bfseries,text=kristiania] at (0,-0.17) {conversation\\[-2pt]{\tiny\mdseries\textcolor{kgrey}{with the model}}};
+  \foreach \a/\t/\an [count=\i] in {120/formulate the goal/south east,60/prompt/south west,0/review the change/west,-60/accept or reject/north west,-120/test/north east,180/refine or code manually/east}{
+    \node[kdot=7pt] (v\i) at ({2.0*cos(\a)},{0.42*sin(\a)}) {};
+    \node[klab,anchor=\an] at ({2.12*cos(\a)},{0.47*sin(\a)}) {\t};}
+  \foreach \i/\j in {1/2,2/3,3/4,4/5,5/6}{\draw[carr=18,shorten >=3pt,shorten <=3pt] (v\i) to (v\j);}
+  \draw[carr=0,shorten >=3pt,shorten <=3pt] (v6) to (v2);
+\end{tikzpicture}

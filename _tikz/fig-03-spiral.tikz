@@ -1,0 +1,10 @@
+% BU5300_Lecture3_v1.9.tex: The spiral model
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kguide] (-2.0,0) -- (2.0,0); \draw[kguide] (0,-1.1) -- (0,1.1);
+    \draw[kristiania,very thick,-{Stealth[length=2.4mm]},yscale=0.6] plot[domain=0:900,samples=220,smooth] ({(0.08+0.00185*\x)*cos(180-\x)},{(0.08+0.00185*\x)*sin(180-\x)});
+    \node[klab,anchor=east] at (-2.1,0.62) {\textbf{1}\enspace Objectives, alternatives,\\constraints};
+    \node[klab,anchor=west] at (2.1,0.62) {\textbf{2}\enspace Risk analysis,\\prototypes};
+    \node[klab,anchor=west] at (2.1,-0.62) {\textbf{3}\enspace Develop and verify\\the next-level product};
+    \node[klab,anchor=east] at (-2.1,-0.62) {\textbf{4}\enspace Plan the\\next round};
+    \node[ktiny,anchor=west] at (2.1,0) {each round larger};
+  \end{tikzpicture}

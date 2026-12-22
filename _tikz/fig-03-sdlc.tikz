@@ -1,0 +1,8 @@
+% BU5300_Lecture3_v1.9.tex: What a development lifecycle is
+\begin{tikzpicture}[font=\scriptsize,node distance=0.55cm]
+  \node[flowfill,minimum width=1.7cm,minimum height=0.5cm] (a) {requirements};
+  \node[flowfill,minimum width=1.7cm,minimum height=0.5cm,right=of a] (b) {design};
+  \node[flowfill,minimum width=1.7cm,minimum height=0.5cm,right=of b] (c) {build, test};
+  \node[flowdark,minimum width=1.7cm,minimum height=0.5cm,right=of c] (d) {hand-over};
+  \foreach \u/\v in {a/b,b/c,c/d}{\draw[arr] (\u)--(\v); \node[pill,font=\tiny,inner sep=1.5pt] at ($(\u.east)!0.5!(\v.west)+(0,0.45)$) {review};}
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+<!-- Answer key - source-only. answers/ is excluded from every render (see _quarto.yml), so this never appears on the site. DRAFT for review by the lecturer. -->
+
+# Chapter 3 - answer key {.unnumbered}
+
+1. **Two lifecycles - c.** The development lifecycle sits inside the project lifecycle, and the two can follow different approaches. (a) confuses the levels; (b) is wrong because sprints repeat the cycle and deliver each time; (d) is wrong, the phases and gates are the project lifecycle. (*Lifecycles*)
+
+2. **The matching test - b.** The system test checks the system against the requirements. The unit test (a) checks against the detailed design, the integration test (c) against the architecture and the acceptance test (d) against the business need. (*Predictive lifecycles*)
+
+3. **Incremental or iterative? - d.** One plan, delivered in usable parts. (a) describes iterative work, (b) throwaway prototyping, (c) a single delivery as in the waterfall model. (*Predictive lifecycles*)
+
+4. **A usable exit criterion - a.** It can be checked by somebody else, with yes or no. (b) is an opinion, (c) is a progress report, (d) would at most show that the activity has started. (*Lifecycles*)
+
+5. **In defence of Royce.** Royce described the sequence of stages, but he called it risky and wrote that it invites failure, because testing comes last. He proposed remedies such as a pilot run and the involvement of the customer. The word "waterfall" does not appear in his paper.
+
+6. **A hundred times.** *Number* (one of): It is a rule of thumb, not a proven law, and no sample is reported; "often" is not "always"; for small, non-critical systems the factor is closer to 5, and the group's web app is one. *Conclusion*: That late defects are expensive speaks for finding them early, not for writing everything down first. A wrong requirement can be found early with a prototype or a first increment; finishing all requirements before building delays the moment at which users see something.
+
+7. **Choose and justify.** (A) A predictive lifecycle, for example the V model: Requirements clear and stable (law), strict documentation duties, one complete delivery on the switch-over day; the V model also plans the tests together with the requirements. Good answers see the risk of the single switch-over and suggest prototypes for the interface, early integration tests or a parallel run. (B) An agile lifecycle: Requirements unknown, customer involved continuously, frequent increments possible, few formal constraints. Evolutionary prototyping is acceptable. A hybrid can be accepted for both if the answer says which part is handled in which way and names at least three criteria.
+
+8. **Was agile to blame?** The agile approach was new to the agency, which is a real risk. But the audits describe other problems: Requirements still open when the contracts were awarded, parts that arrived too late for an end-to-end test, a load test five days before the launch, no formal discussion of a delay, and a launch for everybody at once. The iterations did not lead to early integration, testing or release, so the main advantage of an agile approach was missing. A strong answer adds that the second period kept the fixed date but cut the scope, froze the code and started with a soft launch.

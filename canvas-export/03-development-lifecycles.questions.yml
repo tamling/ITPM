@@ -1,0 +1,82 @@
+# Questions file for chapters/03-development-lifecycles.qmd.
+# Content matches the chapter's Self-check section and the answer key in
+# answers/ (same numbering). DRAFT for review by the lecturer.
+quiz_title: "Chapter 03 - Self-check"
+chapter: 03-development-lifecycles
+
+questions:
+  - id: q1
+    type: mcq
+    section: sec-03-lifecycles
+    difficulty: basic
+    text: "A bank runs all projects through phases and gates. One team in such a project develops in two-week sprints. What is the best description?"
+    options:
+      - "A contradiction, because a project with gates cannot be agile"
+      - "A predictive development lifecycle with short stages"
+      - "An agile development lifecycle inside a project lifecycle with gates"
+      - "A project without a project lifecycle"
+    correct: 3
+
+  - id: q2
+    type: mcq
+    section: sec-03-predictive
+    difficulty: basic
+    text: "In the V model, which test checks the system against the requirements?"
+    options:
+      - "Unit test"
+      - "System test"
+      - "Integration test"
+      - "Acceptance test"
+    correct: 2
+
+  - id: q3
+    type: mcq
+    section: sec-03-predictive
+    difficulty: basic
+    text: "Which description fits incremental delivery?"
+    options:
+      - "The team builds a rough version of the whole system and improves it in every round"
+      - "The team builds a prototype and throws it away"
+      - "The team delivers everything on the last day"
+      - "The team plans the whole system, delivers the booking function in March and the payment function in June"
+    correct: 4
+
+  - id: q4
+    type: mcq
+    section: sec-03-lifecycles
+    difficulty: basic
+    text: "Which of these is the best exit criterion for the activity \"add a search function\"?"
+    options:
+      - "The acceptance tests for the search pass, and the version is saved in the repository"
+      - "The developer thinks that the search is good"
+      - "The search is nearly finished"
+      - "The work on the search has begun"
+    correct: 1
+
+  - id: q5
+    type: applied
+    section: sec-03-predictive
+    difficulty: basic
+    text: "A fellow student writes: \"Royce (1970) invented the waterfall model and recommended it for large projects.\" Correct the sentence in two or three sentences."
+    sample_answer: "Royce described the sequence but called it risky and wrote that it invites failure, because testing comes last. He proposed remedies such as a pilot run and the involvement of the customer. The word waterfall does not appear in the paper."
+
+  - id: q6
+    type: applied
+    section: sec-03-iterative
+    difficulty: applied
+    text: "A consultant tells your group: \"It is proven that a bug costs 100 times as much after delivery. So you must finish all requirements before you start building.\" Name one problem with the number and one problem with the conclusion."
+    sample_answer: "Number: A rule of thumb without a reported sample; for small, non-critical systems the factor is closer to 5. Conclusion: Expensive late defects speak for finding them early, for example with a prototype or a first increment, not for writing everything down first."
+
+  - id: q7
+    type: applied
+    section: sec-03-choosing
+    difficulty: applied
+    text: "Choose a lifecycle for each project and justify it with at least three criteria from the chapter. (A) A public agency replaces the system that calculates pensions. The rules are laid down in law, every step must be documented, and the old system is switched off on one day. (B) A start-up builds an app that helps newcomers find their way in a new country. Nobody knows yet which functions they need, and a group of them is willing to test every week."
+    sample_answer: "A: Predictive, for example the V model - clear and stable requirements, documentation duties, one complete delivery. B: Agile - unclear requirements, continuous customer involvement, frequent increments. A hybrid is acceptable if the answer says which part is handled how."
+
+  - id: q8
+    type: applied
+    section: sec-03-in-practice
+    difficulty: applied
+    text: "A commentator writes: \"HealthCare.gov failed because the agency used an agile method.\" Use the case to judge this statement. What would you say instead?"
+    sample_answer: "The approach was new to the agency, which is a risk. But the requirements were open at contract award, parts arrived too late for an end-to-end test, the load test came five days before launch, no delay was formally discussed, and everybody was let in at once. It was built in iterations but integrated, tested and released in one go."

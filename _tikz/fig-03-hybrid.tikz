@@ -1,0 +1,12 @@
+% BU5300_Lecture3_v1.9.tex: Hybrid approaches
+\begin{tikzpicture}[font=\scriptsize]
+  % degree of agility per discipline: three reported classes (qualitative)
+  \draw[kgrey,-{Stealth[length=2mm]}] (0,0) -- (10.2,0) node[right,ktiny]{fully agile};
+  \node[ktiny,anchor=east] at (-0.1,0) {fully traditional};
+  \foreach \x/\t in {1.4/leans traditional,5.1/balanced,8.8/leans agile}{
+    \node[kdot=6pt] at (\x,0) {};
+    \node[ktiny,below=3pt] at (\x,0) {\t};}
+  \node[klab,above=3pt] at (1.4,0) {risk management};
+  \node[klab,above=3pt] at (5.1,0) {quality management,\\[-1pt]configuration management,\\[-1pt]transition and operation};
+  \node[klab,above=3pt] at (8.8,0) {implementation and\\[-1pt]most other disciplines};
+\end{tikzpicture}

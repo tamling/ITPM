@@ -1,0 +1,11 @@
+% BU5300_Lecture3_v1.9.tex: The staged model of the software lifecycle
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,->] (-0.35,0) -- (11.3,0) node[right,ktiny]{time};
+    \draw[kgrey,->] (-0.35,0) -- (-0.35,1.45);
+    \node[ktiny,rotate=90,anchor=south,align=center] at (-0.57,0.62) {changes possible\\(schematic)};
+    \foreach \x/\w/\h/\c/\t in {0.1/2.1/0.95/kristiania!60/initial development,2.25/2.1/0.95/kristiania!60/evolution,4.4/2.1/0.55/kristiania!42/servicing,6.55/2.1/0.25/kristiania!26/phase-out,8.7/2.1/0.08/kristiania!14/close-down}{
+      \fill[\c] (\x,0) rectangle (\x+\w,\h);
+      \node[klab,above=1pt] at (\x+\w/2,\h) {\t};}
+    \draw[decorate,decoration={brace,mirror,amplitude=3pt},kgrey] (0.1,-0.08) -- (2.2,-0.08) node[midway,below=3pt,ktiny]{development project};
+    \draw[decorate,decoration={brace,mirror,amplitude=3pt},kgrey] (2.25,-0.08) -- (8.65,-0.08) node[midway,below=3pt,ktiny]{life in operation};
+  \end{tikzpicture}

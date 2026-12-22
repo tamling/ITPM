@@ -1,0 +1,13 @@
+% BU5300_Lecture3_v1.9.tex: Scrum in brief
+\begin{tikzpicture}[font=\scriptsize]
+  \node[klab,font=\scriptsize\bfseries,text=kristiania] at (0,0) {sprint\\[-2pt]{\tiny\mdseries\textcolor{kgrey}{one month or less}}};
+  \foreach \a/\t/\an [count=\i] in {90/sprint planning/south,0/daily scrum (every day)/west,-90/sprint review/north,180/retrospective/east}{
+    \node[kdot=8pt] (s\i) at ({1.25*cos(\a)},{0.62*sin(\a)}) {};
+    \node[klab,anchor=\an] at ({1.4*cos(\a)},{0.7*sin(\a)}) {\t};}
+  \foreach \i/\j in {1/2,2/3,3/4,4/1}{\draw[carr=24,shorten >=3pt,shorten <=3pt] (s\i) to (s\j);}
+  % artefacts
+  \kdoc{-3.0,0.45}{0.7} \node[ktiny,anchor=east] at (-3.05,0.66) {product backlog};
+  \draw[arr] (-2.6,0.7) to[bend left=8] (-0.2,0.66);
+  \kdoc{2.6,-0.95}{0.7} \node[ktiny,anchor=west] at (2.95,-0.75) {increment};
+  \draw[kguide] (0.25,-0.78) -- (2.55,-0.75);
+\end{tikzpicture}

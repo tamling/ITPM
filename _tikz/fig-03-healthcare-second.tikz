@@ -1,0 +1,12 @@
+% BU5300_Lecture3_v1.9.tex: Case: HealthCare.gov in 2014
+\begin{tikzpicture}[font=\scriptsize,x=0.32cm]
+    \node[klab,anchor=east] at (-0.3,0.42) {first open enrollment, from 1 Oct 2013};
+    \node[klab,anchor=east] at (-0.3,0) {second open enrollment, from 15 Nov 2014};
+    \fill[kgrey!55] (0,0.3) rectangle (18.46,0.54);
+    \node[font=\tiny,text=white] at (9.23,0.42) {outages within two hours of the launch};
+    \fill[kristiania] (0,-0.12) rectangle (3.21,0.12);
+    \node[ktiny,text=ink,anchor=west] at (18.6,0.42) {18.46 s};
+    \node[ktiny,text=ink,anchor=west] at (3.35,0) {3.21 s};
+    \node[ktiny,anchor=west] at (7.0,0) {no system outages; capacity for 250,000 users at once};
+    \draw[kgrey] (0,-0.22) -- (0,0.64);
+  \end{tikzpicture}
