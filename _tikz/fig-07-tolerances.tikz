@@ -1,0 +1,16 @@
+% BU5300_Lecture7_v1.9.tex: Tolerances and management by exception
+\begin{tikzpicture}[font=\scriptsize,x=0.032cm,y=1cm]
+    \begin{scope}[xshift=-14.4cm]
+      \fill[kristiania!12] (300,0) rectangle (360,0.42);
+      \fill[riskLow!35] (360,0) rectangle (440,0.42);
+      \fill[kristiania!12] (440,0) rectangle (620,0.42);
+      \node[font=\tiny,text=ink,align=center] at (400,0.21) {project manager acts};
+      \node[font=\tiny,text=ink,align=center] at (480,0.21) {exception report,\\board decides};
+      \node[font=\tiny,text=ink,align=center] at (330,0.21) {exception report,\\board decides};
+      \foreach \x/\t in {300/300,360/360,400/{400 = BAC},440/440,525/525,620/620}{\draw[kgrey] (\x,0) -- (\x,-0.08); \node[ktiny,anchor=north] at (\x,-0.08) {\t};}
+      \draw[ink,very thick,-{Stealth}] (525,0.9) -- (525,0.46);
+      \node[klab,anchor=west] at (530,0.78) {estimate at completion, week 5};
+      \draw[decorate,decoration={brace,amplitude=3pt},kgrey] (360,0.5) -- (440,0.5) node[midway,above=3pt,ktiny]{cost tolerance $\pm$10\,\%};
+      \node[ktiny,anchor=west] at (625,0.21) {1000 NOK};
+    \end{scope}
+  \end{tikzpicture}

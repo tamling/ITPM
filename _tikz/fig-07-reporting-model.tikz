@@ -1,0 +1,11 @@
+% BU5300_Lecture7_v1.9.tex: Why bad news stays hidden
+\begin{tikzpicture}[font=\scriptsize,node distance=0.35cm]
+    \node[flowfill,minimum width=2.1cm,minimum height=0.55cm,align=center] (p) {problem\\observed};
+    \node[flowfill,minimum width=2.1cm,minimum height=0.55cm,align=center,right=of p] (a) {judged as\\reportable};
+    \node[flowfill,minimum width=2.1cm,minimum height=0.55cm,align=center,right=of a] (pr) {personally\\responsible};
+    \node[flowfill,minimum width=2.1cm,minimum height=0.55cm,align=center,right=of pr] (w) {willingness\\to report};
+    \node[flowdark,minimum width=1.7cm,minimum height=0.55cm,right=of w] (r) {report};
+    \foreach \u/\v in {p/a,a/pr,pr/w,w/r}{\draw[arr] (\u)--(\v);}
+    \node[stage,minimum width=10.2cm,minimum height=0.4cm,inner sep=2pt,font=\scriptsize] (f) at ($(p.south west)!0.5!(r.south east)+(0,-0.65)$) {Factors from two studies: Impact of failure, observed wrongdoing, fault responsibility, time urgency};
+    \draw[arr] (f.north -| a) -- (a.south); \draw[arr] (f.north -| pr) -- (pr.south); \draw[arr] (f.north -| w) -- (w.south);
+  \end{tikzpicture}

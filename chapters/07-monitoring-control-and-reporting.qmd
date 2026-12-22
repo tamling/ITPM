@@ -1,3 +1,572 @@
+{{< include ../includes/ai-note.qmd >}}
+
 # Monitoring, control and reporting {#sec-07-monitoring-control-and-reporting}
 
-This chapter is being written.
+::: {.callout-note}
+## Learning outcomes
+
+After this chapter you can:
+
+- **describe** the monitoring and control cycle, and name what to monitor and where the data come from
+- **calculate** cost and schedule variances and indices, and explain what they say about a project
+- **forecast** the cost at completion under different assumptions, and state the assumption with the number
+- **read** a milestone trend chart, a burn-down chart, a velocity chart and a release burn-up chart
+- **choose** a corrective action that addresses the cause of a deviation, and decide who has to approve it
+- **write** a progress report with a stated colour rule, and explain why bad news often arrives late
+:::
+
+Chapters 5 and 6 produced a plan, an estimate and a baseline. From the first day of work, reality begins to differ from them. That is normal. The question is how soon you notice, and what you do next.
+
+Remember the BRsys project of the Brønnøysund Register Centre (@sec-02-in-practice): It started with a budget of 1,213 million Norwegian kroner (NOK), and three years later it was heading for 1,408 million. Such a sum rarely appears overnight. It grows, and it can be seen growing - if somebody measures it, reports it and is heard.
+
+This chapter follows that chain. *Monitoring* makes a deviation visible, *control* decides what to do about it, and *reporting* carries the result to the people who decide.
+
+## Monitoring progress {#sec-07-monitoring}
+
+::: {#def-07-monitoring-control}
+## Monitoring and control
+
+Monitoring collects data on the actual state of a project and compares it with the plan. Control acts on the deviations [@cadle2008{}, Chapters 11-12].
+:::
+
+![The monitoring and control cycle. Every round compares the actual state with the baseline in the middle.](figures/fig-07-control-cycle.svg){#fig-07-control-cycle width=75%}
+
+In the middle of @fig-07-control-cycle stands the *baseline*, the approved plan of Chapter 5. Without it, "we have spent 210,000 kroner" is neither good nor bad news.
+
+How often should you compare? The earlier a deviation is found, the easier and cheaper it is to correct. From their experience, Wieczorrek and Mertens [-@wieczorrek2011, pp. 243-244] recommend a weekly check; shorter intervals bring unrest into the project. A Scrum team looks more often, but at something smaller: In the daily scrum it inspects the progress towards the sprint goal [@schwaber2020].
+
+Time, cost and scope are still tied together, as in Chapter 1: Whoever corrects one of them affects the other two.
+
+### What to monitor
+
+This course monitors five objects. Each needs its own data, and each has a typical way of misleading you.
+
+::: {#tbl-07-objects}
+| Object | Data | Typical problem |
+|:----------|:------------------------------|:----------------------------------|
+| Effort | Timesheets per task and person | Filled in weekly from memory |
+| Progress | Completed deliverables and milestones | "90 % complete" for weeks |
+| Cost | Staff hours, licences, travel, training | Costs recorded when the invoice arrives |
+| Quality | Reviews, tests, Definition of Done | Reported as met, but the quality standard was not checked |
+| Risk | Risk register, scores at each review | Risks listed once and never reviewed |
+
+Five objects of monitoring [after @cadle2008{}, Chapter 11; @wieczorrek2011, pp. 221, 236-237]. The risk row is an addition for this course.
+:::
+
+Effort comes first in @tbl-07-objects, because staff time is the main resource in IT projects. *Timesheets* are more accurate if they are filled in every day. For an activity in progress, record the hours already spent and the hours still to go. Risk is the topic of Chapter 8.
+
+A *Gantt chart* (Chapter 5) with a second row of bars shows progress in time (@fig-07-gantt-actual). The build started two days late and is expected to finish two days late. The test has not begun, but its delay is already visible.
+
+![Planned and actual dates on day 12. White bars: Planned; dark bars: Actual; light bars: Forecast. Illustrative data.](figures/fig-07-gantt-actual.svg){#fig-07-gantt-actual}
+
+### The 90 % syndrome
+
+Ask a developer in week 3 how far the login function is: "90 % complete." Ask again in week 4, and in week 5. The answer may stay the same, and nobody is lying.
+
+::: {#def-07-percent-complete}
+## Percent complete
+
+Percent complete is the work performed at a status date as a share of the total work, for example of a work package or a project [@din2009, sec. 3.18].
+:::
+
+The definition is simple, but the total work is only an estimate. According to Wieczorrek and Mertens [-@wieczorrek2011, p. 221], reported completion first grows roughly in proportion to the time worked. After about two thirds of the planned time it slows down, and it can come to a standstill (@fig-07-ninety-percent). Their explanation: The complexity of the task was underestimated, and many details become clear only during the work. In software projects this is known as the *90 % syndrome* [@abdelhamid1988].
+
+![The 90 % syndrome. The self-reported value stalls near 90 %; the light line gives no credit until the result has been checked. Schematic, after Wieczorrek and Mertens [-@wieczorrek2011, p. 221].](figures/fig-07-ninety-percent.svg){#fig-07-ninety-percent}
+
+The remedy is a rule: **Work counts as done only after its result has been checked**, for example by a passed test [@wieczorrek2011, p. 247]. Replace the percentage by status steps that somebody else can verify, such as *started*, *in test*, *test completed* and *accepted*. Only "accepted" counts. In agile teams the Definition of Done does the same job: An item that does not meet it is not done, however much work has gone into it.
+
+### Monitoring quality
+
+Quality is checked at milestones and at the transition between two phases, so that defects do not pass into the next stage [@cadle2008{}, Chapter 11]. The reviewers need to know the criteria for pass and fail *before* the review, and the checklist has to fit the project, for example code quality, tests and accessibility. Work that fails goes back for rework, as in the ETVX pattern (@def-03-etvx).
+
+## Earned value {#sec-07-earned-value}
+
+Here is a small puzzle. Halfway through a project of ten weeks, you have spent 210,000 kroner. The plan for this date said 200,000. It looks like a small problem. But the comparison leaves out a question: How much of the work is finished?
+
+### Three values
+
+::: {#def-07-evm}
+## Earned value management
+
+Earned value management (EVM) compares three values at a status date with the baseline: Planned value, earned value and actual cost [@kodukula2025, pp. 178-179]. It brings scope, schedule and cost together in one measure.
+:::
+
+- **Planned value (PV)**: The budgeted cost of the work that was *scheduled* up to the status date
+- **Earned value (EV)**: The budgeted cost of the work that has been *performed*, that is, the planned cost of each work package times its percent complete
+- **Actual cost (AC)**: What the performed work has actually cost
+
+A fourth number completes the set. The *budget at completion* (BAC) is the planned cost of the whole project.
+
+Our example continues the baseline of Chapter 5: A budget of 400,000 NOK for ten weeks. The status is taken at the end of week 5, and all figures are illustrative (@fig-07-three-values).
+
+![Three values at the end of week 5, in 1,000 NOK. Grey: Planned value up to the budget; red: Earned value; dashed: Actual cost. Illustrative data.](figures/fig-07-three-values.svg){#fig-07-three-values}
+
+By now, work worth 200,000 NOK should be finished. Work worth 160,000 is finished, and it has cost 210,000. The small problem has become a large one: The project is behind schedule *and* over budget.
+
+Earned value depends on an honest percent complete. If you enter the 90 % from the previous section, the calculation returns the same illusion with two decimals.
+
+### Variances and indices
+
+*Variances* express the deviation in money, *indices* express it as a ratio (@tbl-07-formulas). For both indices, 1 means "exactly as planned".
+
+$$CV = EV - AC \qquad SV = EV - PV$$
+
+$$CPI = \frac{EV}{AC} \qquad SPI = \frac{EV}{PV}$$
+
+::: {#tbl-07-formulas}
+| Measure | Calculation, week 5 | Meaning |
+|:-----------------------------|:-------------------------|:------------------------|
+| Cost variance (CV) | 160 - 210 = -50 | Over budget |
+| Schedule variance (SV) | 160 - 200 = -40 | Behind schedule |
+| Cost performance index (CPI) | 160 / 210 = 0.76 | Over budget |
+| Schedule performance index (SPI) | 160 / 200 = 0.80 | Behind schedule |
+
+Variances and indices at the end of week 5, in 1,000 NOK. Sources of the measures: @kodukula2025 [pp. 179, 184]; @din2009 [secs. 3.19, 3.29, 3.104].
+:::
+
+A CPI of 0.76 can be read in plain words: Each krone spent has produced work worth 76 øre.
+
+All four formulas start with the earned value. If you remember that, you also remember the signs: **A negative variance or an index below 1 means a problem.**
+
+### Reading CPI and SPI together
+
+One index tells half of the story. Together, the two describe nine different situations (@fig-07-cpi-spi). In this course, values from 0.9 to 1.1 count as "on plan".
+
+![CPI and SPI read together. The ring marks our project in week 5. Colours count the indices below the band: None green, one yellow, two red. The bands and the matrix are a convention of this course.](figures/fig-07-cpi-spi.svg){#fig-07-cpi-spi width=90%}
+
+The mixed cells are the interesting ones. A project that is ahead but over budget may be paying for overtime or extra staff. A project that is under budget but behind may be short of people. The numbers do not prove either explanation, but they tell you what to ask.
+
+The SPI has a known weakness. It compares two *budget* values, so it approaches 1.0 as the project ends, whether or not the project finished on time [@kodukula2025, p. 184]. When all the work is done, EV equals PV, whatever the delay. Late in a project, look at the dates instead of the SPI.
+
+### Forecasting the outcome
+
+A sponsor who hears "CPI 0.76" will ask what it means for the end. The *estimate at completion* answers this.
+
+::: {#def-07-eac}
+## Estimate at completion
+
+The estimate at completion (EAC) is the expected total cost of the project, forecast from the status to date. If the cost efficiency to date continues, it is the budget at completion divided by the cost performance index [@kodukula2025, p. 179].
+:::
+
+$$EAC = \frac{BAC}{CPI} = \frac{400}{160 / 210} = 525$$
+
+The project is expected to cost 525,000 NOK, 31 % more than its budget (@fig-07-forecast). Calculate with the full ratio and round only at the end; with a CPI rounded to 0.76 you would get 526.
+
+![The forecast at the end of week 5, in 1,000 NOK. Of the expected 525, 210 have been spent and 315 are still to come.](figures/fig-07-forecast.svg){#fig-07-forecast}
+
+The words "if the cost efficiency to date continues" are part of the forecast. Another assumption gives another number (@tbl-07-forecasts).
+
+::: {#tbl-07-forecasts}
+| Assumption about the remaining work | Formula | EAC | Above budget |
+|:-------------------------------|:------------------------------|:-----|:-------|
+| It will cost what was planned | $AC + (BAC - EV)$ | 450 | 12.5 % |
+| Cost efficiency stays as it is | $BAC / CPI$ | 525 | 31 % |
+| The team must also catch up with a fixed end date | $AC + \frac{BAC - EV}{CPI \times SPI}$ | 604 | 51 % |
+
+Three forecasts from the same status data, in 1,000 NOK [@fleming1996; @kodukula2025, p. 183, Table 11.5]. The reading of the third assumption is ours.
+:::
+
+The first row says that what went wrong will not go wrong again. This is plausible only if you can give a reason. So never report an EAC without its assumption.
+
+Is the original budget still within reach? The *to-complete performance index* (TCPI) divides the remaining work by the remaining money [@fleming1996; @scott2012]:
+
+$$TCPI = \frac{BAC - EV}{BAC - AC} = \frac{240}{190} = 1.26$$
+
+A team that has so far produced 76 øre per krone would have to produce 1.26 kroner per krone from now on. The budget of 400,000 is no longer realistic.
+
+Does efficiency recover later? In 134 of 155 defence contracts in the United States, the cumulative CPI stayed within a range of 0.2 from 20 % completion onwards, and it usually declined further [@christensen1993]. Whether this holds for small IT projects has not been tested. Still, look at our example: From week 1 to week 5 the CPI was 0.75, 0.71, 0.74, 0.77 and 0.76. This is no accident of week 5 but a stable overrun, and the sponsor could have known earlier.
+
+### Milestone trend analysis
+
+Earned value needs cost data. A small team without timesheets can still track its dates.
+
+::: {#def-07-mta}
+## Milestone trend analysis
+
+Milestone trend analysis (MTA) is the continuous recording, analysis and forecasting of the probable milestone dates [@din2009, sec. 3.37].
+:::
+
+At fixed intervals, for example at every group meeting, you estimate again when each open milestone will be reached. The estimates are plotted as one line per milestone (@fig-07-milestone-trend).
+
+![Milestone trend analysis at the end of week 5. Horizontal axis: When the estimate was made; vertical axis: The date it gave. A milestone is reached when its line meets the diagonal. Illustrative data.](figures/fig-07-milestone-trend.svg){#fig-07-milestone-trend}
+
+- **Horizontal line**: The forecast holds. The prototype was accepted in week 3, as planned.
+- **Rising line**: The date is moved again and again. The accessibility check slid from week 5 to week 7, and nothing suggests that it will stop there.
+- **Jump**: One large shift, as for the user test from week 8 to week 10. A new problem was found.
+
+The strength of the chart is its memory. "One week later" sounds harmless in a single report. The line shows that the previous report said the same.
+
+## Agile metrics {#sec-07-agile-metrics}
+
+Agile teams measure progress in completed backlog items. "Completed" means that the item meets the Definition of Done (Chapter 4); anything else counts as zero. The size of the items is usually given in story points.
+
+### Burn-down chart
+
+::: {#def-07-burn-down}
+## Burn-down chart
+
+A burn-down chart shows the work remaining in a sprint over time, next to an ideal line. It is updated daily and warns the team when it falls behind [@kodukula2025, p. 271].
+:::
+
+![A sprint of ten days with 22 points. Above the ideal line, the team is behind. Illustrative data.](figures/fig-07-burn-down.svg){#fig-07-burn-down width=90%}
+
+In @fig-07-burn-down the line stays flat on the first day and again after day 3. A flat stretch means that no item was finished. The items may be too large or blocked, or the board was not updated. The chart does not say which, so it is a reason to talk in the daily scrum, not a verdict.
+
+Three of 22 points are left at the end. Is that a failure? It depends on whether the sprint goal was reached without them.
+
+### Velocity
+
+The *velocity* of a team is the number of story points it completes per sprint (Chapter 4). Teams plan with the average over recent sprints.
+
+::: {#exm-07-velocity}
+## Planning with velocity
+
+A team completed 18, 23, 20, 25 and 22 points in its first five sprints. The average is 108 / 5 = 21.6, so about 22 points are a sound plan for the next sprint. A plan of 30 would need a sprint that this team has never had.
+:::
+
+Velocity may be volatile in the first sprints and tends to stabilise by the third or fourth [@kodukula2025, p. 274]. Story points are specific to the team that estimated them, so do not add up the velocities of different teams, and do not compare them.
+
+### In the tool: Burn-down and velocity in Jira
+
+Jira, the work management tool of Atlassian, draws both charts from a Scrum board (@fig-07-jira).
+
+![The two charts as Jira structures them. Left: Work remaining, with three points added on day 4; right: Estimates at sprint start and completed estimates. Schematic, illustrative data for five sprints.](figures/fig-07-jira.svg){#fig-07-jira}
+
+- **What is done?** A work item counts as done when it reaches the right-most column of the board. Your board, not the chart, decides whether testing is included [@atlassian-nd-g].
+- **What is measured?** The *estimation statistic*: Story points, original time or the number of work items. Story points on subtasks are left out [@atlassian-nd-g; @atlassian-nd-h].
+- **What changed?** A log lists the items that were added, removed or estimated again during the sprint [@atlassian-nd-j]. In @fig-07-jira the line goes *up* on day 4, although nobody undid any work.
+- **What is the grey bar?** The total of the estimates when the sprint started. Jira calls it "commitment", and later additions are not included [@atlassian-nd-h].
+
+### Release burn-up
+
+A burn-down chart has a blind spot. When the line does not fall, it does not tell you whether the team was slow or the scope has grown. A second line solves this.
+
+::: {#def-07-burn-up}
+## Burn-up chart
+
+A burn-up chart shows the work completed over time together with the total scope. A release burn-up chart does so across the sprints of a release [after @kodukula2025, p. 271].
+:::
+
+![A release burn-up after five sprints, with the same sprints as in @exm-07-velocity. The gap between the lines is the remaining work. Illustrative data.](figures/fig-07-burn-up.svg){#fig-07-burn-up width=90%}
+
+In @fig-07-burn-up the team has completed 108 points. The release began with 100 points, so by the first plan it would be finished. But stories were added, the scope is now 120, and 12 points remain. At a velocity of 21.6 that is less than one more sprint. The chart separates two messages: The team delivers steadily, and the list keeps growing.
+
+### Which metrics do organisations use?
+
+@philipp2022 interviewed 20 practitioners in 11 organisations that run agile development at a large scale. Story-point estimation and velocity were each used in 10 of them (@fig-07-metrics).
+
+![Organisations that use each metric (filled dots), from 20 interviews in 11 organisations, January to March 2021 [@philipp2022, p. 12].](figures/fig-07-metrics.svg){#fig-07-metrics width=90%}
+
+Four organisations added up the velocities of teams to a *programme* velocity, which the rule above advises against. And 166 of the 196 metrics were used in one organisation only [@philipp2022, p. 12]. The sample is small, but it does not point to a standard set that everybody uses.
+
+## Exercising control {#sec-07-control}
+
+A chart corrects nothing. Control turns the measurement into a decision.
+
+### Three levers
+
+A project manager can pull three levers, and none of them is free.
+
+::: {#tbl-07-levers}
+| Lever | Actions | Price |
+|:----------|:--------------------------------|:--------------------------------|
+| Resources | More staff, other skills, overtime | Budget; the team must first train the new staff |
+| Plan | Change the sequence, overlap activities, reassign tasks | Higher risk |
+| Targets | Reduce the scope, deliver in phases, move the date | Lower or later benefits |
+
+Levers of corrective action [actions after @cadle2008{}, Chapter 12]. The grouping and the prices are the reading of this course.
+:::
+
+An obvious idea is to add people. Brooks's law, which you know from Chapter 6, warns against it: "Adding manpower to a late software project makes it later" [@brooks1995, p. 25]. The existing team has to train the new members, and more members need more communication: Three people have 3 possible pairs, five have 10 and eight have 28 [after @brooks1995, p. 18].
+
+Generating more code with AI is no way around this: Somebody still has to review and integrate it.
+
+### Symptoms and causes
+
+A late milestone and a CPI of 0.76 are *symptoms*. They are what you see. Below them lie the *causes*: An optimistic estimate, a missing skill, an unclear requirement, or AI-generated code that nobody reviewed.
+
+*Deviation analysis* looks for the cause, and corrective action should remove it [@wieczorrek2011, pp. 236-237, 243]. Overtime may bring a small deviation back on plan. If the cause was an optimistic estimate, the next work package may be late, too.
+
+Sometimes the cause lies not in the work but in the plan. If many activities, reported by different members, are marked "date at risk", the estimates may have been too optimistic [@wieczorrek2011, p. 247]. Then the plan values have to be corrected [@wieczorrek2011, p. 244].
+
+### Change control
+
+Some deviations are requested: The client wants an additional function. Each request looks small. Ten small requests are a different project.
+
+::: {#def-07-change-control}
+## Change control
+
+Change control ensures that a change is made only after its full impact has been assessed and approved [@cadle2008{}, Chapter 12].
+:::
+
+![Change control. The baseline is updated before the change is implemented.](figures/fig-07-change-control.svg){#fig-07-change-control}
+
+1. **Request**: Somebody describes the change in writing.
+2. **Impact analysis**: What does it mean for scope, schedule, budget, quality, resources and risk?
+3. **Decision**: The person or group named in the Project Initiation Document decides, for example the sponsor. A rejected request is recorded, and the requester is told.
+4. **Update of the baseline**: The approved change enters the plan [@kodukula2025, p. 190].
+5. **Implementation**: Only now does the work on the change begin.
+
+Step 4 of @fig-07-change-control is easy to forget. If the scope grows but the baseline does not, every later CPI and SPI compares the project with a plan that no longer exists.
+
+The partner of change control is *configuration management*, which records which version of each product is current.
+
+And in Scrum? The product owner may reorder the backlog at any time without a form. In our reading, change control then applies to the frame around it: The product goal, the budget and the contracts. During a sprint, the sprint goal stays fixed [@schwaber2020].
+
+### Tolerances: Who has to decide?
+
+Not every deviation belongs on the sponsor's desk. Chapter 2 introduced the answer of PRINCE2, *management by exception* (@sec-02-roles). *Tolerances* are the permitted deviations from the plan. PRINCE2 sets them for seven targets: Time, cost, scope, quality, benefits, risk and sustainability [@peoplecert2023].
+
+Now you can calculate when the limit is reached. With a cost tolerance of ±10 %, the project manager of our example may act alone as long as the *forecast* lies between 360,000 and 440,000 NOK (@fig-07-tolerances). The forecast in week 5 is 525,000. The project manager writes an *exception report*, and the project board decides.
+
+![A cost tolerance of ±10 % around a budget of 400 and the forecast of week 5, in 1,000 NOK.](figures/fig-07-tolerances.svg){#fig-07-tolerances}
+
+What counts is the forecast, not the money already spent: In week 5 only 210,000 are gone. And even the lowest forecast of @tbl-07-forecasts, 450,000, lies outside the band. None of the three assumptions allows this project manager to stay silent.
+
+## Reporting progress {#sec-07-reporting}
+
+### Who needs which report?
+
+The sponsor looks for milestones and coming deliveries, managers for costs and changes [@cadle2008{}, Chapter 13]. A report written for the wrong reader is too detailed or too vague to support a decision. PRINCE2 answers with a chain of reports (@fig-07-reports).
+
+![Reports in PRINCE2, from the team to the project board [@peoplecert2023].](figures/fig-07-reports.svg){#fig-07-reports}
+
+- **Checkpoint report**: The team's progress, for the project manager
+- **Highlight report**: The status of the current stage, for the board, at agreed intervals
+- **Exception report**: Sent when a tolerance is forecast to be exceeded, whatever the calendar says
+
+In Scrum, much of this happens in the sprint review: The team shows the increment to its stakeholders, and progress towards the product goal is discussed [@schwaber2020].
+
+### What belongs in a progress report
+
+A progress report states where the project stands against the plan, what has gone wrong and which decisions are needed. It is short, and it keeps the same structure in every period.
+
+::: {#tbl-07-report}
+| Element | Content |
+|:--------------------|:---------------------------------------------------------|
+| Period and summary | Reporting period; overall status in red, yellow or green, by a stated rule |
+| Progress | Milestones and deliverables completed; forecast finish date against the plan |
+| Budget | Actual against planned cost; forecast at completion |
+| Risks and issues | New and changed risks; problems, their impact and solutions |
+| Changes | Requested, approved and implemented |
+| Sustainability | Status of the sustainability targets, by the same colour rule |
+| Next period | Planned work; decisions needed from the reader |
+
+Contents of a progress report [after @cadle2008{}, Chapter 13; @kodukula2025, pp. 193, 195]. The sustainability row is an addition for this course.
+:::
+
+The last row of @tbl-07-report is the one that makes a report useful. "The accessibility check is late" is information. "We need your decision by Friday: Move the user test by two weeks, or cut the event filter" is a request the reader can act on.
+
+### The mum effect and the deaf effect
+
+The measurement may be right and the template good, and the report can still say "green" while the project is in trouble.
+
+::: {#def-07-mum-deaf}
+## Mum effect and deaf effect
+
+The mum effect is the reluctance of a project member to report bad news about a troubled project [@park2008]. The deaf effect is the failure of the receiver to act on reported bad news: The warning is ignored and the project goes on [@nuijten2025, pp. 193, 197].
+:::
+
+"To keep mum" is an English expression for staying silent. The effect was first described in social psychology: People pass on good news more readily than bad news [@rosen1970]. The two effects follow each other, and both cost time, while the options shrink (@fig-07-mum-deaf).
+
+![Two delays between a problem and its correction. The curve is schematic: The later the correction, the fewer options are left.](figures/fig-07-mum-deaf.svg){#fig-07-mum-deaf}
+
+### Why bad news stays hidden
+
+Research describes reporting as a sequence of judgements (@fig-07-reporting-model): Ought this to be reported? Is it my job to report it? Am I willing to do it? The news can get stuck at each step.
+
+![From an observed problem to a report. Situational factors act on the three judgements in the middle [after @park2008; @smith2001].](figures/fig-07-reporting-model.svg){#fig-07-reporting-model}
+
+Two experiments show what influences these steps:
+
+- **Impact and wrongdoing.** @smith2001 varied how serious the consequences of silence would be and how much wrongdoing had been observed. Their model explained a significant part of the reluctance to report.
+- **Whose fault it is.** @park2008 found that employees of a client are more willing to report bad news when the fault lies with an outside vendor. Time urgency had an effect, too, but only indirectly, through the judgement of the situation.
+
+Both were experiments, not observations of real projects. Our conclusion for practice: A manager who punishes the messenger makes the next message less likely.
+
+### What helps
+
+Status reports can be biased in both directions, too optimistic and too pessimistic [@snow2007]. Three measures are meant to reduce the room for it.
+
+**Measures and rules.** Earned value and a fixed colour rule limit the interpretation. An example: Green means within 15 % of the cost and schedule baselines, yellow a deviation of 15 to 20 %, red more than 20 % [@kodukula2025, p. 195]. Each project sets its own rule. By this one, the forecast overrun of 31 % is red, whatever anybody feels.
+
+**Channels.** People need a way to report outside the hierarchy, up to whistle-blowing [@keil2001].
+
+**Receivers.** @nuijten2025 gave 88 managers in the United States a scenario in which an auditor warns about a troubled project. Managers who saw the auditor as a partner rather than an opponent were less willing to simply continue, and so were those who were told that most of their peers would redirect such a project. The pattern appeared again with 170 students [-@nuijten2025, pp. 202-210]. These are short-term reactions to a written case, not decisions in a real project.
+
+## AI in monitoring and reporting {#sec-07-ai}
+
+A progress report is text built from data in a fixed structure. Is that a task for a large language model?
+
+### Where practitioners use it
+
+Muszyńska and Marx [-@muszynska2025, pp. 6-7] asked 34 practitioners which of 31 communication tasks were supported by AI-based tools in their projects. @fig-07-ai-communication shows the top five.
+
+![The five communication tasks supported most often by AI-based tools, in per cent of 34 respondents, March 2025 [@muszynska2025, pp. 6-7].](figures/fig-07-ai-communication.svg){#fig-07-ai-communication width=90%}
+
+Status reports lead the list together with minutes, with 44 %, or 15 of 34 people. But for alerting stakeholders to deviations and for communicating performance metrics, 74 % had no AI support. In these projects, AI helped to write the report more often than to raise the alarm. And 41 % rated over-reliance on AI as a big threat. With 34 respondents, all of this is a first impression.
+
+### Can it calculate?
+
+Kodukula and Vinueza [-@kodukula2025, pp. 180-184] let ChatGPT carry out an earned value analysis. It named the correct formulas, made arithmetic errors at first and needed several rounds of prompting. Assumptions had to be spelled out in the prompt, for example how to treat the contingency reserve. They also warn that gaps in the input data can lead to misleading reports [-@kodukula2025, p. 194].
+
+Hence the rule for your course project: **Recalculate every figure in a generated report.**
+
+### Can it predict failure?
+
+Could a model warn you before the project manager does? Darby and Lane [-@darby2024, pp. 3-5] trained a *random forest*, a model that classifies a case by the vote of many decision trees, on the status data of 73 projects at one Australian university. 46 of them had failed and 27 had succeeded.
+
+Two numbers describe the result on the test data. Of the projects the model flagged, 82 % did fail; this is its *precision*. But it flagged only 50 % of the projects that failed; this is its *recall*. A warning from this model was usually right, and its silence meant little.
+
+Among the features that weighed most were the number of active months and how often the status colour changed [@darby2024, pp. 4-6]. The authors present a proof of concept, and there are good reasons for caution: One organisation, a test set whose size is not reported, so that it is unclear what exactly the percentages count, and no test of how early the warning comes. Each organisation would need its own model and data [@darby2024, pp. 6-7].
+
+## In practice: Universal Credit {#sec-07-in-practice}
+
+Universal Credit is a reform of welfare in the United Kingdom that replaces six means-tested benefits for working-age households. The National Audit Office (NAO) examined the programme in 2013 and in later years. Its first report reads like a list of the problems in this chapter.
+
+**The warnings.** Reviews had raised concerns for more than a year (@fig-07-universal-credit-reviews). In mid-2012, a review led by a supplier found a "good news" reporting culture that limited the open discussion of risks. By January 2013, 67 % of the recommendations made in 2012 by internal audit and by the Major Projects Authority had not been fully implemented [@nao2013, pp. 35, 39].
+
+![Reviews and findings before the reset of Universal Credit, a selection [@nao2013, pp. 20, 35, 38-39, 51-53].](figures/fig-07-universal-credit-reviews.svg){#fig-07-universal-credit-reviews}
+
+**The measures.** The department had no adequate measures of progress [@nao2013, p. 8]. The programme board lacked the performance information it needed to challenge the programme, and 50 different people attended it as core members over 2012 [@nao2013, p. 37].
+
+**The reset.** In February 2013, the Major Projects Authority found that there was no detailed blueprint and no transition plan. A 13-week reset followed, led by the head of the authority, which means from *above* the programme. It produced a blueprint with 99 recommendations [@nao2013, pp. 6, 20-21].
+
+**The levers.** From April 2013, a small *pathfinder* took in simple cases at a few sites: Single people without children who were out of work. The national roll-out was delayed [@nao2013, pp. 6-7, 22]. In the terms of @tbl-07-levers, the programme pulled the lever "targets": Less scope and a later date.
+
+**The cost.** By March 2013, 303 million pounds had been spent on IT. In May, the department wrote off 34 million pounds of its new IT assets. The NAO's verdict at this early stage: No value for money, with weak control and overly optimistic timescales [@nao2013, pp. 7, 9, 18, 27].
+
+What happened to the end date? In 2010 the move to Universal Credit was to be complete in October 2017. A plan of 2016 said March 2022, and in June 2018 it became March 2023 [@nao2018, p. 5]. By February 2024, a last group of about 600,000 people was to move in 2028-29 [@nao2024, pp. 6-7, 10].
+
+![Four plans for completing the move to Universal Credit. Each bar runs from the date of the plan to its planned completion; the start of the second bar within 2016 is approximate [@nao2013; @nao2018; @nao2024].](figures/fig-07-universal-credit-plans.svg){#fig-07-universal-credit-plans}
+
+Compare this with @fig-07-milestone-trend. Each new plan moved the date in @fig-07-universal-credit-plans, and that is the rising line of a milestone trend chart. The reasons differed: The last group was delayed to save money.
+
+The NAO does not speak of mum and deaf effects. This is our reading: The "good news" culture looks like the first, the recommendations that stayed open look like the second. The NAO's remedy fits both. It asks for governance in which team members can challenge openly and escalate concerns, and in which the department shows that it acts on what it is told [@nao2013, p. 10].
+
+## What to remember {#sec-07-what-to-remember}
+
+- Monitor effort, progress, cost, quality and risk against the baseline, and give credit only for work whose result has been checked.
+- Earned value compares what was planned, what was done and what it cost. A CPI or SPI below 1 signals a problem; the SPI loses its meaning towards the end.
+- A forecast is a number *and* an assumption. For our example, the same status leads to 450,000, 525,000 or 604,000 NOK.
+- Milestone trends and burn-down charts track the schedule; velocity and burn-up charts track the output, and the scope line of a burn-up chart shows a growing scope.
+- Corrective action removes causes, not symptoms, and adding people can delay a late project further.
+- Change control approves changes to the baseline; tolerances decide who acts on a deviation, and the forecast is what counts.
+- Bad news is held back by the sender or ignored by the receiver. Objective measures, stated colour rules and open channels are meant to help. AI can draft the report, but you recalculate the figures.
+
+## Self-check {#sec-07-self-check .unnumbered}
+
+Try these before the next lecture. All of them can be answered from this chapter.
+
+::: {#exr-07-ninety-percent}
+## Almost done
+
+For the third week in a row, a developer reports that the booking function is "90 % complete". How should the project manager record it?
+
+a. As 90 %, because the developer knows the work best
+b. As not done, until its result has passed the agreed check
+c. As done, because the last 10 % are usually details
+d. As 50 %, as a fair compromise
+
+*Basic · @sec-07-monitoring*
+:::
+
+::: {#exr-07-cpi-spi}
+## Two indices
+
+At the status date a project has a planned value of 120, an earned value of 100 and an actual cost of 80. How does it stand?
+
+a. Over budget and behind schedule
+b. Over budget and ahead of schedule
+c. Under budget and ahead of schedule
+d. Under budget and behind schedule
+
+*Applied · @sec-07-earned-value*
+:::
+
+::: {#exr-07-burn-up}
+## The gap that stays
+
+In a release burn-up chart, the line for completed work has risen steadily over four sprints. The gap to the scope line is as large as at the start. What is the best explanation?
+
+a. As much work was added to the release as the team completed
+b. The team has completed nothing
+c. The velocity of the team has fallen to zero
+d. The team has stopped estimating in story points
+
+*Basic · @sec-07-agile-metrics*
+:::
+
+::: {#exr-07-tolerance}
+## Who decides?
+
+A project has a budget of 200,000 NOK and a cost tolerance of ±10 %. So far 90,000 NOK have been spent. The estimate at completion is 230,000 NOK. What does the project manager do under management by exception?
+
+a. Nothing, because less than half of the budget has been spent
+b. Correct the deviation alone and mention it at the end of the project
+c. Raise an exception report, so that the project board can decide
+d. Raise the baseline to 230,000 NOK, so that the report is green again
+
+*Basic · @sec-07-control*
+:::
+
+::: {#exr-07-evm-calculation}
+## A status in numbers
+
+A project has a budget at completion of 600,000 NOK. At the status date, the planned value is 300,000, the earned value 240,000 and the actual cost 320,000 NOK. (1) Calculate CV, SV, CPI and SPI. (2) Forecast the cost at completion under two different assumptions. (3) Write two sentences for the sponsor.
+
+*Applied · @sec-07-earned-value*
+:::
+
+::: {#exr-07-velocity}
+## A question from the head of department
+
+Your team completed 14, 20, 17 and 21 points in its last four sprints, and 90 points are left in the release. The head of department asks two questions: "How many sprints do you need?" and "Why is the other team twice as fast? They complete 36 points per sprint." Answer both.
+
+*Applied · @sec-07-agile-metrics*
+:::
+
+::: {#exr-07-mum-deaf}
+## Two kinds of silence
+
+Explain the difference between the mum effect and the deaf effect. Name one measure against each.
+
+*Basic · @sec-07-reporting*
+:::
+
+::: {#exr-07-universal-credit}
+## Reading the audit
+
+Use the case of Universal Credit. (1) Name one sign of the mum effect and one sign of the deaf effect. (2) Which measure from this chapter would have made the problem visible earlier, and which decision could it have supported? (3) Why should you write "looks like" and not "the audit found a deaf effect"?
+
+*Applied · @sec-07-in-practice*
+:::
+
+{{< include _07-interactive.qmd >}}
+
+## Related milestone {#sec-07-related-milestone .unnumbered}
+
+**Milestone 7: Progress report.** Report the status of your project after the first increment, against the plan and the estimate of Milestones 5 and 6.
+
+- **Status**: The period covered, and the milestones and deliverables completed
+- **Effort and cost**: Spent to date and forecast, against your estimate and budget
+- **Problem**: One unexpected event, its impact on time, cost and scope, and your control actions
+- **Sustainability**: The status of your targets from Milestone 5
+- **Measure**: One measure against your baseline, either a burn-down chart, earned value or a milestone trend analysis
+- **Increment**: The current version of the product, as an HTML file or a prototype file
+- **Recommended**: The structure of @tbl-07-report, a status colour with a stated rule, and the cause of the problem
+
+Upload the report to Canvas by the deadline set there. The status goes into section 4 of the project proposal, the increment into the appendix.
+
+## Glossary terms introduced {#sec-07-glossary .unnumbered}
+
+Actual cost, budget at completion, burn-down chart, burn-up chart, change control, checkpoint report, commitment (Jira), configuration management, control, corrective action, cost performance index, cost variance, deaf effect, deviation analysis, earned value, earned value management, estimate at completion, estimation statistic, exception report, highlight report, milestone trend analysis, monitoring, mum effect, 90 % syndrome, percent complete, planned value, precision, random forest, recall, release burn-up chart, schedule performance index, schedule variance, timesheet, to-complete performance index.
+
+## Further reading {#sec-07-further-reading .unnumbered}
+
+Before the next chapter, on quality and risk, read Chapters 14 and 15 of Cadle and Yeates [-@cadle2008], Kodukula and Vinueza [-@kodukula2025, pp. 163-172] and @schlegel2023.
+
+## References {#sec-07-references .unnumbered}
+
+::: {#refs}
+:::

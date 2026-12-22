@@ -1,0 +1,12 @@
+% BU5300_Lecture7_v1.9.tex: Case: Universal Credit and the 2013 reset
+\begin{tikzpicture}[font=\scriptsize,x=0.42cm,y=1cm]
+    \fill[kristiania!15] (3.1,-0.92) rectangle (3.4,0.16);
+    \node[ktiny,text=kristiania,anchor=south] at (3.25,0.16) {reset 2013};
+    \foreach \s/\e/\r/\l/\c [count=\i from 0] in {0.85/7.75/{Plan of November 2010}/{October 2017}/kgrey,6.5/12.2/{Plan of 2016}/{March 2022}/kristiania!45,8.4/13.2/{Plan of June 2018}/{March 2023}/kristiania!70,14.1/18.5/{Status February 2024}/{last group 2028-29}/kristiania}{
+      \fill[\c] (\s,-\i*0.25-0.08) rectangle (\e,-\i*0.25+0.08);
+      \node[kdot=5pt,fill=\c] at (\e,-\i*0.25) {};
+      \node[klab,anchor=east] at (-0.2,-\i*0.25) {\r};
+      \node[klab,anchor=west] at (\e+0.25,-\i*0.25) {\l};}
+    \draw[kgrey,->] (0,-0.95) -- (21,-0.95) node[right,ktiny]{year};
+    \foreach \x/\l in {0/2010,5/2015,10/2020,15/2025,20/2030}{\draw[kgrey] (\x,-0.95) -- (\x,-1.0); \node[ktiny,below] at (\x,-1.0) {\l};}
+  \end{tikzpicture}

@@ -1,0 +1,12 @@
+% BU5300_Lecture7_v1.9.tex: Reading CPI and SPI together
+\begin{tikzpicture}[font=\tiny]
+    \foreach \t [count=\j from 0] in {{SPI $<$ 0.9},{SPI 0.9 to 1.1},{SPI $>$ 1.1}}{\node[ktiny] at (\j*2.45,0.38) {\t};}
+    \foreach \t [count=\i from 0] in {{CPI $>$ 1.1},{CPI 0.9 to 1.1},{CPI $<$ 0.9}}{\node[ktiny,anchor=east] at (-1.25,-\i*0.44) {\t};}
+    \foreach \j/\i/\c/\t in {0/0/riskMod/{under budget, behind},1/0/riskLow/{under budget, on time},2/0/riskLow/{under budget, ahead},
+                              0/1/riskMod/{on budget, behind},1/1/riskLow/{on plan},2/1/riskLow/{on budget, ahead},
+                              1/2/riskMod/{over budget, on time},2/2/riskMod/{over budget, ahead}}{
+      \node[kcell,fill=\c!60,minimum width=2.4cm,minimum height=0.41cm,text=ink] at (\j*2.45,-\i*0.44) {\t};}
+    \node[kcell,fill=riskCrit!80,minimum width=2.4cm,minimum height=0.41cm] at (0,-0.88) {};
+    \node[font=\tiny\bfseries,text=white] at (0.17,-0.88) {over budget, behind};
+    \node[kring=9pt,font=\tiny\bfseries,text=kristiania] at (-0.98,-0.88) {5};
+  \end{tikzpicture}

@@ -1,0 +1,14 @@
+% BU5300_Lecture7_v1.9.tex: Milestone trend analysis
+\begin{tikzpicture}[font=\scriptsize,x=0.58cm,y=0.13cm]
+    \draw[kgrey,->] (0,0) -- (10.7,0) node[right,ktiny]{reporting week};
+    \draw[kgrey,->] (0,0) -- (0,11) node[above,ktiny]{forecast week};
+    \foreach \k in {2,4,...,10}{\node[ktiny,below] at (\k,0) {\k}; \node[ktiny,left] at (0,\k) {\k};}
+    \draw[kgrey,thick] (0,0) -- (10,10);
+    \node[ktiny,anchor=north west] at (7.6,7.2) {diagonal: Reached};
+    \draw[kristiania!40,very thick] plot[mark=*,mark size=1.3pt] coordinates {(1,3) (2,3) (3,3)};
+    \draw[kristiania,very thick] plot[mark=*,mark size=1.3pt] coordinates {(1,5) (2,5) (3,6) (4,6) (5,7)};
+    \draw[ink,very thick] plot[mark=*,mark size=1.3pt] coordinates {(1,8) (2,8) (3,8) (4,10) (5,10)};
+    \foreach \y/\c/\t in {10/ink/{user test completed (planned: Week 8)},7.5/kristiania/{accessibility check passed (planned: Week 5)},5/kristiania!40/{prototype accepted (planned: Week 3)}}{
+      \draw[\c,very thick] (11.6,\y) -- (12.4,\y); \node[klab,anchor=west] at (12.5,\y) {\t};}
+    \node[ktiny,anchor=west] at (11.6,2.6) {illustrative data; status: Week 5};
+  \end{tikzpicture}

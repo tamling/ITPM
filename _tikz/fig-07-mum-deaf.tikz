@@ -1,0 +1,14 @@
+% BU5300_Lecture7_v1.9.tex: The mum effect and the deaf effect
+\begin{tikzpicture}[font=\scriptsize,x=0.78cm,y=0.38cm]
+    \draw[kgrey,->] (0,0) -- (9.4,0) node[right,ktiny]{time};
+    \draw[kgrey,->] (0,0) -- (0,2.8) node[above,ktiny]{options to correct};
+    \draw[kristiania,very thick] plot[smooth,tension=0.6] coordinates {(0.3,2.3) (2,2.05) (4.5,1.22) (7,0.5) (8,0.32) (9,0.22)};
+    \draw[kguide,dashed] (2,0) -- (2,2.05); \node[kdot=6pt] at (2,2.05) {};
+    \draw[kguide,dashed] (4.5,0) -- (4.5,1.22); \node[kdot=6pt] at (4.5,1.22) {};
+    \draw[kguide,dashed] (7,0) -- (7,0.5); \node[kdot=6pt] at (7,0.5) {};
+    \node[ktiny,anchor=north] at (2,0) {problem observed};
+    \node[ktiny,anchor=north] at (4.5,0) {warning reported};
+    \node[ktiny,anchor=north] at (7,0) {corrective action};
+    \draw[decorate,decoration={brace,amplitude=4pt},kristiania,thick] (2.1,2.45) -- (4.4,2.45) node[midway,above=4pt,font=\tiny,text=kristiania]{mum effect};
+    \draw[decorate,decoration={brace,amplitude=4pt},ink,thick] (4.6,2.45) -- (6.9,2.45) node[midway,above=4pt,font=\tiny,text=ink]{deaf effect};
+  \end{tikzpicture}

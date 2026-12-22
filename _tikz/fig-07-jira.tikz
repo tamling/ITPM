@@ -1,0 +1,28 @@
+% BU5300_Lecture7_v1.9.tex: In the tool: Burn-down and velocity charts in Jira
+\begin{tikzpicture}[font=\scriptsize]
+    \begin{scope}[x=0.36cm,y=0.0436cm]
+      \draw[kgrey,->] (0,0) -- (10.8,0) node[right,ktiny]{day};
+      \draw[kgrey,->] (0,0) -- (0,27.5) node[left,ktiny]{points};
+      \foreach \x in {0,5,10}{\node[ktiny,below] at (\x,0) {\x};}
+      \node[ktiny,left] at (0,22) {22};
+      \draw[kgrey,dashed] (0,22) -- (10,0);
+      \draw[kristiania,thick] (0,22) -| (2,19) -| (3,16) -| (4,19) -| (6,13) -| (7,10) -| (9,5) -- (10,5);
+      \draw[kristiania,-{Stealth[length=1.5mm]}] (5.2,25.3) -- (4.15,19.8);
+      \node[ktiny,anchor=west,text=kristiania] at (5.2,25.3) {scope added};
+      \node[ktiny,anchor=north east] at (4.4,9.35) {guideline};
+      \node[ktiny,anchor=west,text=kristiania] at (10.1,6) {remaining};
+      \node[klab,font=\scriptsize\bfseries] at (5.4,31.9) {Sprint burn-down};
+    \end{scope}
+    \begin{scope}[xshift=6.3cm,x=0.62cm,y=0.04cm]
+      \draw[kgrey,->] (0.4,0) -- (5.8,0) node[right,ktiny]{sprint};
+      \draw[kgrey,->] (0.4,0) -- (0.4,30) node[left,ktiny]{points};
+      \foreach \i/\c/\d in {1/20/18,2/24/23,3/22/20,4/26/25,5/24/22}{
+        \fill[kgrey!35] (\i-0.3,0) rectangle (\i-0.02,\c);
+        \fill[kristiania!75] (\i+0.02,0) rectangle (\i+0.3,\d);
+        \node[ktiny,below] at (\i,0) {\i};}
+      \draw[ink,dashed] (0.5,21.6) -- (5.6,21.6) node[right,ktiny,text=ink]{average 21.6};
+      \fill[kgrey!35] (6.0,15) rectangle (6.3,18.5); \node[ktiny,anchor=west] at (6.35,16.7) {commitment};
+      \fill[kristiania!75] (6.0,8) rectangle (6.3,11.5); \node[ktiny,anchor=west] at (6.35,9.7) {completed};
+      \node[klab,font=\scriptsize\bfseries] at (3.1,35) {Velocity chart};
+    \end{scope}
+  \end{tikzpicture}

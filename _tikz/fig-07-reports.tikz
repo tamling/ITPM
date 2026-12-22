@@ -1,0 +1,17 @@
+% BU5300_Lecture7_v1.9.tex: Reports and their audiences
+\begin{tikzpicture}[font=\scriptsize]
+    \kperson{0,0}{kgrey}{1.0} \kperson{0.42,0}{kgrey}{1.0} \kperson{0.84,0}{kgrey}{1.0}
+    \node[klab] at (0.42,0.85) {team};
+    \draw[arr] (1.2,0.3) -- (2.05,0.3);
+    \kdoc{2.2,0}{0.95} \node[ktiny] at (2.41,-0.22) {checkpoint report};
+    \draw[arr] (2.8,0.3) -- (3.65,0.3);
+    \kperson{4.1,0}{kristiania}{1.25}
+    \node[klab] at (4.1,0.95) {project manager};
+    \draw[arr] (4.55,0.3) -- (5.4,0.3);
+    \kdoc{5.55,0}{0.95} \node[ktiny] at (5.76,-0.22) {highlight report};
+    \draw[arr] (6.15,0.3) -- (7.0,0.3);
+    \kperson{7.4,0}{kgrey}{1.0} \kperson{7.82,0}{kgrey}{1.0} \kperson{8.24,0}{kgrey}{1.0}
+    \node[klab] at (7.82,0.85) {project board};
+    \draw[arr] (4.1,-0.12) -- (4.1,-0.62) -- (7.82,-0.62) -- (7.82,-0.12);
+    \node[ktiny,anchor=north,text=kristiania] at (5.96,-0.64) {exception report (forecast beyond tolerance)};
+  \end{tikzpicture}

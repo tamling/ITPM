@@ -1,0 +1,10 @@
+% BU5300_Lecture7_v1.9.tex: Release burn-up
+\begin{tikzpicture}[font=\scriptsize,x=0.9cm,y=0.0098cm]
+    \draw[kgrey,->] (0,0) -- (6.6,0) node[right,font=\tiny]{sprint};
+    \draw[kgrey,->] (0,0) -- (0,135) node[left,font=\tiny]{points};
+    \draw[kgrey,thick,dashed] plot coordinates {(0,100) (1,100) (2,105) (3,110) (4,115) (5,120) (6,120)};
+    \draw[kristiania,thick] plot coordinates {(0,0) (1,18) (2,41) (3,61) (4,86) (5,108)};
+    \foreach \x in {0,...,6}{\node[font=\tiny,text=kgrey] at (\x,-16) {\x};}
+    \node[font=\tiny,text=kgrey,anchor=west] at (6.1,120) {scope 120};
+    \node[font=\tiny,text=kristiania,anchor=west] at (5.1,100) {done 108};
+  \end{tikzpicture}
