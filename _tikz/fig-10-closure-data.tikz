@@ -1,0 +1,13 @@
+% BU5300_Lecture10_v1.9.tex: Closure data for future estimates
+\begin{tikzpicture}
+    \begin{axis}[width=8.6cm,height=2.8cm,ybar,bar width=10pt,ymin=0,ymax=190,
+      symbolic x coords={Management,Product,Testing,Hand-over},xtick=data,enlarge x limits=0.18,
+      axis lines*=left,ytick={0,50,100,150},tick label style={font=\tiny},
+      nodes near coords,nodes near coords style={font=\tiny},
+      ylabel={hours},ylabel style={font=\tiny},filllegend,
+      legend style={font=\tiny,draw=none,at={(1.03,0.5)},anchor=west},legend cell align=left]
+      \addplot[fill=kgrey!45,draw=none] coordinates {(Management,40) (Product,120) (Testing,50) (Hand-over,20)};
+      \addplot[fill=kristiania,draw=none] coordinates {(Management,46) (Product,162) (Testing,58) (Hand-over,24)};
+      \legend{planned,actual}
+    \end{axis}
+  \end{tikzpicture}

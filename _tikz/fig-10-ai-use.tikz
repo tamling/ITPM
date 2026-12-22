@@ -1,0 +1,8 @@
+% BU5300_Lecture10_v1.9.tex: Who uses generative AI at work
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \i/\v/\t in {0/100/{all respondents},1/41/{used ChatGPT for work},2/21/{used it for a core task}}{
+      \pgfmathsetmacro{\w}{0.028*\v}
+      \fill[kristiania!\the\numexpr 20+35*\i\relax] (-\w,{-\i*0.42}) rectangle (\w,{-\i*0.42-0.34});
+      \node[klab,anchor=east] at (-2.95,{-\i*0.42-0.17}) {\t};
+      \node[ktiny,anchor=west] at (2.95,{-\i*0.42-0.17}) {\v\,\%};}
+  \end{tikzpicture}

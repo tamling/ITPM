@@ -1,0 +1,15 @@
+% BU5300_Lecture10_v1.9.tex: Force-field analysis
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[ink,very thick] (0,0.1) -- (0,2.05);
+    \node[ktiny,above] at (0,2.05) {proposed change};
+    \node[klab,font=\scriptsize\bfseries,text=kristiania] at (-2.6,2.25) {driving forces};
+    \node[klab,font=\scriptsize\bfseries,text=kgrey] at (2.6,2.25) {restraining forces};
+    \foreach \y/\l/\t in {1.65/4/{accessibility for all visitors},1.05/3/{support of the centre manager},0.45/2/{lower printing cost}}{
+      \draw[kristiania,line width=3pt,-{Triangle[length=2.2mm,width=4.2mm]}] ({-\l*0.6-0.05},\y) -- (-0.09,\y);
+      \node[klab,anchor=east] at ({-\l*0.6-0.12},\y) {\t};
+      \node[ktiny,above] at ({-\l*0.3-0.05},{\y+0.07}) {\l};}
+    \foreach \y/\l/\t in {1.65/3/{habits of the staff},1.05/2/{fear of extra work},0.45/2/{weak mobile network}}{
+      \draw[kgrey,line width=3pt,-{Triangle[length=2.2mm,width=4.2mm]}] ({\l*0.6+0.05},\y) -- (0.09,\y);
+      \node[klab,anchor=west] at ({\l*0.6+0.12},\y) {\t};
+      \node[ktiny,above] at ({\l*0.3+0.05},{\y+0.07}) {\l};}
+  \end{tikzpicture}

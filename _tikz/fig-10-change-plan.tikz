@@ -1,0 +1,11 @@
+% BU5300_Lecture10_v1.9.tex: The change plan
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,thick] (0,0) -- (11,0);
+    \foreach \x/\t/\w/\e in {0.55/announce change/week -8/awareness,3.25/users test v0.9/week -6/desire,5.0/training/week -2/knowledge,8.0/coaching/week 2/ability,10.0/adoption review/week 6/reinforcement}{
+      \node[kring=8pt] at (\x,0) {};
+      \node[klab,above=3pt] at (\x,0.05) {\t};
+      \node[ktiny,below=3pt,align=center] at (\x,-0.05) {\w\\\e};}
+    \node[kdot=11pt] at (6.4,0) {};
+    \node[klab,font=\scriptsize\bfseries,text=kristiania,above=4pt] at (6.4,0.08) {go-live};
+    \node[ktiny,below=4pt] at (6.4,-0.08) {week 0};
+  \end{tikzpicture}

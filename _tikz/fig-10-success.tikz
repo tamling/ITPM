@@ -1,0 +1,10 @@
+% BU5300_Lecture10_v1.9.tex: Two kinds of success
+\begin{tikzpicture}[font=\scriptsize]
+    \node[kquad=gray!5,minimum width=3.3cm,minimum height=0.9cm] at (0,0) {\textbf{late, but used}\\[-1pt]{\tiny two weeks late; visitors use it}};
+    \node[kquad=kristiania!18,minimum width=3.3cm,minimum height=0.9cm] at (3.3,0) {\textbf{success}\\[-1pt]{\tiny on time; visitors use it}};
+    \node[kquad=gray!3,minimum width=3.3cm,minimum height=0.9cm] at (0,-0.9) {\textbf{failure}\\[-1pt]{\tiny late; paper maps stay}};
+    \node[kquad=kristiania!7,minimum width=3.3cm,minimum height=0.9cm] at (3.3,-0.9) {\textbf{on plan, unused}\\[-1pt]{\tiny on time; paper maps stay}};
+    \draw[kgrey,->] (-1.7,-1.4) -- (5.1,-1.4) node[right,ktiny,align=left]{project management\\success};
+    \draw[kgrey,->] (-1.7,-1.4) -- (-1.7,0.55) node[above,ktiny]{product success};
+    \node[ktiny,anchor=south east] at (4.95,0.47) {example, illustrative};
+  \end{tikzpicture}

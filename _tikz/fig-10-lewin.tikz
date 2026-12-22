@@ -1,0 +1,10 @@
+% BU5300_Lecture10_v1.9.tex: Lewin: Unfreezing, moving, freezing
+\begin{tikzpicture}[font=\scriptsize,x=1cm,y=1cm]
+    \draw[kgrey,->] (0,0) -- (9.6,0) node[right,ktiny]{time};
+    \draw[kgrey,->] (0,0) -- (0,2.0) node[midway,above,rotate=90,ktiny]{level of behaviour};
+    \foreach \x in {3,6}{\draw[kguide,dashed] (\x,0) -- (\x,2.0);}
+    \draw[kristiania,very thick] (0.1,0.55) -- (3,0.55) -- (6,1.5) -- (9.2,1.5);
+    \node[ktiny,above] at (1.55,0.58) {present level};
+    \node[ktiny,above] at (7.6,1.53) {new level};
+    \foreach \x/\t in {1.55/unfreezing,4.5/moving,7.6/freezing}{\node[klab,font=\scriptsize\bfseries,text=kristiania,anchor=south] at (\x,1.95) {\t};}
+  \end{tikzpicture}

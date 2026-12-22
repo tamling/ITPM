@@ -1,0 +1,11 @@
+% BU5300_Lecture10_v1.9.tex: Benefits after closure
+\begin{tikzpicture}[font=\scriptsize,x=1cm,y=0.88cm]
+    \draw[kgrey,->] (0,0) -- (9.6,0) node[right,ktiny]{time};
+    \draw[kgrey,->] (0,0) -- (0,2.0) node[midway,above,rotate=90,ktiny]{cumulative kroner};
+    \draw[kguide,dashed] (4,0) -- (4,1.95) node[above,ktiny]{closure};
+    \draw[kgrey,very thick] plot[smooth,tension=0.5] coordinates {(0,0) (1.5,0.35) (3,0.85) (4,1.05)} -- (9.2,1.15);
+    \draw[kristiania,very thick] plot[smooth,tension=0.6] coordinates {(4,0) (5.5,0.3) (7,0.9) (8.4,1.5) (9.2,1.8)};
+    \node[ktiny,anchor=west] at (9.25,1.15) {cost};
+    \node[ktiny,anchor=west,text=kristiania] at (9.25,1.8) {benefit};
+    \foreach \x/\y/\t in {5.5/0.3/{review 1},8.4/1.5/{review 2}}{\node[kring=7pt] at (\x,\y) {}; \node[ktiny,anchor=south east] at (\x-0.1,\y+0.08) {\t};}
+  \end{tikzpicture}

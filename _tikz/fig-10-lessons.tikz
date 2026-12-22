@@ -1,0 +1,13 @@
+% BU5300_Lecture10_v1.9.tex: Lessons learned
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\tiny\bfseries,text=kristiania] at (0,0) {lessons\\repository};
+    \foreach \a/\t [count=\i] in {90/capture in each phase,0/document with a template,-90/store centrally,180/apply in planning}{
+      \node[kdot=8pt] (p\i) at (\a:0.7) {};}
+    \node[klab,anchor=south] at (90:0.78) {capture in each phase, without blame};
+    \node[klab,anchor=west] at (0:0.83) {document with a template};
+    \node[klab,anchor=north] at (-90:0.78) {store centrally};
+    \node[klab,anchor=east] at (180:0.83) {apply in planning};
+    \foreach \i/\j in {1/2,2/3,4/1}{\draw[carr=25,shorten >=3pt,shorten <=3pt] (p\i) to (p\j);}
+    \draw[carr=25,shorten >=3pt,shorten <=3pt,dashed] (p3) to (p4);
+    \node[ktiny,text=kristiania,anchor=north east] at (-0.62,-0.45) {follow-through gap};
+  \end{tikzpicture}

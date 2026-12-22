@@ -1,0 +1,223 @@
+::: {#exr-10-kotter-interactive}
+## Kotter's eight steps, interactive
+
+Put Kotter's steps in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Create a sense of urgency",
+  "Form a guiding coalition",
+  "Develop a vision",
+  "Communicate the vision",
+  "Empower others to act",
+  "Create short-term wins",
+  "Consolidate and produce more change",
+  "Anchor the change in the culture"
+ ],
+ "explain": "First the reason and the people who lead, then the vision and its communication, then action and early results. Consolidating and anchoring come last, because victory declared too soon lets the old practices return.",
+ "ref": "sec-10-organisational-change",
+ "reflabel": "Organisational change",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-10-adkar-interactive}
+## The missing element, interactive
+
+Sort each statement of a user to the ADKAR element that is missing. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "a",
+   "label": "Awareness"
+  },
+  {
+   "id": "d",
+   "label": "Desire"
+  },
+  {
+   "id": "k",
+   "label": "Knowledge"
+  },
+  {
+   "id": "b",
+   "label": "Ability"
+  }
+ ],
+ "chips": [
+  {
+   "t": "\"Why can we not keep the paper maps?\"",
+   "b": "a"
+  },
+  {
+   "t": "\"Nobody told me that anything was wrong with the old way.\"",
+   "b": "a"
+  },
+  {
+   "t": "\"I know the reasons, but I do not want to take part.\"",
+   "b": "d"
+  },
+  {
+   "t": "\"I would like to use it. How does it work?\"",
+   "b": "k"
+  },
+  {
+   "t": "\"Nobody has shown us the new steps yet.\"",
+   "b": "k"
+  },
+  {
+   "t": "\"I passed the course, but at the desk I am still too slow.\"",
+   "b": "b"
+  }
+ ],
+ "explain": "Awareness: why. Desire: the decision to take part. Knowledge: how to change. Ability: doing it in daily work. A course helps only against missing knowledge.",
+ "ref": "sec-10-adoption",
+ "reflabel": "Resistance and adoption"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-10-strategy-interactive}
+## Four introduction strategies, interactive
+
+Sort each description to its introduction strategy. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "b",
+   "label": "Big bang"
+  },
+  {
+   "id": "s",
+   "label": "Staged"
+  },
+  {
+   "id": "p",
+   "label": "Pilot"
+  },
+  {
+   "id": "l",
+   "label": "Parallel"
+  }
+ ],
+ "chips": [
+  {
+   "t": "On Monday everybody works with the new system, and the old one is off",
+   "b": "b"
+  },
+  {
+   "t": "Everybody gets the booking module in March and the payment module in June",
+   "b": "s"
+  },
+  {
+   "t": "The system must be divisible into parts",
+   "b": "s"
+  },
+  {
+   "t": "One department gets the whole system first and reports defects",
+   "b": "p"
+  },
+  {
+   "t": "For a limited time, all data are entered in both systems",
+   "b": "l"
+  },
+  {
+   "t": "High effort, because two systems run at once",
+   "b": "l"
+  }
+ ],
+ "explain": "Big bang: one date for everybody. Staged: part of the system for everybody. Pilot: the whole system for part of the users. Parallel: old and new side by side for a limited time.",
+ "ref": "sec-10-going-live",
+ "reflabel": "Going live"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-10-change-plan-interactive}
+## A change plan in order, interactive
+
+Put the actions of the change plan in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Announce the change and explain why",
+  "Let users test an early version",
+  "Train the groups affected",
+  "Go live",
+  "Coach people at work",
+  "Review adoption and show short-term wins"
+ ],
+ "explain": "The actions before go-live build awareness, desire and knowledge; coaching builds ability, and the adoption review serves reinforcement.",
+ "ref": "sec-10-going-live",
+ "reflabel": "Going live",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-10-closing-interactive}
+## Closing a project, interactive
+
+Select everything that belongs to the closing phase of a project. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "Have the client accept the result",
+   "ok": true
+  },
+  {
+   "t": "Write the closing report with plan and actual values",
+   "ok": true
+  },
+  {
+   "t": "Store the actual hours per work package",
+   "ok": true
+  },
+  {
+   "t": "Settle the contracts and release the team",
+   "ok": true
+  },
+  {
+   "t": "Build the new functions the client asked for last week",
+   "ok": false
+  },
+  {
+   "t": "Measure the long-term benefits before the team may leave",
+   "ok": false
+  }
+ ],
+ "explain": "Acceptance, evaluation, securing experience and dissolution end a project. New requirements go into follow-up work, and long-term benefits are measured in reviews after closure by an owner who stays.",
+ "ref": "sec-10-closing",
+ "reflabel": "Closing the project"
+}
+</script>
+</div>
+```
+:::

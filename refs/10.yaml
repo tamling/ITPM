@@ -1,2 +1,200 @@
 # New sources of Chapter 10 (CSL YAML, same format as references.yaml).
-references: []
+references:
+- id: atlassian-nd-d
+  type: webpage
+  author: [{literal: Atlassian}]
+  title: Sprint retrospectives
+  container-title: Atlassian Team Playbook
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: baccarini1999
+  type: article-journal
+  author: [{family: Baccarini}]
+  issued: {date-parts: [[1999]]}
+  title: The logical framework method for defining project success
+  container-title: Project Management Journal
+  volume: 30
+  issue: 4
+  page: 25-32
+  x-missing: [given names, DOI]
+- id: beyer2016
+  type: book
+  editor: [{family: Beyer}, {family: Jones}, {family: Petoff}, {family: Murphy}]
+  issued: {date-parts: [[2016]]}
+  title: "Site reliability engineering: How Google runs production systems"
+  publisher: O'Reilly
+  x-missing: [given names, URL of the online edition]
+- id: blut2022
+  type: article-journal
+  author: [{family: Blut}, {family: Chong}, {family: Tsiga}, {family: Venkatesh}]
+  issued: {date-parts: [[2022]]}
+  container-title: Journal of the Association for Information Systems
+  volume: 23
+  issue: 1
+  page: 13-95
+  x-missing: [given names, title, DOI]
+- id: burnes2020
+  type: article-journal
+  author: [{family: Burnes}]
+  issued: {date-parts: [[2020]]}
+  container-title: Journal of Applied Behavioral Science
+  volume: 56
+  issue: 1
+  page: 32-59
+  x-missing: [given names, title, DOI]
+- id: cummings2016
+  type: article-journal
+  author: [{family: Cummings}, {family: Bridgman}, {family: Brown}]
+  issued: {date-parts: [[2016]]}
+  container-title: Human Relations
+  volume: 69
+  issue: 1
+  page: 33-60
+  x-missing: [given names, title, DOI]
+- id: davis1989
+  type: article-journal
+  author: [{family: Davis}]
+  issued: {date-parts: [[1989]]}
+  container-title: MIS Quarterly
+  volume: 13
+  issue: 3
+  page: 319-340
+  x-missing: [given names, title, DOI]
+- id: delisle2025
+  type: article-journal
+  author: [{family: Delisle}, {family: Marnewick}, {family: Romero-Torres}]
+  issued: {date-parts: [[2025]]}
+  container-title: International Journal of Information Systems and Project Management
+  volume: 13
+  issue: 4
+  number: e130403
+  x-missing: [given names, title, DOI]
+- id: din2009
+  type: standard
+  author: [{literal: Deutsches Institut für Normung}]
+  issued: {date-parts: [[2009]]}
+  number: DIN 69901-5:2009
+  x-missing: [title, publisher]
+- id: dowson2024
+  type: article-journal
+  author: [{family: Dowson}, {family: Unterhitzenberger}, {family: Bryde}]
+  issued: {date-parts: [[2024]]}
+  container-title: International Journal of Project Management
+  volume: 42
+  number: "102559"
+  x-missing: [given names, title, issue, DOI]
+- id: elrod2002
+  type: article-journal
+  author: [{family: Elrod}, {family: Tippett}]
+  issued: {date-parts: [[2002]]}
+  title: The "death valley" of change
+  container-title: Journal of Organizational Change Management
+  volume: 15
+  issue: 3
+  page: 273-291
+  x-missing: [given names, DOI]
+- id: flyvbjerg2023
+  type: book
+  author: [{family: Flyvbjerg}, {family: Gardner}]
+  issued: {date-parts: [[2023]]}
+  x-missing: [given names, title, publisher]
+- id: hiatt2006
+  type: book
+  author: [{family: Hiatt}]
+  issued: {date-parts: [[2006]]}
+  x-missing: [given names, title, publisher]
+- id: humlum2025
+  type: article-journal
+  author: [{family: Humlum}, {family: Vestergaard}]
+  issued: {date-parts: [[2025]]}
+  container-title: Proceedings of the National Academy of Sciences
+  volume: 122
+  issue: 1
+  number: e2414972121
+  x-missing: [given names, title, DOI]
+- id: kotter1995
+  type: article-journal
+  author: [{family: Kotter}]
+  issued: {date-parts: [[1995]]}
+  title: "Leading change: Why transformation efforts fail"
+  container-title: Harvard Business Review
+  volume: 73
+  issue: 2
+  page: 59-67
+  x-missing: [given names]
+- id: lewin1947
+  type: article-journal
+  author: [{family: Lewin}]
+  issued: {date-parts: [[1947]]}
+  title: Frontiers in group dynamics
+  container-title: Human Relations
+  volume: 1
+  issue: 1
+  page: 5-41
+  x-missing: [given names, DOI]
+- id: lunney2016
+  type: chapter
+  author: [{family: Lunney}, {family: Lueder}]
+  editor: [{family: Beyer}, {family: Jones}, {family: Petoff}, {family: Murphy}]
+  issued: {date-parts: [[2016]]}
+  title: "Postmortem culture: Learning from failure"
+  container-title: "Site reliability engineering: How Google runs production systems"
+  publisher: O'Reilly
+  x-missing: [given names, pages, URL of the online edition (Chapter 15)]
+- id: memmert2025
+  type: article-journal
+  author: [{family: Memmert}, {family: Soroko}, {family: Bittner}]
+  issued: {date-parts: [[2025]]}
+  container-title: Business & Information Systems Engineering
+  volume: 67
+  issue: 5
+  page: 615-635
+  x-missing: [given names, title, DOI]
+- id: ngereja2024
+  type: article-journal
+  author: [{family: Ngereja}, {family: Hussein}, {family: Wolff}]
+  issued: {date-parts: [[2024]]}
+  container-title: International Journal of Information Systems and Project Management
+  volume: 12
+  issue: 2
+  page: 70-86
+  x-missing: [given names, title, DOI]
+- id: peoplecert2023
+  type: book
+  author: [{literal: PeopleCert}]
+  issued: {date-parts: [[2023]]}
+  x-missing: [title (the PRINCE2 7 manual), publisher]
+- id: riksrevisjonen2024
+  type: report
+  author: [{literal: Riksrevisjonen}]
+  issued: {date-parts: [[2024]]}
+  title: Riksrevisjonens undersøkelse av Helseplattformen i Midt-Norge
+  number: Dokument 3:3 (2024-2025)
+  x-missing: [URL]
+- id: rogers2003
+  type: book
+  author: [{family: Rogers}]
+  issued: {date-parts: [[2003]]}
+  title: Diffusion of innovations
+  edition: 5
+  publisher: Free Press
+  x-missing: [given names]
+- id: valtonen2025
+  type: article-journal
+  author: [{family: Valtonen}, {family: Holopainen}]
+  issued: {date-parts: [[2025]]}
+  container-title: Information Technology & People
+  volume: 38
+  issue: 8
+  page: 42-72
+  x-missing: [given names, title, DOI]
+- id: venkatesh2003
+  type: article-journal
+  author: [{family: Venkatesh}]
+  issued: {date-parts: [[2003]]}
+  title: "User acceptance of information technology: Toward a unified view"
+  container-title: MIS Quarterly
+  volume: 27
+  issue: 3
+  page: 425-478
+  x-missing: [given names, co-authors, DOI]

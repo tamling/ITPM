@@ -1,0 +1,16 @@
+% BU5300_Lecture10_v1.9.tex: The final demo
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \i/\t/\l in {1/{theme and\\problem}/Ch.~1,2/{business\\case}/Ch.~2,3/{plan and\\progress}/{Ch.~3-7},4/{one user\\story, live}/{},5/{evidence: Tests,\\risks, users}/{Ch.~8-9},6/{change and\\next steps}/Ch.~10}{
+      \pgfmathsetmacro{\x}{(\i-1)*2.05}
+      \draw[kgrey,thick,rounded corners=3pt,fill=white] (\x-0.42,-0.68) rectangle (\x+0.42,0.68);
+      \draw[kgrey] (\x-0.12,0.58) -- (\x+0.12,0.58);
+      \node[klab,font=\scriptsize\bfseries,text=kristiania] at (\x,0.88) {\i};
+      \node[klab,font=\tiny,anchor=north] at (\x,-0.72) {\t};
+      \node[ktiny,text=kgrey] at (\x,-1.45) {\l};}
+    \kperson{0,-0.2}{kristiania}{0.9}
+    \foreach \h [count=\k] in {0.25,0.45,0.7}{\fill[kristiania!70] (2.05-0.33+\k*0.17,-0.45) rectangle (2.05-0.33+\k*0.17+0.12,-0.45+\h);}
+    \kdoc{3.92,-0.35}{0.95}
+    \fill[kristiania] (6.03,-0.25) -- (6.03,0.25) -- (6.43,0.0) -- cycle;
+    \node at (8.2,0.2) {\kcheck}; \node at (8.2,-0.15) {\kcheck}; \node at (8.2,-0.5) {\kcross};
+    \draw[kristiania,thick,->] (10.05,-0.4) -- (10.55,0.35);
+  \end{tikzpicture}

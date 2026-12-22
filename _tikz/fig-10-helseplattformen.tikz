@@ -1,0 +1,11 @@
+% BU5300_Lecture10_v1.9.tex: Case: Helseplattformen in Central Norway
+\begin{tikzpicture}[font=\scriptsize,x=2.6cm]
+    \draw[kgrey,->] (0,0) -- (4.15,0);
+    \foreach \y in {2021,2022,2023,2024,2025}{\draw[kgrey] ({\y-2021},0) -- ({\y-2021},-0.08); \node[ktiny,anchor=north] at ({\y-2021},-0.08) {\y};}
+    \draw[kristiania,thick,|-|] (0.875,0.78) -- (1.86,0.78) node[midway,above,font=\tiny\bfseries,text=kristiania] {+12 months};
+    \node[kring=8pt] at (0.875,0) {}; \node[klab,font=\tiny,anchor=south] at (0.875,0.1) {original plan\\Nov 2021};
+    \node[kring=8pt] at (1.29,0) {}; \node[klab,font=\tiny,anchor=north] at (1.29,-0.3) {revised date\\Apr 2022, postponed};
+    \node[kdot=10pt] at (1.86,0) {}; \node[klab,font=\tiny\bfseries,anchor=south,text=kristiania] at (1.86,0.12) {go-live St. Olavs\\12 Nov 2022};
+    \node[kdot=6pt,fill=kgrey] at (3.29,0) {}; \node[klab,font=\tiny,anchor=north] at (3.29,-0.3) {staff survey, Apr 2024: n = 379\\doctors, 355 nurses};
+    \node[kdot=6pt,fill=kgrey] at (3.79,0) {}; \node[klab,font=\tiny,anchor=south] at (3.79,0.1) {audit report\\Oct 2024};
+  \end{tikzpicture}
