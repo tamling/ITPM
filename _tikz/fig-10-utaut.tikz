@@ -1,0 +1,13 @@
+% BU5300_Lecture10_v1.9.tex: Unified theory of acceptance and use of technology
+\begin{tikzpicture}[font=\tiny]
+    \node[cons] (pe) at (0,0.8) {performance\\expectancy};
+    \node[cons] (ee) at (2.45,0.8) {effort\\expectancy};
+    \node[cons] (si) at (4.9,0.8) {social\\influence};
+    \node[cons] (fc) at (7.6,0.8) {facilitating\\conditions};
+    \node[cons,fill=kristiania!25] (bi) at (2.45,-0.35) {behavioural\\intention};
+    \node[cons,fill=kristiania,text=white] (ub) at (7.6,-0.35) {use\\behaviour};
+    \foreach \n in {pe,ee,si}{\draw[arr,-{Stealth[length=1.8mm]}] (\n.south) -- (bi.north);}
+    \draw[arr,-{Stealth[length=1.8mm]}] (bi.east) -- (ub.west);
+    \draw[arr,-{Stealth[length=1.8mm]}] (fc.south) -- (ub.north);
+    \node[ktiny,align=left,anchor=west] (mo) at (9.0,0.22) {four moderators,\\each on some paths:\\Gender, age,\\experience,\\voluntariness};
+  \end{tikzpicture}

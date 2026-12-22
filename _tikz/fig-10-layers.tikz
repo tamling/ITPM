@@ -1,0 +1,8 @@
+% BU5300_Lecture10_v1.9.tex: Information systems change organisations
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \r/\c/\t in {1.9/kristiania!6/{structure, reporting lines},1.38/kristiania!14/{roles, skills},0.9/kristiania!28/{processes, equipment}}{
+      \fill[\c] (0,0) ellipse ({\r*2.1} and {\r*0.6});
+      \node[klab,font=\tiny,anchor=north] at (0,{\r*0.6-0.02}) {\t};}
+    \fill[kristiania] (0,-0.1) ellipse (0.85 and 0.2);
+    \node[text=white,font=\tiny\bfseries] at (0,-0.1) {new system};
+  \end{tikzpicture}

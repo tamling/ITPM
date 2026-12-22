@@ -1,0 +1,10 @@
+% BU5300_Lecture10_v1.9.tex: Project management and change management
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kgrey,opacity=0.16] (0,0) ellipse (2.4 and 0.95);
+    \fill[kristiania,opacity=0.18] (3.0,0) ellipse (2.4 and 0.95);
+    \node[klab,font=\scriptsize\bfseries] at (-0.95,0.2) {project\\management};
+    \node[ktiny,text=ink] at (-0.95,-0.4) {implementation};
+    \node[klab,font=\scriptsize\bfseries,text=kristiania] at (3.95,0.2) {change\\management};
+    \node[ktiny,text=ink] at (3.95,-0.4) {adoption};
+    \node[klab,font=\tiny\bfseries] at (1.5,0) {leadership,\\culture,\\support,\\learning};
+  \end{tikzpicture}

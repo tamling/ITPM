@@ -1,0 +1,8 @@
+% BU5300_Lecture10_v1.9.tex: Kotter's eight steps
+\begin{tikzpicture}[font=\tiny]
+    \foreach \i/\t in {1/{sense of\\urgency},2/{guiding\\coalition},3/{vision},4/{communicate\\the vision},5/{empower\\others},6/{short-term\\wins},7/{consolidate,\\more change},8/{anchor in\\the culture}}{
+      \pgfmathsetmacro{\h}{0.13*\i}
+      \fill[kristiania!\the\numexpr 8+11*\i\relax] ({(\i-1)*1.45},0) rectangle ({\i*1.45-0.06},\h);
+      \node[klab,font=\tiny,anchor=south] at ({(\i-0.5)*1.45-0.03},\h) {\textbf{\i}\\\t};}
+    \draw[kgrey,->] (0,-0.12) -- (11.8,-0.12) node[right,ktiny]{time};
+  \end{tikzpicture}

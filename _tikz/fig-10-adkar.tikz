@@ -1,0 +1,12 @@
+% BU5300_Lecture10_v1.9.tex: ADKAR: Change in the individual
+\begin{tikzpicture}[font=\scriptsize,x=0.95cm,y=0.31cm]
+    \foreach \l/\v [count=\i] in {awareness/4,desire/2,knowledge/3,ability/2,reinforcement/1}{
+      \node[klab,anchor=east] at (-0.1,-\i) {\l};
+      \ifnum\i=2 \fill[kristiania] (0,-\i-0.32) rectangle (\v,-\i+0.32);
+      \else\ifnum\i<2 \fill[kgrey!45] (0,-\i-0.32) rectangle (\v,-\i+0.32);
+      \else \fill[kristiania!30] (0,-\i-0.32) rectangle (\v,-\i+0.32);\fi\fi
+      \node[ktiny,anchor=west] at (\v+0.05,-\i) {\v};}
+    \foreach \t in {1,...,5}{\node[ktiny] at (\t,-5.95) {\t};}
+    \node[klab,text=kristiania,anchor=west] at (5.4,-2) {barrier point: Desire};
+    \node[ktiny,text=kgrey,anchor=west,align=left] at (5.4,-3.2) {Illustrative profile (scale 1-5);\\barrier point = first element scored 3 or lower.};
+  \end{tikzpicture}

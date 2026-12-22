@@ -1,0 +1,20 @@
+% BU5300_Lecture10_v1.9.tex: Introducing the product
+\begin{tikzpicture}[font=\scriptsize,yscale=0.85]
+    \fill[kgrey!45] (0,0.5) rectangle (0.3,0.62); \node[ktiny,anchor=west] at (0.35,0.56) {old system};
+    \fill[kristiania] (2.1,0.5) rectangle (2.4,0.62); \node[ktiny,anchor=west] at (2.45,0.56) {new system};
+    \fill[kristiania!35] (4.2,0.5) rectangle (4.5,0.62); \node[ktiny,anchor=west] at (4.55,0.56) {one part or pilot group (schematic durations)};
+    \foreach \y/\t/\n in {0/big bang/{short introduction; high risk},-0.45/staged/{system must be divisible},-0.9/pilot/{pilot users must cooperate},-1.35/parallel/{two systems run; high effort}}{
+      \node[klab,anchor=east] at (-0.1,\y) {\t};
+      \node[ktiny,anchor=west] at (7.3,\y) {\n};}
+    % big bang
+    \fill[kgrey!45] (0,0.02) rectangle (3.5,0.15); \fill[kristiania] (3.5,-0.15) rectangle (7,-0.02);
+    % staged
+    \fill[kgrey!45] (0,-0.43) rectangle (1.75,-0.30); \fill[kgrey!30] (1.75,-0.43) rectangle (3.5,-0.30); \fill[kgrey!15] (3.5,-0.43) rectangle (5.25,-0.30);
+    \fill[kristiania!35] (1.75,-0.60) rectangle (3.5,-0.47); \fill[kristiania!65] (3.5,-0.60) rectangle (5.25,-0.47); \fill[kristiania] (5.25,-0.60) rectangle (7,-0.47);
+    % pilot
+    \fill[kgrey!45] (0,-0.88) rectangle (4.5,-0.75);
+    \fill[kristiania!35] (2.2,-1.05) rectangle (4.5,-0.92); \fill[kristiania] (4.5,-1.05) rectangle (7,-0.92);
+    % parallel
+    \fill[kgrey!45] (0,-1.33) rectangle (5.0,-1.20); \fill[kristiania] (2.5,-1.50) rectangle (7,-1.37);
+    \draw[kgrey,->] (0,-1.7) -- (7.15,-1.7) node[right,ktiny]{time};
+  \end{tikzpicture}

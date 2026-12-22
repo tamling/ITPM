@@ -1,0 +1,10 @@
+% BU5300_Lecture10_v1.9.tex: Technology acceptance model (TAM)
+\begin{tikzpicture}[font=\tiny]
+    \node[cons] (eou) at (0,0) {perceived\\ease of use};
+    \node[cons] (pu) at (3.1,0) {perceived\\usefulness};
+    \node[cons,fill=kristiania,text=white] (use) at (6.2,0) {usage};
+    \draw[arr,-{Stealth[length=1.8mm]}] (eou.east) -- (pu.west);
+    \draw[arr,very thick,-{Stealth[length=2.2mm]}] (pu.east) -- (use.west);
+    \draw[arr,dashed,-{Stealth[length=1.8mm]}] (eou.south) to[bend right=14] (use.south);
+    \node[ktiny,anchor=west,align=left] at (7.5,0) {thick: Stronger link to usage;\\thin: Ease of use acts\\on usefulness;\\dashed: Weaker direct link};
+  \end{tikzpicture}
