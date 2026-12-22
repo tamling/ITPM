@@ -32,6 +32,28 @@ The objectives follow the three categories of the Norwegian qualifications frame
 Lectures, guest lectures and the part of the course project each one feeds. Dates are on Canvas.
 :::
 
+## The required reading {#sec-required-reading .unnumbered}
+
+Read the texts for a lecture before you come to it. Two course books run through the whole course: Cadle and Yeates [-@cadle2008], C&Y in the table, and Kodukula and Vinueza [-@kodukula2025], K&V.
+
+::: {#tbl-required-reading}
+| Lecture | Course books | Article or guide |
+|:--------|:------------------------------------------|:--------------------------|
+| 1 | C&Y, Chapters 1-2; K&V, Chapter 2 (pp. 9-26) | @varajao2021 |
+| 2 | C&Y, Chapters 3-4; K&V, pp. 118-120 | Holgeid and Jørgensen [-@holgeid2020] |
+| 3 | C&Y, Chapter 6; K&V, Chapter 8 (pp. 105-112) | Reiff and Schlegel [-@reiff2022] |
+| 4 | K&V, Chapter 13 (pp. 213-222) | Scrum Guide [@schwaber2020]; @stray2025 |
+| 5 | C&Y, Chapters 7, 8 and 10; K&V, pp. 123-125, 140-149 | Barcaui and Monat [-@barcaui2023] |
+| 6 | C&Y, Chapter 9; K&V, pp. 144-145, 152-154, 252-256 | @flyvbjerg2022 |
+| 7 | C&Y, Chapters 11-13; K&V, pp. 178-197 | @philipp2022 |
+| 8 | C&Y, Chapters 14-15; K&V, pp. 163-172 | @schlegel2023 |
+| 9 | C&Y, Chapters 18 and 21; K&V, pp. 125-137, 174-178 | @alami2023 |
+| 10 | C&Y, Chapter 20; K&V, pp. 21-24, 199-211 | @ngereja2024 |
+| 11 | None | Exam description, guidance for students and assessment rubric on Canvas |
+
+The required reading per lecture. The reading list on Canvas is binding.
+:::
+
 ## The milestones {#sec-milestones .unnumbered}
 
 Lectures 1 to 10 each add one milestone, and each milestone feeds a section of the project proposal. The product grows from v0.1 after Lecture 3 to v1.0 at the final demo.
@@ -56,3 +78,7 @@ The ten milestones of the course project. SDG = Sustainable Development Goal; WC
 ## Assessment {#sec-assessment .unnumbered}
 
 BU5300 is assessed by an individual portfolio exam with elements completed in groups. The exam description and the assessment rubric on Canvas are binding; this script does not repeat them.
+
+## References {#sec-how-to-use-references .unnumbered}
+
+<div id="refs"></div>

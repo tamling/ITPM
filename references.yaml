@@ -18,13 +18,12 @@ references:
   x-check: verified
 - id: abgeordnetenhaus2021
   type: report
-  author: [{literal: Abgeordnetenhaus von Berlin}]
+  author: [{literal: Abgeordnetenhaus Berlin}]
   issued: {date-parts: [[2021]]}
-  title: Bericht des 2. Untersuchungsausschusses <span class="nodecor">[Report of the 2nd committee of inquiry]</span>
+  title: Bericht des 2. Untersuchungsausschusses des Abgeordnetenhauses von Berlin – 18. Wahlperiode – zur Aufklärung der Ursachen, Konsequenzen und Verantwortung für die Kosten- und Terminüberschreitungen des im Bau befindlichen Flughafens Berlin Brandenburg „Willy Brandt“ (BER) – Untersuchung II <span class="nodecor">[Report of the 2nd committee of inquiry on the cost and schedule overruns of Berlin Brandenburg Airport]</span>
   number: Drucksache 18/4010
-  URL: https://www.parlament-berlin.de/ados/18/IIIPlen/vorgang/d18-4010.pdf
-  x-check: partial
-  x-missing: [full wording of the title page]
+  URL: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/DruckSachen/d18-4010.pdf
+  x-check: verified
 - id: adair1973
   type: book
   author: [{family: Adair, given: John}]
@@ -168,7 +167,7 @@ references:
   accessed: {date-parts: [[2026, 12, 7]]}
   title: What is the sprint burndown report?
   container-title: Atlassian Support
-  URL: https://support.atlassian.com/jira-software-cloud/docs/what-is-the-sprint-burndown-report/
+  URL: https://support.atlassian.com/jira-software-cloud/docs/view-and-understand-the-team-managed-sprint-burndown-chart/
   x-check: verified
 - id: baccarini1999
   type: article-journal
@@ -261,8 +260,7 @@ references:
   issue: 1
   page: 13-95
   DOI: 10.17705/1jais.00719
-  x-check: partial
-  x-missing: [spelling of third author's family name]
+  x-check: verified
 - id: boehm1981
   type: book
   author: [{family: Boehm, given: Barry W.}]
@@ -352,7 +350,7 @@ references:
   author: [{family: Brooks, given: Frederick P., suffix: Jr.}]
   issued: {date-parts: [[1995]]}
   title: 'The mythical man-month: Essays on software engineering'
-  edition: 2
+  edition: Anniversary ed.
   publisher: Addison-Wesley
   x-check: verified
 - id: broomandi2026
@@ -373,16 +371,16 @@ references:
   type: webpage
   author: [{literal: Høyskolen Kristiania}]
   issued: {date-parts: [[2027]]}
-  title: 'BU5300 IT Project Management: Exam description 2027'
+  title: 'BU5300 IT Project Management: Exam description, spring 2027'
   container-title: Canvas
-  x-missing: [exact title, URL]
+  x-check: verified
 - id: bu5300-2027c
   type: webpage
   author: [{literal: Høyskolen Kristiania}]
   issued: {date-parts: [[2027]]}
-  title: 'BU5300 IT Project Management: Guidance for students 2027'
+  title: 'BU5300 IT Project Management: Guidance for students, spring 2027'
   container-title: Canvas
-  x-missing: [exact title, URL]
+  x-check: verified
 - id: burnes2020
   type: article-journal
   author: [{family: Burnes, given: Bernard}]
@@ -443,8 +441,7 @@ references:
   container-title: National Contract Management Journal
   volume: 25
   page: 7-15
-  x-check: partial
-  x-missing: [issue]
+  x-check: verified
 - id: cohn2009
   type: book
   author: [{family: Cohn, given: Mike}]
@@ -677,16 +674,17 @@ references:
   author: [{family: Flyvbjerg, given: Bent}, {family: Gardner, given: Dan}]
   issued: {date-parts: [[2023]]}
   title: 'How big things get done: The surprising factors that determine the fate of every project, from home renovations to space exploration and everything in between'
-  publisher: Currency
+  publisher: Crown Currency
   x-check: verified
 - id: fornebubanen2022
   type: webpage
   author: [{literal: Fornebubanen}]
   issued: {date-parts: [[2022, 4, 1]]}
-  title: '[Press release on the new cost frames and the later completion of Fornebubanen]'
+  title: Ekstern kvalitetssikring viser økte kostnader og forsinkelser for Fornebubanen <span class="nodecor">[External quality assurance shows higher costs and delays for the Fornebu Line]</span>
+  genre: Press release
   publisher: Oslo kommune
-  x-check: partial
-  x-missing: [title of the press release, URL]
+  URL: https://www.oslo.kommune.no/get-file/111333/919d01533db7f638c6c1d22332a0d1cfc11c61a53f22ad5575d6ae0f581f3294
+  x-check: verified
   language: 'no'
 - id: forskrift2013
   type: webpage
@@ -702,8 +700,8 @@ references:
   type: post-weblog
   author: [{family: Fowler, given: Martin}]
   issued: {date-parts: [[2013, 8, 21]]}
-  title: Given when then
-  container-title: martinfowler.com
+  title: GivenWhenThen
+  container-title: <span class="nocase">martinfowler.com</span>
   URL: https://martinfowler.com/bliki/GivenWhenThen.html
   x-check: verified
 - id: gao2014
@@ -734,8 +732,7 @@ references:
   volume: 13
   issue: 70
   URL: https://accu.org/journals/overload/13/70/gilb_299
-  x-check: partial
-  x-missing: [page]
+  x-check: verified
 - id: github-nd-a
   type: webpage
   author: [{literal: GitHub}]
@@ -834,8 +831,7 @@ references:
   accessed: {date-parts: [[2026, 12, 7]]}
   title: Set goals with OKRs
   URL: https://rework.withgoogle.com/en/guides/set-goals-with-okrs
-  x-check: partial
-  x-missing: [publication year on Google's own page]
+  x-check: verified
 - id: gren2021
   type: article-journal
   author: [{family: Gren, given: Lucas}, {family: Berntsson Svensson, given: Richard}]
@@ -1130,8 +1126,7 @@ references:
   issue: 9
   page: 3523-3539
   DOI: 10.1109/TSE.2021.3099532
-  x-check: partial
-  x-missing: [given names of authors 16-20 to check]
+  x-check: verified
 - id: kujala2003
   type: article-journal
   author: [{family: Kujala, given: Sari}]
@@ -1184,7 +1179,7 @@ references:
   type: article-journal
   author: [{family: Loureiro, given: Elsa}, {family: Gomes, given: Bruna}, {family: Varajão, given: João}, {family: Silva, given: Cândida}]
   issued: {date-parts: [[2024]]}
-  title: Information systems project success surveys - Insights from the last 30 years
+  title: 'Information systems project success surveys: Insights from the last 30 years'
   container-title: Heliyon
   volume: 10
   issue: 23
@@ -1200,8 +1195,7 @@ references:
   container-title: 'Site reliability engineering: How Google runs production systems'
   publisher: O'Reilly Media
   URL: https://sre.google/sre-book/postmortem-culture/
-  x-check: partial
-  x-missing: [page]
+  x-check: verified
 - id: majanoja2026
   type: article-journal
   author: [{family: Majanoja, given: Anne-Maarit}, {family: Leppänen, given: Ville}]
@@ -1399,23 +1393,23 @@ references:
   issued: {date-parts: [[2013]]}
   title: 'Universal Credit: Early progress'
   number: HC 621
-  URL: https://www.nao.org.uk/reports/universal-credit-early-progress/
+  URL: https://www.nao.org.uk/wp-content/uploads/2013/09/10132-001-Universal-credit.pdf
   x-check: verified
 - id: nao2018
   type: report
   author: [{literal: National Audit Office}]
   issued: {date-parts: [[2018]]}
-  title: Rolling out Universal Credit
+  title: 'Rolling out Universal Credit: Summary'
   number: HC 1123
-  URL: https://www.nao.org.uk/reports/rolling-out-universal-credit/
+  URL: https://www.nao.org.uk/wp-content/uploads/2018/06/Rolling-out-Universal-Credit-Summary.pdf
   x-check: verified
 - id: nao2024
   type: report
   author: [{literal: National Audit Office}]
   issued: {date-parts: [[2024]]}
-  title: Progress in implementing Universal Credit
+  title: 'Progress in implementing Universal Credit: Summary'
   number: HC 552
-  URL: https://www.nao.org.uk/reports/progress-in-implementing-universal-credit/
+  URL: https://www.nao.org.uk/wp-content/uploads/2024/02/progress-in-implementing-universal-credit-summary.pdf
   x-check: verified
 - id: ngereja2024
   type: article-journal
@@ -1512,9 +1506,8 @@ references:
   title: 'Benefits and challenges of generative AI in software development: A survey-based study'
   container-title: Empowering the interdisciplinary role of ISD in addressing contemporary issues in digital transformation (ISD2025 Proceedings)
   publisher: University of Gdańsk, Department of Business Informatics & University of Belgrade, Faculty of Organizational Sciences
-  URL: https://aisel.aisnet.org/isd2014/proceedings2025/managingdevops/4/
-  x-check: partial
-  x-missing: [DOI]
+  DOI: 10.62036/ISD.2025.4
+  x-check: verified
 - id: pearce2025
   type: article-journal
   author: [{family: Pearce, given: Hammond}, {family: Ahmad, given: Baleegh}, {family: Tan, given: Benjamin}, {family: Dolan-Gavitt, given: Brendan}, {family: Karri, given: Ramesh}]
@@ -1531,8 +1524,8 @@ references:
   author: [{literal: PeopleCert}]
   issued: {date-parts: [[2023]]}
   title: 'PRINCE2 7: Managing successful projects'
-  x-check: partial
-  x-missing: [title confirmed by publisher or library catalogue]
+  publisher: PeopleCert International
+  x-check: verified
 - id: pereira2022
   type: article-journal
   author: [{family: Pereira, given: Jaime}, {family: Varajão, given: João}, {family: Takagi, given: Nilton}]
@@ -1586,9 +1579,8 @@ references:
   title: Automation of selected processes in IT project management with natural language processing
   container-title: Empowering the interdisciplinary role of ISD in addressing contemporary issues in digital transformation (ISD2025 Proceedings)
   publisher: University of Gdańsk, Department of Business Informatics & University of Belgrade, Faculty of Organizational Sciences
-  URL: https://aisel.aisnet.org/isd2014/proceedings2025/managingdevops/3/
-  x-check: partial
-  x-missing: [DOI, given name of second author]
+  DOI: 10.62036/ISD.2025.3
+  x-check: verified
 - id: porter1996
   type: article-journal
   author: [{family: Porter, given: Michael E.}]
@@ -1644,7 +1636,7 @@ references:
   type: article-journal
   author: [{family: Reiff, given: Janine}, {family: Schlegel, given: Dennis}]
   issued: {date-parts: [[2022]]}
-  title: Hybrid project management – a systematic literature review
+  title: 'Hybrid project management: A systematic literature review'
   container-title: International Journal of Information Systems and Project Management
   volume: 10
   issue: 2
@@ -1685,10 +1677,10 @@ references:
   title: 'On reluctance to communicate undesirable information: The MUM effect'
   container-title: Sociometry
   volume: 33
+  issue: 3
   page: 253-263
   DOI: 10.2307/2786156
-  x-check: partial
-  x-missing: [issue]
+  x-check: verified
 - id: royce1970
   type: paper-conference
   author: [{family: Royce, given: Winston W.}]
@@ -1748,9 +1740,9 @@ references:
   issued: {date-parts: [[2025]]}
   title: 'Vibe coding: Programming through conversation with artificial intelligence'
   container-title: Proceedings of the 36th Annual Workshop of the Psychology of Programming Interest Group (PPIG 2025)
-  URL: https://www.ppig.org/files/2025-PPIG-36th-sarkar.pdf
-  x-check: partial
-  x-missing: [page]
+  page: 87-118
+  URL: https://www.ppig.org/papers/2025-ppig-36th-sarkar/
+  x-check: verified
 - id: savage1951
   type: article-journal
   author: [{family: Savage, given: L. J.}]
@@ -1766,11 +1758,10 @@ references:
   type: webpage
   author: [{literal: Scaled Agile}]
   accessed: {date-parts: [[2026, 12, 7]]}
-  title: Agile Release Train
+  title: Agile release train
   container-title: Scaled Agile Framework
-  URL: https://www.scaledagileframework.com/agile-release-train
-  x-check: partial
-  x-missing: [page URL on framework.scaledagile.com]
+  URL: https://framework.scaledagile.com/agile-release-train
+  x-check: verified
 - id: schlauderer2015
   type: paper-conference
   author: [{family: Schlauderer, given: Sebastian}, {family: Overhage, given: Sven}, {family: Fehrenbach, given: Björn}]
@@ -1789,8 +1780,7 @@ references:
   issue: 3
   page: 25-40
   DOI: 10.12821/ijispm110302
-  x-check: partial
-  x-missing: [page]
+  x-check: verified
 - id: schmidt2001
   type: article-journal
   author: [{family: Schmidt, given: Roy C.}, {family: Lyytinen, given: Kalle}, {family: Keil, given: Mark}, {family: Cule, given: Paul E.}]
@@ -1831,7 +1821,7 @@ references:
   author: [{family: Schwaber, given: Ken}, {family: Sutherland, given: Jeff}]
   issued: {date-parts: [[2020]]}
   title: 'The Scrum Guide: The definitive guide to Scrum: The rules of the game'
-  URL: https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
+  URL: https://scrumguides.org/scrum-guide.html
   x-check: verified
 - id: scott2012
   type: paper-conference
@@ -2054,7 +2044,7 @@ references:
   edition: 4
   publisher: Springer
   DOI: 10.1007/978-3-642-16127-8
-  x-check: partial
+  x-check: verified
 - id: wiegers2013
   type: book
   author: [{family: Wiegers, given: Karl}, {family: Beatty, given: Joy}]

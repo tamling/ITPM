@@ -18,3 +18,5 @@ by name or handle.
 - Chapter 11 drafted from Lecture 11 (v1.9).
 - All citations and reference lists in APA 7, generated from
   `references.yaml`; every chapter prints its own list.
+- How to use this script: Required reading per lecture (Course overview v1.1).
+- Bibliography aligned with the reading list v1.7.
