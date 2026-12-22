@@ -31,14 +31,14 @@ references:
   type: webpage
   author: [{literal: Høyskolen Kristiania}]
   issued: {date-parts: [[2027]]}
-  title: BU5300 IT Project Management: Exam description 2027
+  title: "BU5300 IT Project Management: Exam description 2027"
   container-title: Canvas
   x-missing: [exact title, URL]
 - id: bu5300-2027c
   type: webpage
   author: [{literal: Høyskolen Kristiania}]
   issued: {date-parts: [[2027]]}
-  title: BU5300 IT Project Management: Guidance for students 2027
+  title: "BU5300 IT Project Management: Guidance for students 2027"
   container-title: Canvas
   x-missing: [exact title, URL]
 - id: calikli2025
