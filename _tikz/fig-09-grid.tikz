@@ -1,0 +1,16 @@
+% BU5300_Lecture9_v1.8.tex: The power-interest grid
+\begin{tikzpicture}[font=\scriptsize,x=1cm,y=0.86cm]
+    \fill[gray!6] (0,1) rectangle (2.7,2); \fill[kristiania!18] (2.7,1) rectangle (5.4,2);
+    \fill[gray!3] (0,0) rectangle (2.7,1); \fill[kristiania!7] (2.7,0) rectangle (5.4,1);
+    \draw[white,thick] (2.7,0) -- (2.7,2) (0,1) -- (5.4,1);
+    \node[ktiny,anchor=north west,font=\tiny\bfseries] at (0.02,1.98) {keep satisfied};
+    \node[ktiny,anchor=north east,font=\tiny\bfseries,text=kristiania] at (5.38,1.98) {key players};
+    \node[ktiny,anchor=south west,font=\tiny\bfseries] at (0.02,0.02) {minimal effort};
+    \node[ktiny,anchor=south east,font=\tiny\bfseries] at (5.38,0.02) {keep informed};
+    \draw[kgrey,->] (0,0) -- (5.7,0) node[right,ktiny]{interest};
+    \draw[kgrey,->] (0,0) -- (0,2.25) node[above,ktiny]{power};
+    \node[kdot=5pt] at (3.65,1.62) {}; \node[ktiny,anchor=east] at (3.58,1.62) {lecturer};
+    \foreach \x/\y/\l in {1.0/1.3/data provider,3.65/0.55/disability group}{
+      \node[kdot=5pt] at (\x,\y) {}; \node[ktiny,anchor=west] at (\x+0.07,\y) {\l};}
+    \node[kdot=5pt] at (4.95,1.3) {}; \node[ktiny,anchor=east] at (4.88,1.3) {users, project group};
+  \end{tikzpicture}

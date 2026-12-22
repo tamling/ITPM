@@ -1,0 +1,16 @@
+% BU5300_Lecture9_v1.8.tex: Case: Google's Project Aristotle
+\begin{tikzpicture}[font=\scriptsize]
+    % sample: 180 teams
+    \fill[kristiania] (0,0.2) rectangle (2.875,0.52);
+    \fill[kgrey!40] (2.875,0.2) rectangle (4.5,0.52);
+    \node[font=\tiny\bfseries,text=white] at (1.44,0.36) {115 engineering};
+    \node[font=\tiny\bfseries,text=ink] at (3.69,0.36) {65 sales};
+    \node[ktiny,anchor=south west] at (0,0.54) {n = 180 teams, 3 to 50 members (median 9)};
+    % ranking of the five dynamics
+    \foreach \t [count=\i] in {psychological safety,dependability,structure and clarity,meaning,impact}{
+      \pgfmathsetmacro{\x}{5.2+(\i-1)*1.75} \pgfmathsetmacro{\h}{0.45}
+      \ifnum\i=1 \fill[kristiania] (\x,0) rectangle (\x+1.65,\h); \node[font=\tiny\bfseries,text=white] at (\x+0.82,0.15) {\i};
+      \else \fill[kristiania!\the\numexpr 45-7*\i\relax] (\x,0) rectangle (\x+1.65,\h); \node[font=\tiny\bfseries,text=ink] at (\x+0.82,0.15) {\i};\fi
+      \node[klab,font=\tiny,anchor=south] at (\x+0.82,\h) {\t};}
+    \node[ktiny,anchor=north] at (9.5,-0.03) {in order of importance; rank only, no effect sizes published};
+  \end{tikzpicture}

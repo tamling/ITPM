@@ -1,0 +1,237 @@
+::: {#exr-09-grid-interactive}
+## A place in the grid, interactive
+
+Sort each stakeholder of a new hospital app to its field in the power-interest grid. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "k",
+   "label": "Key players"
+  },
+  {
+   "id": "s",
+   "label": "Keep satisfied"
+  },
+  {
+   "id": "i",
+   "label": "Keep informed"
+  },
+  {
+   "id": "m",
+   "label": "Minimal effort"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Sponsor who pays for the app and asks for news every week",
+   "b": "k"
+  },
+  {
+   "t": "Nurses who will use the app daily and can refuse it",
+   "b": "k"
+  },
+  {
+   "t": "Regulator who can stop the app but has not asked about it",
+   "b": "s"
+  },
+  {
+   "t": "Patient association that is keen to help but decides nothing",
+   "b": "i"
+  },
+  {
+   "t": "Retired engineer who follows every step of the project but has no say",
+   "b": "i"
+  },
+  {
+   "t": "Company in another town that has heard of the app once",
+   "b": "m"
+  }
+ ],
+ "explain": "Ask two questions for each stakeholder: Can it change or stop the project? Does it care? High power makes a key stakeholder, whether the interest is high or low.",
+ "ref": "sec-09-analysis",
+ "reflabel": "Analysing stakeholders"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-09-conflict-types-interactive}
+## Three types of conflict, interactive
+
+Sort each quarrel by its type. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "t",
+   "label": "Task conflict"
+  },
+  {
+   "id": "p",
+   "label": "Process conflict"
+  },
+  {
+   "id": "r",
+   "label": "Relationship conflict"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Does \"fast\" in the requirement mean one second or five?",
+   "b": "t"
+  },
+  {
+   "t": "Is the design good enough for the release?",
+   "b": "t"
+  },
+  {
+   "t": "Who writes the test report?",
+   "b": "p"
+  },
+  {
+   "t": "Why did the other team get the only tester?",
+   "b": "p"
+  },
+  {
+   "t": "\"I will not sit in a room with him again.\"",
+   "b": "r"
+  },
+  {
+   "t": "\"She always has to have the last word.\"",
+   "b": "r"
+  }
+ ],
+ "explain": "Task conflicts concern the work itself, process conflicts how the project is run, and relationship conflicts the persons.",
+ "ref": "sec-09-conflict",
+ "reflabel": "Conflict and negotiation"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-09-test-record-interactive}
+## A clean test record, interactive
+
+Select every note that follows the course rule for user tests. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "Age group 60-69, uses a screen reader",
+   "ok": true
+  },
+  {
+   "t": "Consent given orally, noted with the date",
+   "ok": true
+  },
+  {
+   "t": "Could not find the button for step-free routes",
+   "ok": true
+  },
+  {
+   "t": "Recruited in our class",
+   "ok": true
+  },
+  {
+   "t": "Kari from the second floor",
+   "ok": false
+  },
+  {
+   "t": "Has had a back injury since 2024",
+   "ok": false
+  },
+  {
+   "t": "Signed consent form attached",
+   "ok": false
+  }
+ ],
+ "explain": "Test users are described only by coarse characteristics that matter for the test. No names, no health details, no signatures; consent is given orally and noted with the date.",
+ "ref": "sec-09-user-tests",
+ "reflabel": "Users and user tests"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-09-team-stages-interactive}
+## Stages of a team, interactive
+
+Put what a new project group goes through in order, following Tuckman and Jensen. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "The members are polite and find out what is allowed",
+  "They argue about roles and tasks",
+  "They agree on shared rules and feel like a team",
+  "The energy goes into the product",
+  "They hand over the result and collect lessons learned"
+ ],
+ "explain": "Forming, storming, norming, performing, adjourning. When members change, the team goes through the stages again.",
+ "ref": "sec-09-teams",
+ "reflabel": "Teams",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-09-aristotle-interactive}
+## What mattered at Google, interactive
+
+Select the factors that belong to the five dynamics of Project Aristotle. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "Members can admit mistakes without fear",
+   "ok": true
+  },
+  {
+   "t": "Members reliably complete good work on time",
+   "ok": true
+  },
+  {
+   "t": "Roles, plans and goals are clear",
+   "ok": true
+  },
+  {
+   "t": "The team sits in the same place",
+   "ok": false
+  },
+  {
+   "t": "The team is small",
+   "ok": false
+  },
+  {
+   "t": "The members have worked at Google for a long time",
+   "ok": false
+  }
+ ],
+ "explain": "Psychological safety, dependability, structure and clarity, meaning and impact were the five dynamics. Working in the same place, team size and length of service had no significant connection with effectiveness at Google.",
+ "ref": "sec-09-in-practice",
+ "reflabel": "In practice: Google's Project Aristotle"
+}
+</script>
+</div>
+```
+:::

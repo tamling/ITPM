@@ -1,0 +1,13 @@
+% BU5300_Lecture9_v1.8.tex: The engagement assessment matrix
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \l [count=\i] in {unaware,resistant,neutral,supportive,leading}{
+      \node[ktiny] at (\i*1.45+1.1,0.35) {\l};
+      \draw[kguide] (\i*1.45+1.1,0.15) -- (\i*1.45+1.1,-1.85);}
+    \foreach \s/\c/\d [count=\j] in {lecturer/4/5,users/1/4,data provider/3/4,disability group/3/4,project group/4/5}{
+      \node[ktiny,text=ink,anchor=east] at (2.3,-\j*0.36+0.1) {\s};
+      \ifnum\c=\d\relax\else \draw[arr,shorten >=4pt,shorten <=4pt] (\c*1.45+1.1,-\j*0.36+0.1) -- (\d*1.45+1.1,-\j*0.36+0.1);\fi
+      \node[kring=6.5pt] at (\c*1.45+1.1,-\j*0.36+0.1) {};
+      \node[kdot=6.5pt] at (\d*1.45+1.1,-\j*0.36+0.1) {};}
+    \node[kring=7pt] at (9.95,0.05) {}; \node[ktiny,anchor=west] at (10.1,0.05) {current};
+    \node[kdot=7pt] at (9.95,-0.25) {}; \node[ktiny,anchor=west] at (10.1,-0.25) {desired};
+  \end{tikzpicture}

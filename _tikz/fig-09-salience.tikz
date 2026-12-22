@@ -1,0 +1,11 @@
+% BU5300_Lecture9_v1.8.tex: Stakeholder salience
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania,opacity=0.16] (0,0) circle (0.85);
+    \fill[kgrey,opacity=0.14] (1.1,0) circle (0.85);
+    \fill[kristiania,opacity=0.10] (0.55,-0.9) circle (0.85);
+    \node at (-0.35,0.25) {power}; \node at (1.45,0.25) {legitimacy}; \node at (0.55,-1.3) {urgency};
+    \node[font=\tiny\bfseries,text=kristiania] at (0.55,-0.3) {definitive};
+    \node[ktiny,anchor=west] at (2.3,0.3) {one attribute: Latent};
+    \node[ktiny,anchor=west] at (2.3,-0.1) {two attributes: Expectant};
+    \node[ktiny,anchor=west] at (2.3,-0.5) {three attributes: Definitive};
+  \end{tikzpicture}

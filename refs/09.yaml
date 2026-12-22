@@ -1,2 +1,299 @@
 # New sources of Chapter 9 (CSL YAML, same format as references.yaml).
-references: []
+references:
+- id: adair1973
+  type: book
+  author: [{family: Adair}]
+  issued: {date-parts: [[1973]]}
+  title: Action-centred leadership
+  publisher: McGraw-Hill
+  x-missing: [given names]
+- id: alami2023
+  type: article-journal
+  author: [{family: Alami}, {family: Zahedi}, {family: Krancher}]
+  issued: {date-parts: [[2023]]}
+  container-title: Information and Software Technology
+  volume: 162
+  number: 107267
+  x-missing: [given names, title, DOI]
+- id: alami2024
+  type: article-journal
+  author: [{family: Alami}, {family: Zahedi}, {family: Krancher}]
+  issued: {date-parts: [[2024]]}
+  container-title: Empirical Software Engineering
+  volume: 29
+  issue: 5
+  number: 119
+  x-missing: [given names, title, DOI]
+- id: alexander2005
+  type: article-journal
+  author: [{family: Alexander}]
+  issued: {date-parts: [[2005]]}
+  container-title: International Journal of Technology and Human Interaction
+  volume: 1
+  issue: 1
+  page: 23-59
+  x-missing: [given names, title, DOI]
+- id: beecham2008
+  type: article-journal
+  author: [{family: Beecham}, {family: Baddoo}, {family: Hall}, {family: Robinson}, {family: Sharp}]
+  issued: {date-parts: [[2008]]}
+  title: "Motivation in software engineering: A systematic literature review"
+  container-title: Information and Software Technology
+  volume: 50
+  issue: 9-10
+  page: 860-878
+  x-missing: [given names, DOI]
+- id: brooks1995
+  type: book
+  author: [{family: Brooks}]
+  issued: {date-parts: [[1995]]}
+  x-missing: [given names, title, edition, publisher]
+- id: broomandi2026
+  type: paper-conference
+  author: [{family: Broomandi}, {family: Christensen}, {family: Paasivaara}]
+  issued: {date-parts: [[2026]]}
+  container-title: XP 2026
+  collection-title: Lecture Notes in Business Information Processing
+  volume: 578
+  page: 73-89
+  publisher: Springer
+  x-missing: [given names, title, full proceedings title, "editors (eight)", DOI]
+- id: dedreu2003
+  type: article-journal
+  author: [{family: De Dreu}, {family: Weingart}]
+  issued: {date-parts: [[2003]]}
+  container-title: Journal of Applied Psychology
+  volume: 88
+  issue: 4
+  page: 741-749
+  x-missing: [given names, title, DOI]
+- id: din2009
+  type: standard
+  author: [{literal: Deutsches Institut für Normung}]
+  issued: {date-parts: [[2009, 1]]}
+  number: DIN 69901-5:2009-01
+  x-missing: [title, publisher]
+- id: edmondson1999
+  type: article-journal
+  author: [{family: Edmondson}]
+  issued: {date-parts: [[1999]]}
+  title: Psychological safety and learning behavior in work teams
+  container-title: Administrative Science Quarterly
+  volume: 44
+  issue: 2
+  page: 350-383
+  x-missing: [given names, DOI]
+- id: ericsson1993
+  type: book
+  author: [{family: Ericsson}, {family: Simon}]
+  issued: {date-parts: [[1993]]}
+  title: "Protocol analysis: Verbal reports as data"
+  edition: Rev. ed.
+  publisher: MIT Press
+  x-missing: [given names]
+- id: fisher2011
+  type: book
+  author: [{family: Fisher}, {family: Ury}, {family: Patton}]
+  issued: {date-parts: [[2011]]}
+  title: "Getting to yes: Negotiating agreement without giving in"
+  edition: 3
+  publisher: Penguin
+  x-missing: [given names]
+- id: glasl1982
+  type: chapter
+  author: [{family: Glasl}]
+  issued: {date-parts: [[1982]]}
+  title: The process of conflict escalation and roles of third parties
+  editor: [{family: Bomers}, {family: Peterson}]
+  container-title: Conflict management and industrial relations
+  publisher: Kluwer-Nijhoff
+  page: 119-140
+  DOI: 10.1007/978-94-017-1132-6_6
+  x-missing: [given names of author and editors]
+- id: google2015
+  type: webpage
+  author: [{literal: "Google re:Work"}]
+  issued: {date-parts: [[2015]]}
+  title: "Guide: Understand team effectiveness"
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: hersey1969
+  type: article-journal
+  author: [{family: Hersey}, {family: Blanchard}]
+  issued: {date-parts: [[1969]]}
+  title: Life cycle theory of leadership
+  container-title: Training and Development Journal
+  volume: 23
+  issue: 5
+  page: 26-34
+  x-missing: [given names]
+- id: iso2018
+  type: standard
+  author: [{literal: International Organization for Standardization}]
+  issued: {date-parts: [[2018]]}
+  title: "Ergonomics of human-system interaction - Part 11: Usability: Definitions and concepts"
+  number: ISO 9241-11:2018
+  x-missing: [URL]
+- id: kilmann1977
+  type: article-journal
+  author: [{family: Kilmann}, {family: Thomas}]
+  issued: {date-parts: [[1977]]}
+  container-title: Educational and Psychological Measurement
+  volume: 37
+  issue: 2
+  page: 309-325
+  x-missing: [given names, title, DOI]
+- id: kotter1990
+  type: article-journal
+  author: [{family: Kotter}]
+  issued: {date-parts: [[1990]]}
+  title: What leaders really do
+  container-title: Harvard Business Review
+  volume: 68
+  issue: 3
+  page: 103-111
+  x-missing: [given names]
+- id: kujala2003
+  type: article-journal
+  author: [{family: Kujala}]
+  issued: {date-parts: [[2003]]}
+  container-title: Behaviour & Information Technology
+  volume: 22
+  issue: 1
+  page: 1-16
+  x-missing: [given names, title, DOI]
+- id: microsoft-nd-c
+  type: webpage
+  author: [{literal: Microsoft}]
+  title: Flag your tasks with labels
+  container-title: Microsoft Support
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: microsoft-nd-g
+  type: webpage
+  author: [{literal: Microsoft}]
+  title: Organize your team's tasks in Microsoft Planner
+  container-title: Microsoft Support
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: microsoft-nd-j
+  type: webpage
+  author: [{literal: Microsoft}]
+  title: Recurring tasks in Planner
+  container-title: Microsoft Support
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: mitchell1997
+  type: article-journal
+  author: [{family: Mitchell}, {family: Agle}, {family: Wood}]
+  issued: {date-parts: [[1997]]}
+  container-title: Academy of Management Review
+  volume: 22
+  issue: 4
+  page: 853-886
+  x-missing: [given names, title, DOI]
+- id: muszynska2025
+  type: paper-conference
+  author: [{family: Muszyńska}, {family: Marx}]
+  issued: {date-parts: [[2025]]}
+  container-title: Information Systems Development (ISD 2025)
+  x-missing: [given names, title, full proceedings title, DOI]
+- id: ngereja2024
+  type: article-journal
+  author: [{family: Ngereja}, {family: Hussein}, {family: Wolff}]
+  issued: {date-parts: [[2024]]}
+  title: Soft factors in the implementation and adoption of digitalization projects
+  container-title: International Journal of Information Systems and Project Management
+  volume: 12
+  issue: 2
+  page: 70-86
+  x-missing: [given names, full title to confirm, DOI]
+- id: nielsen1993
+  type: paper-conference
+  author: [{family: Nielsen}, {family: Landauer}]
+  issued: {date-parts: [[1993]]}
+  container-title: INTERCHI '93
+  publisher: ACM
+  page: 206-213
+  x-missing: [given names, title, full proceedings title, DOI]
+- id: nielsen2000
+  type: webpage
+  author: [{family: Nielsen}]
+  issued: {date-parts: [[2000, 3, 18]]}
+  title: Why you only need to test with 5 users
+  container-title: Nielsen Norman Group
+  x-missing: [given names, URL]
+- id: ryan2000
+  type: article-journal
+  author: [{family: Ryan}, {family: Deci}]
+  issued: {date-parts: [[2000]]}
+  title: Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being
+  container-title: American Psychologist
+  volume: 55
+  issue: 1
+  page: 68-78
+  x-missing: [given names, DOI]
+- id: schmidt2023
+  type: article-journal
+  author: [{family: Schmidt}]
+  issued: {date-parts: [[2023]]}
+  x-missing: [given names, title, journal, volume, issue, pages, DOI, check type]
+- id: schulzvonthun1981
+  type: book
+  author: [{family: Schulz von Thun}]
+  issued: {date-parts: [[1981]]}
+  title: "Miteinander reden 1: Störungen und Klärungen"
+  publisher: Rowohlt
+  x-missing: [given names]
+- id: schwaber2017
+  type: book
+  author: [{family: Schwaber}, {family: Sutherland}]
+  issued: {date-parts: [[2017]]}
+  title: The Scrum guide
+  x-missing: [given names, subtitle, URL]
+- id: spiegler2021
+  type: article-journal
+  author: [{family: Spiegler}, {family: Heinecke}, {family: Wagner}]
+  issued: {date-parts: [[2021]]}
+  container-title: Empirical Software Engineering
+  volume: 26
+  issue: 3
+  number: 41
+  x-missing: [given names, title, DOI]
+- id: tannenbaum1958
+  type: article-journal
+  author: [{family: Tannenbaum}, {family: Schmidt}]
+  issued: {date-parts: [[1958]]}
+  title: How to choose a leadership pattern
+  container-title: Harvard Business Review
+  volume: 36
+  issue: 2
+  page: 95-101
+  x-missing: [given names]
+- id: tuckman1965
+  type: article-journal
+  author: [{family: Tuckman}]
+  issued: {date-parts: [[1965]]}
+  title: Developmental sequence in small groups
+  container-title: Psychological Bulletin
+  volume: 63
+  issue: 6
+  page: 384-399
+  x-missing: [given names, DOI]
+- id: tuckman1977
+  type: article-journal
+  author: [{family: Tuckman}, {family: Jensen}]
+  issued: {date-parts: [[1977]]}
+  title: Stages of small-group development revisited
+  container-title: Group & Organization Studies
+  volume: 2
+  issue: 4
+  page: 419-427
+  x-missing: [given names, DOI]
+- id: watzlawick1967
+  type: book
+  author: [{family: Watzlawick}, {family: Beavin}, {family: Jackson}]
+  issued: {date-parts: [[1967]]}
+  title: Pragmatics of human communication
+  publisher: Norton
+  x-missing: [given names, subtitle]

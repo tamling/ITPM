@@ -1,0 +1,12 @@
+% BU5300_Lecture9_v1.8.tex: Situational leadership
+\begin{tikzpicture}[font=\scriptsize,x=1.45cm,y=0.62cm]
+    \draw[kgrey,->] (0,0) -- (4.3,0) node[right,ktiny]{task behaviour};
+    \draw[kgrey,->] (0,0) -- (0,2.75) node[above,ktiny]{relationship behaviour};
+    \draw[kguide,dashed] (2,0) -- (2,2.6) (0,1.3) -- (4,1.3);
+    \node[ktiny,align=center] at (3,0.55) {Q1: High task,\\low relationship};
+    \node[ktiny,align=center] at (3,2.25) {Q2: High task,\\high relationship};
+    \node[ktiny,align=center] at (1,2.25) {Q3: High relationship,\\low task};
+    \node[ktiny,align=center] at (1,0.55) {Q4: Low task,\\low relationship};
+    \draw[kristiania,very thick,-{Stealth}] plot[smooth,tension=0.7] coordinates {(3.85,0.2) (3.55,1.25) (2,1.65) (0.45,1.25) (0.15,0.2)};
+    \node[ktiny,text=kristiania,anchor=north] at (2,-0.05) {maturity of the followers rises from Q1 to Q4};
+  \end{tikzpicture}

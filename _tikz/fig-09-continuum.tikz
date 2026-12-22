@@ -1,0 +1,9 @@
+% BU5300_Lecture9_v1.8.tex: The leadership continuum
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania!70] (0,0) -- (10,0) -- (0,1.0) -- cycle;
+    \fill[gray!18] (10,0) -- (10,1.0) -- (0,1.0) -- cycle;
+    \node[text=white,font=\tiny\bfseries,anchor=west] at (0.15,0.22) {use of authority by the manager};
+    \node[font=\tiny\bfseries,anchor=east] at (9.85,0.8) {area of freedom for the team};
+    \foreach \x/\t in {0.5/{manager decides\\and announces},3.5/{manager presents ideas,\\invites questions},6.5/{manager presents problem,\\gets suggestions, decides},9.5/{team decides\\within limits}}{
+      \draw[kgrey] (\x,0) -- (\x,-0.12); \node[ktiny,below] at (\x,-0.1) {\t};}
+  \end{tikzpicture}

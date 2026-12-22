@@ -1,0 +1,7 @@
+% BU5300_Lecture9_v1.8.tex: Identifying stakeholders
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \r/\c in {2.05/kristiania!6,1.5/kristiania!14,0.95/kristiania!30}{\fill[\c] (-2.4,0) ellipse ({\r*1.35} and \r*0.42);}
+    \fill[kristiania] (-2.4,0) ellipse (0.8 and 0.2); \node[text=white,font=\tiny\bfseries] at (-2.4,0) {route planner};
+    \foreach \y/\c/\t in {0.55/kristiania!30/{Our system: Users operating the app, project group as maintainer},0.05/kristiania!14/{Containing system: Sponsor, the same users as beneficiaries of the routes},-0.45/kristiania!6/{Wider environment: Developers, data provider, regulator, disability organisations}}{
+      \fill[\c,draw=kristiania!30] (0.55,\y-0.08) rectangle (0.71,\y+0.08); \node[ktiny,text=ink,anchor=west] at (0.8,\y) {\t};}
+  \end{tikzpicture}
