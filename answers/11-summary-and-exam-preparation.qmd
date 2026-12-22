@@ -8,7 +8,7 @@
 
 3. **Perceived or measured? - a.** The result rests on observation. (b), (c) and (d) are self-reports: A feeling, an estimate of one's own saving, and a statement about one's own use. Numbers do not make a result measured. (*Outlook: Research on AI in projects*)
 
-4. **Complete, but generic - c.** The completeness band sets the highest grade the group part can receive; the quality of the proposal, the product, the presentation with the video, and sustainability, inclusion and ethics decide within the limit. (a) is wrong because an A also needs fully developed components and justified choices. (b) is wrong because the band limits the grade whatever the video is like. (d) is wrong because generic is not missing. The rubric on Canvas decides. (*The portfolio exam*)
+4. **A good reflection note - c.** The note is each student's own analysis of what they learned, on at most one page, so one or two decisions connected to concepts of the course fit best. (a) is a summary of the course, which the note is explicitly not. (b) describes the work of the group and does not analyse. (d) turns the rule around: Generative AI may help with the language, not with the content.
 
 5. **An honest estimate.** Sample: "At the stage of the initial concept we estimate 200 hours, with an 80 % range of about 50 to 800 hours." (A quarter: 200 × 0.25 = 50; four times: 200 × 4 = 800.) Update it when the requirements are known (Milestone 6), because the range is narrower then, and whenever the measured progress differs from the plan. A good answer adds that the business case is checked with the new figure, and that the range follows Boehm's subjective limits, so it is a guide and not a law.
 

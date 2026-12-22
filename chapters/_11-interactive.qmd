@@ -89,7 +89,7 @@ Put the planning documents in order, from the first to the last. Then press **Ch
 ::: {#exr-11-parts-interactive}
 ## Group part or individual part, interactive
 
-Sort each element of the portfolio to the part in which it is graded. Then press **Check**.
+Sort each element of the portfolio to the part it belongs to. Then press **Check**.
 
 ```{=html}
 <div class="grc-ex" data-type="sort">
@@ -131,7 +131,7 @@ Sort each element of the portfolio to the part in which it is graded. Then press
    "b": "i"
   }
  ],
- "explain": "The group part counts two thirds, the individual part one third. The three individual elements have equal weight. The exam description and the rubric on Canvas decide.",
+ "explain": "The group hands in the proposal, the product and the video together. The reflection note, the own contribution and the own part of the demo belong to each student. The exam description and the rubric on Canvas decide.",
  "ref": "sec-11-portfolio-exam",
  "reflabel": "The portfolio exam"
 }

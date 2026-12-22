@@ -183,7 +183,7 @@ Your group merges its revised milestones into one *project proposal* and records
 
 ![The parts of the portfolio: On the left the work of the group, on the right the note of each student. The figure shows the main appendices only.](figures/fig-11-components.svg){#fig-11-components}
 
-The work of the group counts two thirds: The proposal with its appendices, the product, and the final demo recorded as a video. The individual part counts one third. Its three elements have equal weight: The reflection note, your own contribution, and your own part of the demo and video [@bu5300-2027b].
+The work of the group consists of the proposal with its appendices, the product, and the final demo recorded as a video. The individual part has three elements: The reflection note, your own contribution, and your own part of the demo and video [@bu5300-2027b].
 
 The proposal has eight sections on 8-10 pages, not counting the appendices, and is written for a reader without a technical background. The appendices hold the product (screenshots), the prompt and decision log, the results of the user tests, the slides of the final demo and the contribution table. The video lasts at most 10 minutes, and every member presents a part, by voice or in an equivalent form [@bu5300-2027b].
 
@@ -221,30 +221,7 @@ Generative AI may help you with the language of the note, not with its content. 
 
 ### How the parts are graded
 
-Both parts are graded from A to F. In the group part, the first criterion is *completeness*: The rubric counts 38 required components, which are the 31 items of sections 1 to 8, the five appendices, the product and the video (@tbl-11-grades).
-
-::: {#tbl-11-grades}
-| Grade | Required components (of 38) | Points |
-|:-----|:-----------------------------------------------------------|------:|
-| A | All 38, fully developed; realistic business case; choices justified | 5 |
-| B | 33 or more, minor weaknesses | 4 |
-| C | 29 or more, uneven depth | 3 |
-| D | 23 or more, several sections underdeveloped | 2 |
-| E | 19 or more, major detail missing | 1 |
-| F | 18 or fewer, multiple sections missing | 0 |
-
-Completeness in the group part [@bu5300-2027a].
-:::
-
-The band sets the *highest* grade that the group part can receive. Within this limit, four other criteria decide: The quality of the proposal, the product, the presentation with the video, and sustainability, inclusion and ethics. A complete proposal without depth does not reach an A. The product has to work as shown, meet its acceptance criteria and have documented tests; the quality of the code as such is not graded. In your part of the video the content counts, not your fluency or your accent [@bu5300-2027a].
-
-::: {#exm-11-final-grade}
-## From two parts to one grade
-
-A group gets a C, which is 3 points. One student gets A, B and B for the three individual elements: (5 + 4 + 4) / 3 = 4.33. Two thirds group and one third individual give (2 × 3 + 4.33) / 3 = 3.44, rounded 3. The final grade is C.
-:::
-
-Halves are rounded up, and a result below 1.0 gives an F. A missing reflection note counts as F for that element, which lowers the individual part, but it does not by itself fail the exam [@bu5300-2027a].
+Which criteria count, and how the parts are combined into one grade, is laid down in the assessment rubric on Canvas. Read it before you merge the milestones, not after: It says which components are required and what separates a complete proposal from a good one.
 
 ### Generative AI in the portfolio
 
@@ -290,15 +267,9 @@ Self-check of the proposal [@bu5300-2027b; @bu5300-2027c].
 
 Three recommendations come from the chapters and are not requirements of the exam: Include the option of doing nothing (Chapter 2), make the objectives measurable (Chapter 5), and use the same figures in sections 2, 4 and 8. Write the executive summary last, when you know what it has to summarise. Section 7 is about the people side of the change; how you handled changed requirements belongs in the status in section 4.
 
-### What the rubric distinguishes
+### Complete is not the same as good
 
-A checklist finds what is missing, not what is thin. The rubric describes the difference [@bu5300-2027a]:
-
-- **Proposal**: At C, the plan and the business case are somewhat generic or vague. At D, scope, cost and risks lack clarity, and course concepts are used little.
-- **Reflection note**: An A needs critical thinking. A note that describes rather than analyses is at C, a superficial one at D.
-- **Contribution**: An A needs a full share or more in at least two types of work. Somewhat less than a full share, or only one type of work, is at C.
-
-A test for "generic": Replace the name of your product by another one. If the paragraph is still true, it says nothing about your project.
+A checklist finds what is missing, not what is thin. A test for thin text: Replace the name of your product by another one. If the paragraph is still true, it says nothing about your project. The same goes for the reflection note, which has to analyse and not only describe (@exm-11-reflection).
 
 ### Steps to the deadline
 
@@ -351,7 +322,7 @@ None of the five studies measures the effect of AI on schedule, cost, quality or
 - Execution compares the project with its plan, checks quality, watches risks and stakeholders and prepares the change. The project ends formally.
 - The cases repeat a few patterns: Dates and cost limits fixed too early, and tests that came too late or missed the point.
 - The portfolio has a group part (proposal, product, demo video) and an individual part (reflection note, contribution, own part of the video).
-- Completeness limits the grade of the group part; depth, consistency and justified choices decide within the limit.
+- A complete proposal is not yet a good one: Look for depth, consistent figures and justified choices. The rubric on Canvas decides.
 - In the studies read here, gains from AI are self-reported, and the effects on project outcomes are not measured.
 
 ## Self-check {#sec-11-self-check .unnumbered}
@@ -397,15 +368,15 @@ d. Project managers state that they use AI for status reports
 *Basic · @sec-11-research-outlook*
 :::
 
-::: {#exr-11-completeness}
-## Complete, but generic
+::: {#exr-11-reflection-note}
+## A good reflection note
 
-A group delivers all 38 required components, but its plan and its business case are generic. What does completeness mean for the grade of the group part?
+Which plan for the reflection note fits its purpose best?
 
-a. The group part is an A, because nothing is missing
-b. Completeness does not matter if the video is good
-c. Completeness sets the highest grade possible; the other criteria decide within this limit
-d. The group part is an F, because generic sections count as missing
+a. Summarise what each chapter of the course was about
+b. List everything the group did, week by week
+c. Analyse one or two decisions of your own and connect them to concepts of the course
+d. Let a language model write the content and correct the language yourself
 
 *Basic · @sec-11-portfolio-exam*
 :::
@@ -455,7 +426,7 @@ A student writes in the reflection note: "In Milestone 9 we tested the app with 
 
 ## Glossary terms introduced {#sec-11-glossary .unnumbered}
 
-Completeness band, contribution table, measured result, perceived result, portfolio exam, precision, project proposal, recall, reflection note, traceability, Wiseflow.
+Contribution table, measured result, perceived result, portfolio exam, precision, project proposal, recall, reflection note, traceability, Wiseflow.
 
 ## References {#sec-11-references .unnumbered}
 

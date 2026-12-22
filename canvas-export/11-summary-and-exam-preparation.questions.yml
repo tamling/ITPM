@@ -45,12 +45,12 @@ questions:
     type: mcq
     section: sec-11-portfolio-exam
     difficulty: basic
-    text: "A group delivers all 38 required components, but its plan and its business case are generic. What does completeness mean for the grade of the group part?"
+    text: "Which plan for the reflection note fits its purpose best?"
     options:
-      - "The group part is an A, because nothing is missing"
-      - "Completeness does not matter if the video is good"
-      - "Completeness sets the highest grade possible; the other criteria decide within this limit"
-      - "The group part is an F, because generic sections count as missing"
+      - "Summarise what each chapter of the course was about"
+      - "List everything the group did, week by week"
+      - "Analyse one or two decisions of your own and connect them to concepts of the course"
+      - "Let a language model write the content and correct the language yourself"
     correct: 3
 
   - id: q5

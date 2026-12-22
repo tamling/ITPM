@@ -27,25 +27,18 @@ references:
   author: [{family: Boehm}]
   issued: {date-parts: [[1981]]}
   x-missing: [given names, title, publisher]
-- id: bu5300-2027a
-  type: webpage
-  author: [{literal: BU5300}]
-  issued: {date-parts: [[2027]]}
-  title: Assessment rubric 2027
-  container-title: Canvas
-  x-missing: [exact title, URL]
 - id: bu5300-2027b
   type: webpage
-  author: [{literal: BU5300}]
+  author: [{literal: Høyskolen Kristiania}]
   issued: {date-parts: [[2027]]}
-  title: Exam description 2027
+  title: BU5300 IT Project Management: Exam description 2027
   container-title: Canvas
   x-missing: [exact title, URL]
 - id: bu5300-2027c
   type: webpage
-  author: [{literal: BU5300}]
+  author: [{literal: Høyskolen Kristiania}]
   issued: {date-parts: [[2027]]}
-  title: Guidance for students 2027
+  title: BU5300 IT Project Management: Guidance for students 2027
   container-title: Canvas
   x-missing: [exact title, URL]
 - id: calikli2025
