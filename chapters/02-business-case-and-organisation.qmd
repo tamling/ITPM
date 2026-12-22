@@ -547,6 +547,12 @@ Accountability (Scrum), benefit dependency network, benefits management, busines
 
 ## Further reading {#sec-02-further-reading .unnumbered}
 
+To go deeper:
+
+- @breese2020 on the project sponsor and the benefits
+- @stoppels2026 on roles and responsibilities in steering committees (open access)
+- @delisle2025 on benefits over time in agile projects (open access)
+
 Before the next chapter, read Cadle and Yeates [-@cadle2008{}, Chapter 6], Kodukula and Vinueza [-@kodukula2025, pp. 105-112] and Reiff and Schlegel [-@reiff2022].
 
 ## References {#sec-02-references .unnumbered}

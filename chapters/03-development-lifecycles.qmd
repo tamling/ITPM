@@ -488,6 +488,12 @@ b model, commercial off-the-shelf (COTS), continuous delivery, deployment pipeli
 
 Chapter 6 of Cadle and Yeates [-@cadle2008] also describes the Structured Systems Analysis and Design Method (SSADM), component-based development, soft systems approaches and business process re-engineering. They are part of the reading and are not covered here.
 
+To go deeper:
+
+- @kuhrmann2022 on what makes software development agile
+- Sarkar and Drosos [-@sarkar2025] on vibe coding (open access)
+- The current *Agile practice guide* [@pmi2026]
+
 Before the next chapter, read the complete Scrum Guide [@schwaber2020], Kodukula and Vinueza [-@kodukula2025, pp. 213-222] and @stray2025.
 
 ## References {#sec-03-references .unnumbered}

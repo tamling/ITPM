@@ -323,6 +323,17 @@ references:
   page: 135-137
   DOI: 10.1109/2.962984
   x-check: verified
+- id: bohr2026
+  type: article-journal
+  author: [{family: Bohr, given: J.}]
+  issued: {date-parts: [[2026]]}
+  title: 'From line-by-line to vibe coding: Teaching orchestration in information systems education'
+  container-title: Journal of Information Systems Education
+  volume: 37
+  issue: 4
+  page: 507-525
+  DOI: 10.62273/GFKF5366
+  x-check: from the reading list v1.7
 - id: breese2020
   type: article-journal
   author: [{family: Breese, given: Richard}, {family: Couch, given: Oliver}, {family: Turner, given: Denise}]
@@ -1571,6 +1582,14 @@ references:
   publisher: Project Management Institute
   URL: https://www.agilealliance.org/wp-content/uploads/2021/02/AgilePracticeGuide.pdf
   x-check: verified
+- id: pmi2026
+  type: book
+  author: [{literal: Project Management Institute}, {literal: Agile Alliance}]
+  issued: {date-parts: [[2026]]}
+  title: Agile practice guide
+  edition: 2
+  publisher: Project Management Institute
+  x-check: from the reading list v1.7
 - id: poniszewskamaranda2025
   type: paper-conference
   author: [{family: Poniszewska-Maranda, given: Aneta}, {family: Wawrzynkiewicz, given: P.}, {family: Ochelska-Mierzejewska, given: Joanna}]

@@ -607,7 +607,13 @@ Acceptance, ADKAR, adopter categories, adoption, AI steward, barrier point, bene
 
 ## Further reading {#sec-10-further-reading .unnumbered}
 
-The required reading for this chapter is @ngereja2024. If you want to know more about who uses AI at work, read Humlum and Vestergaard [-@humlum2025].
+The required reading for this chapter is @ngereja2024.
+
+To go deeper:
+
+- PRINCE2 on closing a project [@peoplecert2023{}, Chapter 19]
+- @blut2022 on the acceptance and use of technology
+- Humlum and Vestergaard [-@humlum2025] on who uses AI at work (open access)
 
 Chapter 11 summarises the course and prepares the exam. Before it, read the exam description, the guidance for students and the assessment rubric on Canvas, and go through the sections "What to remember" of Chapters 1 to 10.
 

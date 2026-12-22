@@ -579,6 +579,12 @@ Acceptance criteria, agile development, agile release train, column constraint, 
 
 ## Further reading {#sec-04-further-reading .unnumbered}
 
+To go deeper:
+
+- Kodukula and Vinueza [-@kodukula2025{}, Chapters 14 and 15] on AI in the artefacts and events of Scrum
+- @canlas2026 on AI in agile project management (open access)
+- @dingsoyr2018 on agile development at a very large scale
+
 Before the next chapter, read Chapters 7, 8 and 10 of Cadle and Yeates [-@cadle2008], Kodukula and Vinueza [-@kodukula2025, pp. 123-125, 140-149] and Barcaui and Monat [-@barcaui2023].
 
 ## References {#sec-04-references .unnumbered}

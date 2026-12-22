@@ -506,6 +506,12 @@ Adaptive approach, agility, black swan, fat tail, fixed price, functional integr
 
 ## Further reading {#sec-01-further-reading .unnumbered}
 
+To go deeper:
+
+- @loureiro2024 on 30 years of surveys of project success (open access)
+- @michalek2025 on how far AI has arrived in project management (open access)
+- @bohr2026 on vibe coding in information systems education (open access)
+
 Before the next chapter, read Cadle and Yeates [-@cadle2008{}, Chapters 3 and 4], Kodukula and Vinueza [-@kodukula2025, pp. 118-120] and Holgeid and Jørgensen [-@holgeid2020].
 
 ## References {#sec-01-references .unnumbered}

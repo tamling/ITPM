@@ -658,6 +658,12 @@ acceptance, appraisal costs, contingency reserve, continuous integration (CI), c
 
 @schlegel2023 is required reading for this chapter and openly accessible.
 
+To go deeper:
+
+- @boehm1991 on the principles of software risk management
+- @sandoval2023 on the security of code from AI assistants (open access)
+- Majanoja and Leppänen [-@majanoja2026] on quality, security and privacy assurance (open access)
+
 Before the next chapter, read Chapters 18 and 21 of Cadle and Yeates [-@cadle2008], Kodukula and Vinueza [-@kodukula2025, pp. 125-137, 174-178] and @alami2023.
 
 ## References {#sec-08-references .unnumbered}

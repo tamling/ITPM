@@ -20,3 +20,4 @@ by name or handle.
   `references.yaml`; every chapter prints its own list.
 - How to use this script: Required reading per lecture (Course overview v1.1).
 - Bibliography aligned with the reading list v1.7.
+- Further reading per chapter added from the reading list v1.7.

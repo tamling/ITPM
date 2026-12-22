@@ -593,7 +593,13 @@ Action-centred leadership, assertiveness, communication plan, conflict, conflict
 
 ## Further reading {#sec-09-further-reading .unnumbered}
 
-To go deeper, read @alami2023 on psychological safety and @spiegler2021 on role transfer. Both are open access.
+The required reading for this chapter is @alami2023 on psychological safety (open access).
+
+To go deeper:
+
+- Cadle and Yeates [-@cadle2008{}, Chapter 22] on managing the team
+- @spiegler2021 on role transfer in agile teams (open access)
+- @mitchell1997 on the salience of stakeholders
 
 Before the next chapter, read Chapter 20 of Cadle and Yeates [-@cadle2008], Kodukula and Vinueza [-@kodukula2025, pp. 21-24, 199-211] and @ngereja2024.
 

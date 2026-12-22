@@ -594,6 +594,12 @@ Analysis effort method, anchoring, bottom-up estimation, Brooks's law, business 
 
 ## Further reading {#sec-06-further-reading .unnumbered}
 
+To go deeper:
+
+- @kasauli2021 on requirements in large-scale agile development (open access)
+- Gren and Berntsson Svensson [-@gren2021] on obsolete requirements in estimates (open access)
+- Çalıklı and Alhamed [-@calikli2025] on how the prompt changes an estimate
+
 Before the next chapter, read Chapters 11 to 13 of Cadle and Yeates [-@cadle2008], Kodukula and Vinueza [-@kodukula2025, pp. 178-197] and @philipp2022.
 
 ## References {#sec-06-references .unnumbered}

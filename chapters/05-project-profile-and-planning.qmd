@@ -582,6 +582,11 @@ Upload it to Canvas by the deadline set there. It becomes section 3 of the proje
 
 ## Further reading {#sec-05-further-reading .unnumbered}
 
+To go deeper:
+
+- PRINCE2 on plans, starting up a project and initiating a project [@peoplecert2023{}, Chapters 7, 13 and 15]
+- @jorgensen2024 on a more agile start-up of projects in the public sector, in Norwegian (open access)
+
 Before the next chapter, read Cadle and Yeates [-@cadle2008{}, Chapter 9], Kodukula and Vinueza [-@kodukula2025, pp. 144-145, 152-154, 252-256] and @flyvbjerg2022.
 
 ## References {#sec-05-references .unnumbered}

@@ -564,6 +564,12 @@ Actual cost, budget at completion, burn-down chart, burn-up chart, change contro
 
 ## Further reading {#sec-07-further-reading .unnumbered}
 
+To go deeper:
+
+- Darby and Lane [-@darby2024] on AI that detects hidden issues in projects (open access)
+- @smith2001 on why people keep silent about bad news
+- @nuijten2025 on internal auditors and runaway projects (open access)
+
 Before the next chapter, on quality and risk, read Chapters 14 and 15 of Cadle and Yeates [-@cadle2008], Kodukula and Vinueza [-@kodukula2025, pp. 163-172] and @schlegel2023.
 
 ## References {#sec-07-references .unnumbered}
