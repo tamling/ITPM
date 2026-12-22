@@ -1,0 +1,14 @@
+% BU5300_Lecture7_v1.9.tex: Monitoring effort and progress
+\begin{tikzpicture}[font=\scriptsize,x=0.55cm,y=0.36cm]
+    \foreach \d in {0,2,...,16}{\node[font=\tiny,text=kgrey] at (\d,0.9) {\d};}
+    \foreach \t/\ps/\pe/\as/\ae [count=\i from 0] in {Design/0/5/0/5,Build/5/11/7/12,Test/11/15/12/12}{
+      \node[anchor=east,font=\tiny] at (-0.2,-\i) {\t};
+      \draw[kgrey,thick] (\ps,-\i+0.22) rectangle (\pe,-\i+0.02);
+      \fill[kristiania] (\as,-\i-0.02) rectangle (\ae,-\i-0.24);}
+    \fill[kristiania!30] (12,-1.02) rectangle (13,-1.24); \fill[kristiania!30] (13,-2.02) rectangle (17,-2.24);
+    \node[font=\tiny,anchor=west,text=kristiania!60] at (17.4,-1.3) {forecast};
+    \node[font=\tiny,anchor=west,text=kgrey] at (17.4,0.9) {day};
+    \draw[kristiania,dashed] (12,0.6) -- (12,-2.5) node[below,font=\tiny]{status date};
+    \node[font=\tiny,anchor=west] at (17.4,0.1) {planned};
+    \node[font=\tiny,anchor=west,text=kristiania] at (17.4,-0.6) {actual};
+  \end{tikzpicture}

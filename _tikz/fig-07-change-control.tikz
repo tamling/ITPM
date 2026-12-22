@@ -1,0 +1,10 @@
+% BU5300_Lecture7_v1.9.tex: Change control
+\begin{tikzpicture}[font=\scriptsize,node distance=0.4cm]
+    \node[flowfill,minimum width=1.9cm,minimum height=0.5cm] (r) {request};
+    \node[flowfill,minimum width=2.2cm,minimum height=0.5cm,right=of r] (i) {impact analysis};
+    \node[flowfill,minimum width=1.9cm,minimum height=0.5cm,right=of i] (d) {decision};
+    \node[flowfill,minimum width=2.3cm,minimum height=0.5cm,right=of d] (u) {update baseline};
+    \node[flowdark,minimum width=1.9cm,minimum height=0.5cm,right=of u] (m) {implement};
+    \foreach \a/\b in {r/i,i/d,d/u,u/m}{\draw[arr] (\a)--(\b);}
+    \draw[arr] (d.south) -- ++(0,-0.35) node[below,font=\tiny,text=kgrey]{rejected: Log, inform};
+  \end{tikzpicture}

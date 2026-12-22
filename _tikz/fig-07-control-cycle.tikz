@@ -1,0 +1,9 @@
+% BU5300_Lecture7_v1.9.tex: The monitoring and control cycle
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\footnotesize\bfseries,text=kristiania] at (0,0) {baseline};
+    \foreach \a/\t/\an [count=\i] in {90/plan/south,18/execute/west,-54/measure/north west,-126/compare/north east,-198/act/east}{
+      \node[kdot=8pt] (p\i) at (\a:0.72) {};
+      \node[klab,anchor=\an] at (\a:0.86) {\t};}
+    \foreach \i/\j in {1/2,2/3,3/4,4/5,5/1}{\draw[carr=18,shorten >=3pt,shorten <=3pt] (p\i) to (p\j);}
+    \node[ktiny,anchor=east] at (-1.25,0.75) {corrective action\\or re-planning};
+  \end{tikzpicture}

@@ -1,0 +1,9 @@
+% BU5300_Lecture7_v1.9.tex: Metrics in large-scale agile development
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t/\k [count=\i from 0] in {story-point estimation/10,velocity/10,sprint burn-down/7,programme velocity per sprint/4,release burn-down/3}{
+      \node[klab,anchor=east] at (-0.1,-\i*0.27) {\t};
+      \foreach \j in {1,...,11}{
+        \ifnum\j>\k\relax \node[circle,fill=kgrey!25,inner sep=0pt,minimum size=5.5pt] at (\j*0.27-0.13,-\i*0.27) {};
+        \else \node[kdot=5.5pt] at (\j*0.27-0.13,-\i*0.27) {};\fi}
+      \node[klab,anchor=west] at (3.05,-\i*0.27) {\k\ of 11};}
+  \end{tikzpicture}

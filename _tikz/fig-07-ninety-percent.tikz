@@ -1,0 +1,14 @@
+% BU5300_Lecture7_v1.9.tex: Measuring progress: The 90\,\% syndrome
+\begin{tikzpicture}[font=\scriptsize,x=0.036cm,y=0.0118cm]
+    \draw[kgrey,->] (0,0) -- (165,0) node[right,ktiny]{time spent, \% of plan};
+    \draw[kgrey,->] (0,0) -- (0,112) node[above,ktiny]{\% complete};
+    \foreach \x in {50,100,150}{\node[ktiny,below] at (\x,0) {\x};}
+    \foreach \y in {50,90}{\node[ktiny,left] at (0,\y) {\y};}
+    \draw[kguide,dashed] (67,0) -- (67,67); \node[ktiny,below] at (67,0) {2/3};
+    \draw[kguide,dashed] (0,90) -- (150,90);
+    \draw[kgrey,dashed,thick] (0,0) -- (100,100) node[ktiny,anchor=east,xshift=-2pt]{planned};
+    \draw[kristiania,very thick] plot[smooth,tension=0.6] coordinates {(0,0) (67,67) (85,80) (100,86) (120,89.3) (145,90)};
+    \node[ktiny,anchor=west,text=kristiania] at (152,86) {self-reported};
+    \draw[kristiania!45,very thick] (0,2) -- (145,2) -- (145,100) -- (158,100);
+    \node[ktiny,anchor=south,text=kristiania!70] at (145,101) {credited when checked};
+  \end{tikzpicture}

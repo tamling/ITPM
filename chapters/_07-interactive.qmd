@@ -1,0 +1,243 @@
+::: {#exr-07-states-interactive}
+## Four project states, interactive
+
+Calculate CPI and SPI for each status and sort it. PV is planned value, EV earned value, AC actual cost. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "ob",
+   "label": "Over budget, behind"
+  },
+  {
+   "id": "oa",
+   "label": "Over budget, ahead"
+  },
+  {
+   "id": "ub",
+   "label": "Under budget, behind"
+  },
+  {
+   "id": "ua",
+   "label": "Under budget, ahead"
+  }
+ ],
+ "chips": [
+  {
+   "t": "PV 100, EV 70, AC 90",
+   "b": "ob"
+  },
+  {
+   "t": "PV 100, EV 120, AC 150",
+   "b": "oa"
+  },
+  {
+   "t": "PV 100, EV 80, AC 60",
+   "b": "ub"
+  },
+  {
+   "t": "PV 100, EV 120, AC 100",
+   "b": "ua"
+  },
+  {
+   "t": "PV 50, EV 40, AC 50",
+   "b": "ob"
+  },
+  {
+   "t": "PV 200, EV 160, AC 130",
+   "b": "ub"
+  }
+ ],
+ "explain": "Always start with EV. EV below AC means over budget, EV below PV means behind schedule. For example PV 100, EV 120, AC 150: CPI = 120 / 150 = 0.80 and SPI = 120 / 100 = 1.20.",
+ "ref": "sec-07-earned-value",
+ "reflabel": "Earned value"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-07-levers-interactive}
+## Three levers, interactive
+
+Sort each corrective action to its lever. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "r",
+   "label": "Resources"
+  },
+  {
+   "id": "p",
+   "label": "Plan"
+  },
+  {
+   "id": "t",
+   "label": "Targets"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Approve overtime for two weeks",
+   "b": "r"
+  },
+  {
+   "t": "Bring in an accessibility specialist",
+   "b": "r"
+  },
+  {
+   "t": "Overlap design and build",
+   "b": "p"
+  },
+  {
+   "t": "Change the sequence of the tasks",
+   "b": "p"
+  },
+  {
+   "t": "Move the launch date",
+   "b": "t"
+  },
+  {
+   "t": "Leave a function out of the first release",
+   "b": "t"
+  }
+ ],
+ "explain": "Resources cost budget, a compressed plan raises the risk, and changed targets lower or delay the benefits. No lever is free.",
+ "ref": "sec-07-control",
+ "reflabel": "Exercising control"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-07-tolerance-interactive}
+## Who has to act?, interactive
+
+The budget is 400,000 NOK, the cost tolerance ±10 %. Sort each forecast at completion. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "pm",
+   "label": "The project manager acts alone"
+  },
+  {
+   "id": "b",
+   "label": "Exception report, the board decides"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Forecast 385,000 NOK",
+   "b": "pm"
+  },
+  {
+   "t": "Forecast 410,000 NOK",
+   "b": "pm"
+  },
+  {
+   "t": "Forecast 435,000 NOK",
+   "b": "pm"
+  },
+  {
+   "t": "Forecast 345,000 NOK",
+   "b": "b"
+  },
+  {
+   "t": "Forecast 450,000 NOK",
+   "b": "b"
+  },
+  {
+   "t": "Forecast 525,000 NOK",
+   "b": "b"
+  }
+ ],
+ "explain": "The band runs from 360,000 to 440,000 NOK. A forecast below the band leaves the tolerance as well. The money already spent does not decide; the forecast does.",
+ "ref": "sec-07-control",
+ "reflabel": "Exercising control"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-07-change-interactive}
+## A change request, interactive
+
+Put the steps of change control in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Describe the change in a request",
+  "Assess the impact on scope, schedule, budget, quality, resources and risk",
+  "Let the person or group named in the Project Initiation Document decide",
+  "Update the baseline",
+  "Implement the change"
+ ],
+ "explain": "The impact is known before the decision, and the baseline is updated before the work starts. Otherwise later indices compare the project with an old plan.",
+ "ref": "sec-07-control",
+ "reflabel": "Exercising control",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-07-report-interactive}
+## Which statements are sound?, interactive
+
+Select every statement that can be defended with this chapter. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "Status yellow: By our rule, a deviation of 15 to 20 % is yellow",
+   "ok": true
+  },
+  {
+   "t": "Forecast 525,000 NOK, if the cost efficiency to date continues",
+   "ok": true
+  },
+  {
+   "t": "The user test is late; we need your decision on the new date",
+   "ok": true
+  },
+  {
+   "t": "The login is 90 % complete, as in the last two weeks",
+   "ok": false
+  },
+  {
+   "t": "The SPI is close to 1 in the last week, so we are on time",
+   "ok": false
+  },
+  {
+   "t": "Our velocity is higher than that of team B, so we are more productive",
+   "ok": false
+  }
+ ],
+ "explain": "A sound report states its rule and its assumption and says which decision is needed. Percentages without a check stall near 90 %, the SPI approaches 1 at the end in any case, and story points cannot be compared across teams.",
+ "ref": "sec-07-reporting",
+ "reflabel": "Reporting progress"
+}
+</script>
+</div>
+```
+:::

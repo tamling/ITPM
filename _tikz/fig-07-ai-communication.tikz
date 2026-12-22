@@ -1,0 +1,10 @@
+% BU5300_Lecture7_v1.9.tex: AI in monitoring and reporting
+\begin{tikzpicture}
+    \begin{axis}[xbar,width=7.6cm,height=2.6cm,bar width=5pt,xmin=0,xmax=55,
+      symbolic y coords={communication plan,gathering project data,agendas,minutes and action items,status reports and summaries},
+      ytick=data,axis lines*=left,xtick={0,25,50},tick label style={font=\tiny},
+      enlarge y limits=0.14,
+      nodes near coords,nodes near coords style={font=\tiny},clip=false]
+      \addplot[fill=kristiania!70,draw=none] coordinates {(32,communication plan) (35,gathering project data) (38,agendas) (44,minutes and action items) (44,status reports and summaries)};
+    \end{axis}
+  \end{tikzpicture}

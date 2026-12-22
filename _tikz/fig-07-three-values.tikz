@@ -1,0 +1,14 @@
+% BU5300_Lecture7_v1.9.tex: Three values
+\begin{tikzpicture}[font=\scriptsize,x=0.55cm,y=0.0030cm]
+    \draw[kgrey,->] (0,0) -- (10.8,0) node[right,font=\tiny]{week};
+    \draw[kgrey,->] (0,0) -- (0,440) node[left,font=\tiny]{1000 Norwegian kroner (NOK)};
+    \draw[kgrey,thick] plot coordinates {(0,0) (1,11.2) (2,41.6) (3,86.4) (4,140.8) (5,200) (6,259.2) (7,313.6) (8,358.4) (9,388.8) (10,400)};
+    \draw[kristiania,thick] plot coordinates {(0,0) (1,9) (2,32) (3,70) (4,115) (5,160)};
+    \draw[kristiania!50,thick,dashed] plot coordinates {(0,0) (1,12) (2,45) (3,95) (4,150) (5,210)};
+    \draw[kgrey,dotted] (5,0) -- (5,230);
+    \node[font=\tiny,anchor=west,text=kgrey] at (5.7,212) {PV 200};
+    \node[font=\tiny,anchor=west,text=kristiania] at (5.7,152) {EV 160};
+    \node[font=\tiny,anchor=east,text=kristiania!70] at (4.8,225) {AC 210};
+    \node[font=\tiny,anchor=west,text=kgrey] at (10.1,400) {budget 400};
+    \foreach \x in {0,5,10}{\node[font=\tiny,text=kgrey,below] at (\x,0) {\x};}
+  \end{tikzpicture}

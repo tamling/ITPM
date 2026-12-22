@@ -1,0 +1,10 @@
+% BU5300_Lecture7_v1.9.tex: Case: Status reporting in Universal Credit
+\begin{tikzpicture}[font=\scriptsize,x=0.7cm]
+    \draw[kgrey,thick] (-0.3,0) -- (15.5,0);
+    \foreach \x/\d/\t/\p in {0/November 2011/{Major Projects\\Review Group}/1,6/May 2012/{Major Projects\\Authority review}/0,7.5/mid-2012/{supplier review:\\"Good news" culture}/1,10/September 2012/{internal audit:\\Governance gap}/0,14/January 2013/{67\,\% of the 2012 recom-\\mendations not fully done}/1}{
+      \node[kdot=6pt,fill=kgrey] at (\x,0) {};
+      \ifnum\p=1 \node[klab,font=\tiny,anchor=south] at (\x,0.1) {\textbf{\d}\\\t};
+      \else \node[klab,font=\tiny,anchor=north] at (\x,-0.1) {\textbf{\d}\\\t};\fi}
+    \node[kdot=8pt] at (15,0) {};
+    \node[klab,font=\tiny,anchor=north,text=kristiania] at (15,-0.1) {\textbf{February 2013}\\Pause recommended, reset};
+  \end{tikzpicture}
