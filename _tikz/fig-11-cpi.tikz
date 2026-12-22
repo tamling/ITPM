@@ -1,0 +1,15 @@
+% BU5300_Lecture11_v1.9.tex: Lecture 7: Monitoring, controlling and reporting
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kgrey!25] (0,0) -- (180:1.15) arc (180:0:1.15) -- cycle;
+    \fill[white] (0,0) circle (0.62);
+    \foreach \v in {0.5,0.6,0.7,0.8,0.9,1.0}{\draw[kgrey] ({180-(\v-0.5)*360}:1.15) -- ({180-(\v-0.5)*360}:1.0);}
+    \draw[kristiania,very thick,-{Stealth}] (0,0) -- ({180-(0.76-0.5)*360}:1.0); \fill[ink] (0,0) circle (0.07);
+    \node[ktiny] at (0,-0.42) {CPI = 0.76 (week 5)};
+    \node[ktiny] at (-1.15,-0.15) {0.5}; \node[ktiny] at (1.15,-0.15) {1.0};
+    \begin{scope}[xshift=5.6cm,yshift=0.45cm]
+      \draw[kgrey,fill=gray!10,rounded corners=3pt] (-0.22,-0.72) rectangle (0.22,0.72);
+      \foreach \y/\c/\t in {0.44/riskCrit/{Red: More than 20\,\% deviation},0/riskMod/{Yellow: 15 to 20\,\%},-0.44/riskLow/{Green: Within 15\,\% of the baselines}}{\fill[\c] (0,\y) circle (0.16); \node[klab,anchor=west] at (0.4,\y) {\t};}
+      \draw[kristiania,thick] (0,0.44) circle (0.21);
+      \node[klab,anchor=east,text=kristiania,font=\scriptsize\bfseries] at (-0.35,0.44) {Week 5: Overrun 31\,\%};
+    \end{scope}
+  \end{tikzpicture}

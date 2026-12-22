@@ -1,0 +1,8 @@
+% BU5300_Lecture11_v1.9.tex: From milestones to proposal sections
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \i in {1,...,10}{\node[kdot=7pt] (m\i) at (\i*1.15,1.2) {}; \node[ktiny,above=1pt] at (\i*1.15,1.25) {M\i};}
+    \foreach \t [count=\j] in {Summary,Business case,Charter,Plan,Risks,Stakeholders,Change,Funding,Appendix}{
+      \node[kring=8pt] (s\j) at (\j*1.27+0.1,0) {}; \node[ktiny,below=1pt,text width=1.2cm] at (\j*1.27+0.1,-0.05) {\ifnum\j<9 \j\ \fi\t};}
+    \foreach \m/\s in {1/1,2/2,2/3,3/4,3/9,4/4,5/3,6/4,6/8,7/4,7/9,8/5,9/6,9/9,10/7}{\draw[kristiania!70,thick] (m\m) -- (s\s);}
+    \node[ktiny,anchor=east] at (0.85,1.2) {milestones (M)}; \node[ktiny,anchor=east] at (1.1,0) {sections};
+  \end{tikzpicture}

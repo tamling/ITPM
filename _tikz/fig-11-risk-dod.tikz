@@ -1,0 +1,16 @@
+% BU5300_Lecture11_v1.9.tex: Lecture 8: Quality and risk
+\begin{tikzpicture}[font=\tiny]
+    \foreach \p in {1,...,5}{\foreach \i in {1,...,5}{
+      \pgfmathtruncatemacro{\s}{\p*\i}
+      \ifnum\s<5 \def\c{riskLow!70}\else\ifnum\s<10 \def\c{riskMod!80}\else\ifnum\s<16 \def\c{riskHigh!80}\else\def\c{riskCrit!80}\fi\fi\fi
+      \node[kcell=0.4cm,fill=\c] at (\i*0.4,\p*0.4) {};}}
+    \foreach \k in {1,...,5}{\node[ktiny] at (\k*0.4,0.1) {\k}; \node[ktiny] at (0.1,\k*0.4) {\k};}
+    \node[ktiny] at (1.2,-0.14) {impact}; \node[ktiny,rotate=90] at (-0.14,1.2) {probability};
+    \foreach \i/\p/\n in {4/3/R1,5/2/R2,3/2/R3}{\node[kring=9pt,font=\tiny\bfseries,text=kristiania,inner sep=0pt] at (\i*0.4,\p*0.4) {\n};}
+    \begin{scope}[xshift=3.0cm]
+      \node[klab,anchor=west,font=\scriptsize\bfseries] at (0,1.98) {Definition of Done (example of Chapter 8)};
+      \foreach \y/\t in {1.70/{One HyperText Markup Language (HTML) file, opened locally},1.20/Keyboard use and contrast meet Web Content Accessibility Guidelines 2.1 AA,0.94/No personal data stored or sent,0.68/Tested by a member who did not write the prompt,0.42/Each library or link proposed by the AI tool checked,0.16/Prompt and decision recorded in the log}{\node[anchor=west] at (0,\y) {\kcheck}; \node[klab,anchor=west] at (0.3,\y) {\t};}
+      \node[klab,anchor=west] at (0.3,1.46) {in the browser, no backend};
+      \node[ktiny,anchor=west] at (0,-0.10) {Heat map: Risks R1-R3 of the example in Chapter 8};
+    \end{scope}
+  \end{tikzpicture}

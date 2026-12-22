@@ -1,0 +1,9 @@
+% BU5300_Lecture11_v1.9.tex: From idea to hand-over
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \a/\b/\t/\c in {0/2.4/Initiation/kristiania!12,2.4/7.2/Planning/kristiania!22,7.2/10.8/Execution/kristiania!35,10.8/12.6/Closeout/kristiania!55}{
+      \fill[\c] (\a,0.12) rectangle (\b,0.42); \node[klab,font=\scriptsize\bfseries] at ({(\a+\b)/2},0.66) {\t};}
+    \foreach \x in {2.4,7.2,10.8}{\fill[ink] (\x,0.27) +(0,0.17) -- +(0.13,0) -- +(0,-0.17) -- +(-0.13,0) -- cycle;}
+    \draw[kgrey,thick] (0,-0.3) -- (12.6,-0.3);
+    \foreach \x/\l in {0.6/1,1.8/2,3.0/3,4.2/4,5.4/5,6.6/6,7.8/7,9.0/8,10.2/9,11.7/10}{
+      \node[kdot=7pt] at (\x,-0.3) {}; \node[ktiny,below=2pt] at (\x,-0.33) {\l};}
+  \end{tikzpicture}

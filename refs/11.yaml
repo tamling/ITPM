@@ -1,2 +1,207 @@
 # New sources of Chapter 11 (CSL YAML, same format as references.yaml).
-references: []
+# extra for kodukula2025: publisher "J. Ross Publishing"; the book has a subtitle
+references:
+- id: abgeordnetenhaus2021
+  type: report
+  author: [{literal: Abgeordnetenhaus Berlin}]
+  issued: {date-parts: [[2021]]}
+  number: Drucksache 18/4010
+  x-missing: [title, URL]
+- id: adair1973
+  type: book
+  author: [{family: Adair}]
+  issued: {date-parts: [[1973]]}
+  x-missing: [given names, title, publisher, type to confirm]
+- id: alexander2005
+  type: article-journal
+  author: [{family: Alexander}]
+  issued: {date-parts: [[2005]]}
+  x-missing: [given names, title, journal, volume, pages, DOI, type to confirm]
+- id: bernhardt2022
+  type: thesis
+  author: [{family: Bernhardt}]
+  issued: {date-parts: [[2022]]}
+  x-missing: [given names, title, publisher or university, type to confirm]
+- id: boehm1981
+  type: book
+  author: [{family: Boehm}]
+  issued: {date-parts: [[1981]]}
+  x-missing: [given names, title, publisher]
+- id: bu5300-2027a
+  type: webpage
+  author: [{literal: BU5300}]
+  issued: {date-parts: [[2027]]}
+  title: Assessment rubric 2027
+  container-title: Canvas
+  x-missing: [exact title, URL]
+- id: bu5300-2027b
+  type: webpage
+  author: [{literal: BU5300}]
+  issued: {date-parts: [[2027]]}
+  title: Exam description 2027
+  container-title: Canvas
+  x-missing: [exact title, URL]
+- id: bu5300-2027c
+  type: webpage
+  author: [{literal: BU5300}]
+  issued: {date-parts: [[2027]]}
+  title: Guidance for students 2027
+  container-title: Canvas
+  x-missing: [exact title, URL]
+- id: calikli2025
+  type: paper-conference
+  author: [{family: Çalıklı}, {family: Alhamed}]
+  issued: {date-parts: [[2025]]}
+  container-title: Foundations of Software Engineering (FSE)
+  number: FSE051
+  x-missing: [given names, title, exact name of the proceedings or journal, volume, pages, DOI]
+- id: crowdstrike2024b
+  type: report
+  author: [{literal: CrowdStrike}]
+  issued: {date-parts: [[2024]]}
+  x-missing: [title, URL]
+- id: darby2024
+  type: paper-conference
+  author: [{family: Darby}, {family: Lane}]
+  issued: {date-parts: [[2024]]}
+  container-title: Australasian Conference on Information Systems (ACIS)
+  x-missing: [given names, title, exact name of the proceedings, pages, URL]
+- id: davis1989
+  type: article-journal
+  author: [{family: Davis}]
+  issued: {date-parts: [[1989]]}
+  x-missing: [given names, title, journal, volume, pages, DOI]
+- id: din2009
+  type: standard
+  author: [{literal: Deutsches Institut für Normung}]
+  issued: {date-parts: [[2009]]}
+  number: DIN 69901-5:2009
+  x-missing: [title]
+- id: finne2024
+  type: report
+  author: [{family: Finne}]
+  issued: {date-parts: [[2024]]}
+  publisher: SINTEF
+  x-missing: [given names, co-authors, title, report number, URL]
+- id: google2015
+  type: webpage
+  author: [{literal: Google re:Work}]
+  issued: {date-parts: [[2015]]}
+  x-missing: [title, URL]
+- id: hersey1969
+  type: article-journal
+  author: [{family: Hersey}, {family: Blanchard}]
+  issued: {date-parts: [[1969]]}
+  x-missing: [given names, title, journal, volume, pages, type to confirm]
+- id: hiatt2006
+  type: book
+  author: [{family: Hiatt}]
+  issued: {date-parts: [[2006]]}
+  x-missing: [given names, title, publisher]
+- id: implement2023
+  type: report
+  author: [{literal: Implement Consulting Group}, {literal: Schjødt}]
+  issued: {date-parts: [[2023]]}
+  x-missing: [title, publisher, URL]
+- id: iso2015
+  type: standard
+  author: [{literal: International Organization for Standardization}]
+  issued: {date-parts: [[2015]]}
+  number: ISO 9000:2015
+  x-missing: [title]
+- id: iso2018b
+  type: standard
+  author: [{literal: International Organization for Standardization}]
+  issued: {date-parts: [[2018]]}
+  number: ISO 31000:2018
+  x-missing: [title]
+- id: kommunerevisjonen2024
+  type: report
+  author: [{literal: Kommunerevisjonen}]
+  issued: {date-parts: [[2024]]}
+  x-missing: [title, report number, URL]
+- id: kotter1990
+  type: article-journal
+  author: [{family: Kotter}]
+  issued: {date-parts: [[1990]]}
+  x-missing: [given names, title, publication, pages, type to confirm]
+- id: kotter1995
+  type: article-journal
+  author: [{family: Kotter}]
+  issued: {date-parts: [[1995]]}
+  x-missing: [given names, title, publication, pages, type to confirm]
+- id: kristiania2026
+  type: report
+  author: [{literal: Høyskolen Kristiania}]
+  issued: {date-parts: [[2026]]}
+  title: Guidelines for the use of AI in education and research
+  version: "1.0"
+  x-missing: [exact title, URL]
+- id: lewin1947
+  type: article-journal
+  author: [{family: Lewin}]
+  issued: {date-parts: [[1947]]}
+  x-missing: [given names, title, journal, volume, pages, DOI]
+- id: mcconnell2006
+  type: book
+  author: [{family: McConnell}]
+  issued: {date-parts: [[2006]]}
+  x-missing: [given names, title, publisher]
+- id: mohagheghi2020
+  type: paper-conference
+  author: [{family: Mohagheghi}]
+  issued: {date-parts: [[2020]]}
+  x-missing: [given names, co-authors, title, proceedings title, pages, type to confirm]
+- id: muszynska2025
+  type: paper-conference
+  author: [{family: Muszyńska}, {family: Marx}]
+  issued: {date-parts: [[2025]]}
+  container-title: Information Systems Development (ISD) conference
+  x-missing: [given names, title, exact name of the proceedings, URL]
+- id: nao2013
+  type: report
+  author: [{literal: National Audit Office}]
+  issued: {date-parts: [[2013]]}
+  x-missing: [title, report number, URL]
+- id: nielsen1993
+  type: paper-conference
+  author: [{family: Nielsen}, {family: Landauer}]
+  issued: {date-parts: [[1993]]}
+  x-missing: [given names, title, proceedings title, pages, type to confirm]
+- id: nuijten2025
+  type: article-journal
+  author: [{family: Nuijten}, {family: Verbraak-Kolevska}, {family: Keil}]
+  issued: {date-parts: [[2025]]}
+  x-missing: [given names, title, journal, volume, pages, DOI, type to confirm]
+- id: riksrevisjonen2024
+  type: report
+  author: [{literal: Riksrevisjonen}]
+  issued: {date-parts: [[2024]]}
+  x-missing: [title, report number, URL]
+- id: smith2001
+  type: article-journal
+  author: [{family: Smith}, {family: Keil}, {family: Depledge}]
+  issued: {date-parts: [[2001]]}
+  x-missing: [given names, title, journal, volume, pages, DOI, type to confirm]
+- id: un2015
+  type: report
+  author: [{literal: United Nations}]
+  issued: {date-parts: [[2015]]}
+  number: A/RES/70/1
+  x-missing: [title, URL]
+- id: w3c2018
+  type: standard
+  author: [{literal: World Wide Web Consortium}]
+  issued: {date-parts: [[2018]]}
+  title: Web Content Accessibility Guidelines (WCAG) 2.1
+  x-missing: [URL]
+- id: wiegers2013
+  type: book
+  author: [{family: Wiegers}, {family: Beatty}]
+  issued: {date-parts: [[2013]]}
+  x-missing: [given names, title, edition, publisher]
+- id: wivestad2025
+  type: paper-conference
+  author: [{family: Wivestad}, {family: Ulfsnes}]
+  issued: {date-parts: [[2025]]}
+  x-missing: [given names, title, proceedings title, pages, type to confirm]

@@ -1,0 +1,15 @@
+% BU5300_Lecture11_v1.9.tex: Components of the portfolio
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \x in {0,0.45,0.9}{\kperson{\x,0.1}{kgrey}{1.0}}
+    \node[ktiny] at (0.45,-0.2) {group};
+    \draw[arr] (1.3,0.35) -- (2.0,0.35);
+    \kdoc{2.2,-0.05}{1.5} \node[ktiny] at (2.54,-0.28) {proposal};
+    \foreach \x/\t in {3.9/product,4.9/log,5.9/user tests}{\kdoc{\x,0.05}{0.8} \node[ktiny] at (\x+0.18,-0.2) {\t};}
+    \node[ktiny] at (5.08,0.82) {appendices};
+    \draw[kgrey,fill=white,rounded corners=2pt] (6.75,0.08) rectangle (7.45,0.58);
+    \fill[kristiania] (7.0,0.18) -- (7.0,0.48) -- (7.24,0.33) -- cycle;
+    \node[ktiny] at (7.1,-0.2) {video};
+    \kperson{8.0,0.1}{kristiania}{1.0} \node[ktiny] at (8.0,-0.2) {student};
+    \draw[arr] (8.35,0.35) -- (8.95,0.35);
+    \kdoc{9.15,0.05}{1.0} \node[ktiny] at (9.37,-0.2) {reflection note};
+  \end{tikzpicture}

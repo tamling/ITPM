@@ -1,0 +1,82 @@
+# Questions file for chapters/11-summary-and-exam-preparation.qmd.
+# Content matches the chapter's Self-check section and the answer key in
+# answers/ (same numbering). DRAFT for review by the lecturer.
+quiz_title: "Chapter 11 - Self-check"
+chapter: 11-summary-and-exam-preparation
+
+questions:
+  - id: q1
+    type: mcq
+    section: sec-11-initiating-and-planning
+    difficulty: basic
+    text: "While you revise section 4 of the proposal, you find that the effort was estimated too low by a third. What follows for the proposal?"
+    options:
+      - "Only the Gantt chart changes, because the business case was already decided"
+      - "The cost figures in sections 2, 4 and 8 change, and the business case has to be appraised again"
+      - "Nothing changes, because an estimate is a range anyway"
+      - "The scope has to be cut until the old figure is right again"
+    correct: 2
+
+  - id: q2
+    type: mcq
+    section: sec-11-executing-and-closing
+    difficulty: basic
+    text: "A project has a budget at completion of 600,000 NOK. So far, the earned value is 240,000 NOK and the actual cost is 300,000 NOK. What is the estimate at completion if the rest of the work continues at the same cost efficiency?"
+    options:
+      - "480,000 NOK"
+      - "660,000 NOK"
+      - "900,000 NOK"
+      - "750,000 NOK"
+    correct: 4
+
+  - id: q3
+    type: mcq
+    section: sec-11-research-outlook
+    difficulty: basic
+    text: "Which of these is a measured result?"
+    options:
+      - "Researchers observed 49 programming sessions and counted those in which generative AI was used"
+      - "67 % of the respondents in a survey feel more productive with an AI assistant"
+      - "Developers estimate that they save about 23 minutes per day"
+      - "Project managers state that they use AI for status reports"
+    correct: 1
+
+  - id: q4
+    type: mcq
+    section: sec-11-portfolio-exam
+    difficulty: basic
+    text: "A group delivers all 38 required components, but its plan and its business case are generic. What does completeness mean for the grade of the group part?"
+    options:
+      - "The group part is an A, because nothing is missing"
+      - "Completeness does not matter if the video is good"
+      - "Completeness sets the highest grade possible; the other criteria decide within this limit"
+      - "The group part is an F, because generic sections count as missing"
+    correct: 3
+
+  - id: q5
+    type: applied
+    section: sec-11-initiating-and-planning
+    difficulty: applied
+    text: "At the first idea for your app, a member of the group writes in the plan: \"The app takes 200 hours.\" Rewrite the sentence with the help of the cone of uncertainty, and explain when you would update the figure."
+    sample_answer: "At the stage of the initial concept we estimate 200 hours, with an 80 % range of about 50 to 800 hours. Update it when the requirements are known, because the range is narrower then, and when the measured progress differs from the plan. Check the business case with the new figure."
+
+  - id: q6
+    type: applied
+    section: sec-11-executing-and-closing
+    difficulty: applied
+    text: "Your product is launched. In the tests, users found it easy to use. A month later, hardly anybody uses it. Name two possible explanations, one with the study by Davis and one with ADKAR, and say what you would do in each case."
+    sample_answer: "Davis: Usefulness relates more closely to usage than ease of use, so the product may not solve a problem the users have; go back to the problem and the requirements. ADKAR: An early element such as awareness or desire may be missing; explain why the change matters before offering more training."
+
+  - id: q7
+    type: applied
+    section: sec-11-in-practice
+    difficulty: applied
+    text: "Choose one of the ten cases of the course whose mechanism could also occur in your project. Write the entry for section 5 of the proposal: The risk with its cause, likelihood, impact, mitigation and owner. Add one sentence that connects it to the case."
+    sample_answer: "Example with the CrowdStrike update of 2024: The app fails when the map service returns an empty field. Cause: Tests use complete data only. Likelihood 3, impact 4, score 12. Mitigation: Tests with empty and wrong values for every field. Owner: One named member. In the case, the tests never exercised the field that failed."
+
+  - id: q8
+    type: applied
+    section: sec-11-portfolio-exam
+    difficulty: applied
+    text: "A student writes in the reflection note: \"In Milestone 9 we tested the app with five users and got useful feedback. The teamwork was good.\" Name what is missing, and rewrite the passage so that it is analytical. Invent the details you need."
+    sample_answer: "Missing: The own contribution, a concrete finding, the decision that followed, a link to a concept of the course, and what the student would do differently. Example: I ran three of the five tests. Two users could not find the filter that I had thought was obvious, so we moved it to the start page. Next time I would test with users after the first increment."

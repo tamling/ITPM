@@ -1,0 +1,208 @@
+::: {#exr-11-phases-interactive}
+## Which phase, interactive
+
+Sort each activity to the phase of the project lifecycle in which this chapter places it. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "i",
+   "label": "Initiation"
+  },
+  {
+   "id": "p",
+   "label": "Planning"
+  },
+  {
+   "id": "e",
+   "label": "Execution"
+  },
+  {
+   "id": "c",
+   "label": "Closeout"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Compare the options in a business case",
+   "b": "i"
+  },
+  {
+   "t": "Choose the development lifecycle",
+   "b": "p"
+  },
+  {
+   "t": "Break the scope down into work packages",
+   "b": "p"
+  },
+  {
+   "t": "Compare the earned value with the actual cost",
+   "b": "e"
+  },
+  {
+   "t": "Test an increment against the Definition of Done",
+   "b": "e"
+  },
+  {
+   "t": "Have the result accepted and write the closing report",
+   "b": "c"
+  }
+ ],
+ "explain": "Initiation asks whether the project is worth doing, planning how it will be done, execution whether it is on plan and good enough. The closeout ends it formally.",
+ "ref": "sec-11-course-as-one-project",
+ "reflabel": "The course as one project"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-11-chain-interactive}
+## The chain of planning documents, interactive
+
+Put the planning documents in order, from the first to the last. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Business case",
+  "Initiation document",
+  "Breakdown structures",
+  "Estimate",
+  "Integrated baseline"
+ ],
+ "explain": "Each document uses the one before it. A changed estimate leads back to the business case, which then has to be appraised again.",
+ "ref": "sec-11-initiating-and-planning",
+ "reflabel": "Recap: Initiating and planning",
+ "hint": "click the documents, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-11-parts-interactive}
+## Group part or individual part, interactive
+
+Sort each element of the portfolio to the part in which it is graded. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "g",
+   "label": "Group part"
+  },
+  {
+   "id": "i",
+   "label": "Individual part"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Proposal with its appendices",
+   "b": "g"
+  },
+  {
+   "t": "Product",
+   "b": "g"
+  },
+  {
+   "t": "Final demo as a whole, recorded as a video",
+   "b": "g"
+  },
+  {
+   "t": "Reflection note",
+   "b": "i"
+  },
+  {
+   "t": "Own contribution, as listed in the contribution table",
+   "b": "i"
+  },
+  {
+   "t": "Own part of the demo and video",
+   "b": "i"
+  }
+ ],
+ "explain": "The group part counts two thirds, the individual part one third. The three individual elements have equal weight. The exam description and the rubric on Canvas decide.",
+ "ref": "sec-11-portfolio-exam",
+ "reflabel": "The portfolio exam"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-11-prompt-interactive}
+## Never in a prompt, interactive
+
+Select everything that must not appear in a prompt. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "The names of the people who tested your product",
+   "ok": true
+  },
+  {
+   "t": "A confidential report of a company",
+   "ok": true
+  },
+  {
+   "t": "A copyrighted text, used without permission",
+   "ok": true
+  },
+  {
+   "t": "Invented test data",
+   "ok": false
+  },
+  {
+   "t": "A precise description of the task",
+   "ok": false
+  }
+ ],
+ "explain": "Personal data, confidential material and copyrighted material without permission stay out of every prompt. Test data is invented for this reason, and a precise prompt improves the result.",
+ "ref": "sec-11-portfolio-exam",
+ "reflabel": "The portfolio exam"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-11-steps-interactive}
+## Steps to the deadline, interactive
+
+Put the steps of the last weeks in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Collect the feedback on Milestone 10",
+  "Revise all milestones",
+  "Merge them into one text and edit it",
+  "Complete the appendices and record the video",
+  "Do the final check",
+  "Upload the PDF, the product file and the video"
+ ],
+ "explain": "The reflection notes are written in parallel by each student. Plan the steps backwards from the deadline and keep a buffer for the final check.",
+ "ref": "sec-11-preparing-your-submission",
+ "reflabel": "Preparing your submission",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::

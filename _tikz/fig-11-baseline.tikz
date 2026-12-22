@@ -1,0 +1,7 @@
+% BU5300_Lecture11_v1.9.tex: From business case to baseline
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \x/\t [count=\i] in {0/business case,2.6/initiation document,5.2/breakdown structures,7.8/estimate,10.4/baseline}{
+      \kdoc{\x,0}{1.0} \node[ktiny] at (\x+0.22,-0.22) {\t};}
+    \foreach \x in {0.6,3.2,5.8,8.4}{\draw[arr] (\x,0.3) -- (\x+1.9,0.3);}
+    \draw[kristiania,thick,dashed,-{Stealth[length=2mm]}] (8.0,0.72) to[bend right=12] node[ktiny,above,pos=0.5]{Changed effort: Re-appraise} (0.25,0.72);
+  \end{tikzpicture}
