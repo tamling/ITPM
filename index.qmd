@@ -2,7 +2,7 @@
 
 This script accompanies the course **BU5300 IT Project Management** at Høyskolen Kristiania in the spring of 2027. Each chapter belongs to one lecture: Chapter 1 to Lecture 1, Chapter 2 to Lecture 2, and so on. The slides carry the same structure, so you can use slides, script and readings side by side.
 
-The script explains in connected text what the slides can only sketch. It does not replace the literature: Cadle and Yeates (2008), for the structure of information system project management, and Kodukula and Vinueza (2025), for AI in project management, carry the course, and the reading list on Canvas is binding.
+The script explains in connected text what the slides can only sketch. It does not replace the literature: Cadle and Yeates [-@cadle2008], for the structure of information system project management, and Kodukula and Vinueza [-@kodukula2025], for AI in project management, carry the course, and the reading list on Canvas is binding.
 
 Timo Amling
 
@@ -16,4 +16,9 @@ The chapters were drafted with the help of a large language model (Anthropic's C
 ## Annotate this script
 
 You can highlight and annotate any passage of this script with Hypothesis - select text and comment directly in the margin. See [How to annotate](appendix/how-to-annotate.qmd) for what counts as a substantive contribution and how merged contributions are credited.
+:::
+
+## References {.unnumbered}
+
+::: {#refs}
 :::

@@ -23,7 +23,7 @@ One example returns throughout the first half of the script. The *Smart Tourist 
 ::: {#def-01-project}
 ## Project
 
-A project is a temporary endeavour undertaken to create a unique product, service or result (Project Management Institute, as given in Kodukula & Vinueza 2025, pp. 106-107).
+A project is a temporary endeavour undertaken to create a unique product, service or result [Project Management Institute, as cited in @kodukula2025, pp. 106-107].
 :::
 
 Two words in the definition carry the weight. *Temporary* means that a project has a clear beginning and a clear end. *Unique* means that its output has not been produced in this form before. A third property follows from the second: Because nobody has built exactly this before, scope and plans cannot be complete on the first day. They are refined as knowledge grows, which is called *progressive elaboration* (@fig-01-project).
@@ -34,7 +34,7 @@ The counterpart of project work is *operations*: Ongoing, repetitive and predict
 
 ### The project radar
 
-Standards bodies define the term slightly differently, and the differences are useful. ISO 21502 speaks of a temporary endeavour to achieve one or more defined objectives (ISO 21502:2020, 3.20, p. 3). The German standard DIN 69901-5 stresses the uniqueness of the conditions as a whole: The objectives, the limits of time, money and staff, and an organisation of the project's own (DIN 69901-5:2009, 3.44, p. 11). Put together, these definitions give five criteria, and an idea can be scored on each of them (@fig-01-radar).
+Standards bodies define the term slightly differently, and the differences are useful. ISO 21502 speaks of a temporary endeavour to achieve one or more defined objectives [@iso2020{}, clause 3.20, p. 3]. The German standard DIN 69901-5 stresses the uniqueness of the conditions as a whole: The objectives, the limits of time, money and staff, and an organisation of the project's own [@din2009{}, clause 3.44, p. 11]. Put together, these definitions give five criteria, and an idea can be scored on each of them (@fig-01-radar).
 
 ![The project radar: Three profiles on five criteria taken from the ISO and DIN definitions. The profiles are illustrative.](figures/fig-01-radar.svg){#fig-01-radar}
 
@@ -51,7 +51,7 @@ The radar is a teaching device, not a standard. Its value is the question it for
 ::: {#def-01-project-management}
 ## Project management
 
-Project management is the application of knowledge, skills, tools and techniques to project activities to meet the project requirements (Kodukula & Vinueza 2025, p. 106).
+Project management is the application of knowledge, skills, tools and techniques to project activities to meet the project requirements [@kodukula2025, p. 106].
 :::
 
 The goal is completion on time, within budget and to the stakeholders' satisfaction; the tasks are managing resources and risks, ensuring quality and communicating clearly. The work falls into five groups of activity. Initiating opens the project and closing ends it. In between, planning, executing and monitoring and controlling repeat until the requirements are met (@fig-01-pm-cycle).
@@ -73,7 +73,7 @@ Project management tools offer three kinds of view: *Boards* for managing work i
 | Microsoft Project | Critical path: The chain of linked tasks that sets the finish date, shown as red Gantt bars |
 | Excel | No predefined Gantt chart type; Microsoft offers templates |
 
-Project management tools and what they offer (Atlassian n.d.-i; GitHub n.d.-b; Microsoft n.d.-b, n.d.-h, n.d.-k; retrieved 7 December 2026). Feature sets change; check the vendor's pages before you rely on one.
+Project management tools and what they offer [@atlassian-nd-i; @github-nd-b; @microsoft-nd-b; @microsoft-nd-h; @microsoft-nd-k]. Feature sets change; check the vendor's pages before you rely on one.
 :::
 
 ## Lifecycle and constraints {#sec-01-lifecycle-and-constraints}
@@ -84,7 +84,7 @@ Project management tools and what they offer (Atlassian n.d.-i; GitHub n.d.-b; M
 A project lifecycle divides the project into phases separated by decision points, called gates. At each gate, the sponsor or a project board reviews progress and decides on go or no-go.
 :::
 
-@fig-01-lifecycle shows the classic version with four phases. *Initiation* clarifies the purpose and the feasibility and produces the business case. *Planning* produces the plans and the baselines for scope, time and cost. *Execution* builds the result and controls changes. *Closeout* obtains acceptance, hands the result over and records what was learned (Kodukula & Vinueza 2025, pp. 106-108). After the first gate, on the business case, a *project charter* formally authorises the project.
+@fig-01-lifecycle shows the classic version with four phases. *Initiation* clarifies the purpose and the feasibility and produces the business case. *Planning* produces the plans and the baselines for scope, time and cost. *Execution* builds the result and controls changes. *Closeout* obtains acceptance, hands the result over and records what was learned [@kodukula2025, pp. 106-108]. After the first gate, on the business case, a *project charter* formally authorises the project.
 
 ![The predictive (phase-gate) lifecycle: Four phases, three gates, and a go or no-go decision at each.](figures/fig-01-lifecycle.svg){#fig-01-lifecycle}
 
@@ -92,7 +92,7 @@ The gates separate two roles. The *project manager* delivers within the constrai
 
 ### The triple constraint
 
-Scope, time and cost are linked: Changing one has consequences for the others. The triangle in @fig-01-triangle is the classic model of the trade-offs a project manager has to balance (Cadle & Yeates 2008, Ch. 1). Quality sits in the middle, because it is what gives way when the trade-off is not made openly.
+Scope, time and cost are linked: Changing one has consequences for the others. The triangle in @fig-01-triangle is the classic model of the trade-offs a project manager has to balance [@cadle2008{}, Chapter 1]. Quality sits in the middle, because it is what gives way when the trade-off is not made openly.
 
 ![The triple constraint: Scope, time and cost, with quality in the middle.](figures/fig-01-triangle.svg){#fig-01-triangle width=50%}
 
@@ -108,39 +108,39 @@ The triangle is a simplification. The eighth edition of the PMBOK Guide (Project
 
 ### Cost: A median on budget, and a fat tail
 
-Do IT projects always run over budget? The data say something more precise. Flyvbjerg et al. (2022) studied 5,392 IT projects completed between 2002 and 2014; for 4,677 of them, both the estimated and the actual cost were known. The median project stayed on budget, and underruns were about as frequent as overruns (pp. 614-615). But 495 projects, about one in ten, cost more than twice their estimate (@fig-01-fat-tail).
+Do IT projects always run over budget? The data say something more precise. @flyvbjerg2022 studied 5,392 IT projects completed between 2002 and 2014; for 4,677 of them, both the estimated and the actual cost were known. The median project stayed on budget, and underruns were about as frequent as overruns [-@flyvbjerg2022, pp. 614-615]. But 495 projects, about one in ten, cost more than twice their estimate (@fig-01-fat-tail).
 
-![The cost distribution of IT projects, drawn schematically: The median project is on budget, but the tail of large overruns is far longer than a normal distribution would suggest (after Flyvbjerg et al. 2022).](figures/fig-01-fat-tail.svg){#fig-01-fat-tail}
+![The cost distribution of IT projects, drawn schematically: The median project is on budget, but the tail of large overruns is far longer than a normal distribution would suggest [after @flyvbjerg2022].](figures/fig-01-fat-tail.svg){#fig-01-fat-tail}
 
-That shape is called a *fat tail*, and it has practical consequences. Risk models that assume a normal distribution underestimate large overruns. The mean ratio of 1.8 is unstable, because a few extreme projects dominate it (the largest in the data cost about 280 times its estimate), so report the median and the quartiles instead (pp. 630-631). And the tail did not differ significantly by project size, type, duration or data source (pp. 620-622): "Ours is only a small project" is no protection.
+That shape is called a *fat tail*, and it has practical consequences. Risk models that assume a normal distribution underestimate large overruns. The mean ratio of 1.8 is unstable, because a few extreme projects dominate it (the largest in the data cost about 280 times its estimate), so report the median and the quartiles instead [-@flyvbjerg2022, pp. 630-631]. And the tail did not differ significantly by project size, type, duration or data source (pp. 620-622): "Ours is only a small project" is no protection.
 
-Flyvbjerg and Budzier (2011) call the extreme overruns *black swans*. Such projects contributed to the bankruptcy of Kmart.
+Flyvbjerg and Budzier [-@flyvbjerg2011] call the extreme overruns *black swans*. Such projects contributed to the bankruptcy of Kmart.
 
 One limit of the data is worth knowing. Terminated projects are excluded, so projects that were cancelled do not appear in these figures at all.
 
 ### Success depends on the criterion
 
-Whether a project succeeded depends on what you ask. Varajão et al. (2021) surveyed 107 respondents about 472 information systems projects. Only 26.1 % of the projects met scope, time and cost without changes. Yet 52.1 % were rated 9 or 10 on a scale from 0 to 10 (@fig-01-success). Same projects, two verdicts.
+Whether a project succeeded depends on what you ask. @varajao2021 surveyed 107 respondents about 472 information systems projects. Only 26.1 % of the projects met scope, time and cost without changes. Yet 52.1 % were rated 9 or 10 on a scale from 0 to 10 (@fig-01-success). Same projects, two verdicts.
 
-![The same 472 projects judged by two criteria (Varajão et al. 2021, pp. 68-69).](figures/fig-01-success.svg){#fig-01-success}
+![The same 472 projects judged by two criteria [@varajao2021, pp. 68-69].](figures/fig-01-success.svg){#fig-01-success}
 
-The two are related: Projects that met scope and cost without changes were also rated more successful (pp. 69-70). A review of 28 surveys from 1995 to 2022 shows the same pattern across the field. All surveys with strict criteria report success below 50 %, while 64 % of those with other criteria report more than 50 % (Loureiro et al. 2024, pp. 6, 8). Before you quote any success rate, ask how success was defined and who was asked.
+The two are related: Projects that met scope and cost without changes were also rated more successful [-@varajao2021, pp. 69-70]. A review of 28 surveys from 1995 to 2022 shows the same pattern across the field. All surveys with strict criteria report success below 50 %, while 64 % of those with other criteria report more than 50 % [@loureiro2024, pp. 6, 8]. Before you quote any success rate, ask how success was defined and who was asked.
 
 ### Why IT projects fail
 
 ::: {#def-01-failure}
 ## IT project failure
 
-IT project failure is a shortfall in benefits, functionality, stakeholder expectations, budget, schedule or scope, or in the management of termination (after Schmidt 2023, Section 2.1).
+IT project failure is a shortfall in benefits, functionality, stakeholder expectations, budget, schedule or scope, or in the management of termination [after @schmidt2023, sec. 2.1].
 :::
 
-Schmidt (2023) reviewed 24 widely cited studies from 1983 to 2014 and counted which factors they name (@fig-01-failure-factors). Execution and control leads, followed by objectives, senior management and planning. Technology appears in 58 % of the studies, behind staff, requirements and user involvement: The factors named most often are not technical ones. Three decades of studies name largely the same factors.
+@schmidt2023 reviewed 24 widely cited studies from 1983 to 2014 and counted which factors they name (@fig-01-failure-factors). Execution and control leads, followed by objectives, senior management and planning. Technology appears in 58 % of the studies, behind staff, requirements and user involvement: The factors named most often are not technical ones. Three decades of studies name largely the same factors.
 
-![The share of 24 studies that name each failure factor (Schmidt 2023, Table 1).](figures/fig-01-failure-factors.svg){#fig-01-failure-factors}
+![The share of 24 studies that name each failure factor [@schmidt2023{}, Table 1].](figures/fig-01-failure-factors.svg){#fig-01-failure-factors}
 
 A *factor* is not yet a *cause*. Factors are areas that management controls; the causes arise there, and Schmidt lists 33 of them. Under objectives, for example, the causes are unrealistic, unclear or changing objectives. Under planning they are unrealistic plans, underestimation and schedule pressure. This is good news for a course like this one: Nearly every chapter to come treats one of these areas.
 
-How many projects fail outright? Of the 28 surveys in Loureiro et al. (2024), 18 report a failure rate. It ranges from 6 % to 33 %, and the surveys define failure differently (p. 8), so treat any single number with the caution of the previous section.
+How many projects fail outright? Of the 28 surveys in @loureiro2024, 18 report a failure rate. It ranges from 6 % to 33 %, and the surveys define failure differently [-@loureiro2024, p. 8], so treat any single number with the caution of the previous section.
 
 ## Approaches to managing projects {#sec-01-approaches}
 
@@ -161,16 +161,16 @@ A predictive approach plans the whole project up front and delivers at the end. 
 | Change | Formal and costly | Expected and prioritised |
 | Progress | Status reports, milestones | Demos, visible boards |
 
-Predictive and adaptive approaches compared (after Kodukula & Vinueza 2025, pp. 109-111, Table 8.1).
+Predictive and adaptive approaches compared [after @kodukula2025, pp. 109-111, Table 8.1].
 :::
 
 Neither is better in general (@tbl-01-approaches). A predictive approach suits stable, well-defined requirements and settings where regulation demands documentation. An adaptive approach suits uncertain requirements, fast-changing markets and customers who can give feedback often.
 
 ### Agility is more than its practices
 
-Conboy (2009) defines *agility* as the continual readiness of a development method to create change, embrace change and learn from change while contributing to perceived customer value (@fig-01-agility).
+@conboy2009 defines *agility* as the continual readiness of a development method to create change, embrace change and learn from change while contributing to perceived customer value (@fig-01-agility).
 
-![Agility after Conboy (2009): Three capacities around customer value. They are capacities, not a sequence.](figures/fig-01-agility.svg){#fig-01-agility width=65%}
+![Agility after @conboy2009: Three capacities around customer value. They are capacities, not a sequence.](figures/fig-01-agility.svg){#fig-01-agility width=65%}
 
 The definition works as a test. Small self-managing teams, visible boards and backlogs are typical practices, but a practice is agile only if it helps the team create, embrace or learn from change. Conboy found that many practices traditionally accepted as agile did not pass. A daily meeting in which nobody ever changes a plan is just a daily meeting.
 
@@ -179,18 +179,18 @@ The definition works as a test. Small self-managing teams, visible boards and ba
 ::: {#def-01-hybrid}
 ## Hybrid approach
 
-A hybrid approach combines predictive and agile elements. In the variant called water-scrum-fall, planning, approval and release are predictive, and the development in between runs in sprints (Schlauderer et al. 2015).
+A hybrid approach combines predictive and agile elements. In the variant called water-scrum-fall, planning, approval and release are predictive, and the development in between runs in sprints [@schlauderer2015].
 :::
 
 ![Water-scrum-fall: A predictive front end, sprints with feedback in the middle, a controlled release at the end. The number of sprints is illustrative.](figures/fig-01-hybrid.svg){#fig-01-hybrid}
 
-Hybrids are common, because organisations are mixed. Governance and budgeting rules often prevent a purely agile project, and a hybrid lets the team use agile practices inside those rules; larger and uncertain projects benefit most, while the smallest do not need a hybrid (Reiff & Schlegel 2022, pp. 56-58). In a 2017 survey with 556 analysed responses, only 15 % kept the same degree of agility in all disciplines (Kuhrmann et al. 2022, Section 4.2). What is still missing is a validated set of criteria for choosing or designing a hybrid (Reiff & Schlegel 2022, p. 59).
+Hybrids are common, because organisations are mixed. Governance and budgeting rules often prevent a purely agile project, and a hybrid lets the team use agile practices inside those rules; larger and uncertain projects benefit most, while the smallest do not need a hybrid [@reiff2022, pp. 56-58]. In a 2017 survey with 556 analysed responses, only 15 % kept the same degree of agility in all disciplines [@kuhrmann2022, sec. 4.2]. What is still missing is a validated set of criteria for choosing or designing a hybrid [@reiff2022, p. 59].
 
 Your course project is hybrid, too: The course fixes the milestones, and the product grows in iterations.
 
 ## Types of information systems projects {#sec-01-types}
 
-Not every information systems project is software development. Cadle and Yeates (2008, Ch. 1) distinguish nine types, and the type decides which risks dominate, which skills are needed and how the contract is shaped (@tbl-01-types).
+Not every information systems project is software development. Cadle and Yeates [-@cadle2008{}, Chapter 1] distinguish nine types, and the type decides which risks dominate, which skills are needed and how the contract is shaped (@tbl-01-types).
 
 ::: {#tbl-01-types}
 | Type | What dominates the management task |
@@ -205,12 +205,12 @@ Not every information systems project is software development. Cadle and Yeates 
 | Disaster recovery | Time pressure; plans must exist beforehand |
 | Smaller IS projects | Proportionate, lightweight management |
 
-The nine types of information systems project (after Cadle & Yeates 2008, Ch. 1).
+The nine types of information systems project [after @cadle2008{}, Chapter 1].
 :::
 
 Real projects combine types. The STN app is software development, but it also integrates packages and external interfaces, and it needs infrastructure for hosting. When you classify a project, name all the types it contains, because each brings its own risks.
 
-*Digital transformation* is not one of the nine. Hafseld et al. (2021) followed a Norwegian case, a public project to digitise the renewal of driving licences that need a health certificate. They found three kinds of complexity: Organisational (four owners in three sectors), technological and innovation-related. The difficulty sat where the three overlap (pp. 81-85).
+*Digital transformation* is not one of the nine. @hafseld2021 followed a Norwegian case, a public project to digitise the renewal of driving licences that need a health certificate. They found three kinds of complexity: Organisational (four owners in three sectors), technological and innovation-related. The difficulty sat where the three overlap [-@hafseld2021, pp. 81-85].
 
 ### What the type does to the contract
 
@@ -218,11 +218,11 @@ The type also shapes the contract, because the type determines how certain the s
 
 ![The contract type follows the certainty of the scope: The more certain the scope, the closer to a fixed price.](figures/fig-01-contract.svg){#fig-01-contract}
 
-- **Incremental development**: Work packages cannot be separated cleanly enough for a fixed price, so external staff usually work on service contracts (Wieczorrek & Mertens 2011, p. 74, on German contract law).
+- **Incremental development**: Work packages cannot be separated cleanly enough for a fixed price, so external staff usually work on service contracts [@wieczorrek2011, p. 74, on German contract law].
 - **Consultancy**: The scope is open, so contracts are time and materials with an upper limit.
 - **Outsourcing**: The contract needs due diligence, a clear scope and rules for the transfer of licences, assets and people.
 
-Without a meaningful specification, a fixed-price contract is worth little (Wieczorrek & Mertens 2011, pp. 49-50).
+Without a meaningful specification, a fixed-price contract is worth little [@wieczorrek2011, pp. 49-50].
 
 ## Business strategy and information systems {#sec-01-strategy}
 
@@ -231,22 +231,22 @@ A project is justified by what it does for the organisation. To judge that, you 
 ::: {#def-01-strategy}
 ## Strategy
 
-A strategy is a unique and valuable position, built on trade-offs and on activities that fit together. It differs from operational effectiveness, which means doing similar things better than rivals (after Porter 1996).
+A strategy is a unique and valuable position, built on trade-offs and on activities that fit together. It differs from operational effectiveness, which means doing similar things better than rivals [after @porter1996].
 :::
 
 Porter's three elements (@fig-01-strategy) translate into three questions. *Position*: Which customers and which needs does the company serve? *Trade-offs*: What does it deliberately not do? *Fit*: Which activities reinforce each other?
 
-![Strategy lies where position, trade-offs and fit overlap (after Porter 1996).](figures/fig-01-strategy.svg){#fig-01-strategy width=50%}
+![Strategy lies where position, trade-offs and fit overlap [after @porter1996].](figures/fig-01-strategy.svg){#fig-01-strategy width=50%}
 
-For an information systems project the distinction is practical. A project can support the strategic position, or it can improve operational effectiveness. Both can be worth doing, but the business case should say which one it is. Ideas that neither align with the strategy nor prove feasible are likely to be rejected (Cadle & Yeates 2008, Ch. 2).
+For an information systems project the distinction is practical. A project can support the strategic position, or it can improve operational effectiveness. Both can be worth doing, but the business case should say which one it is. Ideas that neither align with the strategy nor prove feasible are likely to be rejected [@cadle2008{}, Chapter 2].
 
 ### Strategic alignment
 
-Henderson and Venkatraman (1993) model the relation between business and IT across four domains (@fig-01-alignment). *Strategic fit* links each strategy to the infrastructure and processes that have to carry it out. *Functional integration* links the business side to the IT side. An organisation is aligned when both links hold.
+Henderson and Venkatraman [-@henderson1993] model the relation between business and IT across four domains (@fig-01-alignment). *Strategic fit* links each strategy to the infrastructure and processes that have to carry it out. *Functional integration* links the business side to the IT side. An organisation is aligned when both links hold.
 
-![The strategic alignment model: Strategic fit runs vertically, functional integration horizontally (after Henderson & Venkatraman 1993).](figures/fig-01-alignment.svg){#fig-01-alignment width=85%}
+![The strategic alignment model: Strategic fit runs vertically, functional integration horizontally [after @henderson1993].](figures/fig-01-alignment.svg){#fig-01-alignment width=85%}
 
-Between the strategy and the single project stands *project portfolio management*, the centralised management of a collection of projects to achieve strategic objectives. It selects and prioritises, and so forms the bridge between the strategy and the projects (Kodukula & Vinueza 2025, pp. 71-73). Chapter 2 adds programmes and portfolios.
+Between the strategy and the single project stands *project portfolio management*, the centralised management of a collection of projects to achieve strategic objectives. It selects and prioritises, and so forms the bridge between the strategy and the projects [@kodukula2025, pp. 71-73]. Chapter 2 adds programmes and portfolios.
 
 ### SWOT analysis
 
@@ -280,12 +280,12 @@ John McCarthy coined the term *artificial intelligence* in 1955. Generative AI i
 ::: {#def-01-genai}
 ## Generative AI
 
-Generative AI creates new text, images and code from patterns learned from data (Kodukula & Vinueza 2025, p. 14). A large language model is generative AI that was pre-trained on large text corpora to predict the next word.
+Generative AI creates new text, images and code from patterns learned from data [@kodukula2025, p. 14]. A large language model is generative AI that was pre-trained on large text corpora to predict the next word.
 :::
 
 ![Generative AI as part of deep learning, machine learning and AI. The nesting is a common simplification.](figures/fig-01-ai.svg){#fig-01-ai}
 
-The definition explains the weakness as well as the strength. A model that predicts the next word produces text that sounds right, and it has no built-in check on whether it *is* right. It invents sources and figures, which is called *hallucination* (p. 42), and it repeats the bias in skewed training data (pp. 32-33). All of these systems are *narrow* AI, built for specific tasks; general AI remains a theoretical concept (pp. 12-13).
+The definition explains the weakness as well as the strength. A model that predicts the next word produces text that sounds right, and it has no built-in check on whether it *is* right. It invents sources and figures, which is called *hallucination* [@kodukula2025, p. 42], and it repeats the bias in skewed training data (pp. 32-33). All of these systems are *narrow* AI, built for specific tasks; general AI remains a theoretical concept [-@kodukula2025, pp. 12-13].
 
 ### What the research says so far
 
@@ -294,12 +294,12 @@ For this course, 13 studies on AI in project management from the library of the 
 ::: {#tbl-01-ai-evidence}
 | Finding | Evidence | Study |
 |:-----------------------------------|:-------------------------|:--------------------|
-| AI implemented: 16 %; self-rated beginners: 60 % | Self-report survey, n = 93 | Michałek 2025 |
-| Top uses: Status reports and minutes, 44 % each | Self-report survey, n = 34 | Muszyńska & Marx 2025 |
-| Stakeholder engagement: Rated not supported by AI (79 %) | Self-report survey, n = 34 | Muszyńska & Marx 2025 |
-| Time saved: 23 minutes per day on average | *Perceived*: Self-report, two teams | Stray et al. 2025 |
-| Failure warning by machine learning: Precision 82 %, recall 50 % | *Measured*: 73 projects, 80/20 split | Darby & Lane 2024 |
-| Main challenges: Hallucinations, data privacy | Self-report survey, n = 93 | Michałek 2025 |
+| AI implemented: 16 %; self-rated beginners: 60 % | Self-report survey, n = 93 | @michalek2025 |
+| Top uses: Status reports and minutes, 44 % each | Self-report survey, n = 34 | Muszyńska and Marx [-@muszynska2025] |
+| Stakeholder engagement: Rated not supported by AI (79 %) | Self-report survey, n = 34 | Muszyńska and Marx [-@muszynska2025] |
+| Time saved: 23 minutes per day on average | *Perceived*: Self-report, two teams | @stray2025 |
+| Failure warning by machine learning: Precision 82 %, recall 50 % | *Measured*: 73 projects, 80/20 split | Darby and Lane [-@darby2024] |
+| Main challenges: Hallucinations, data privacy | Self-report survey, n = 93 | @michalek2025 |
 
 What studies report about AI in project management. Read the middle column first.
 :::
@@ -311,14 +311,14 @@ The middle column matters more than the first. Twenty-three minutes per day is w
 ::: {#def-01-vibe-coding}
 ## Vibe coding
 
-Vibe coding means building software by describing it in natural language and letting a large language model write the code. Andrej Karpathy coined the term in February 2025.
+Vibe coding means building software by describing it in natural language and letting a large language model write the code. Andrej Karpathy coined the term in February 2025 [@karpathy2025].
 :::
 
-In Karpathy's original description the developer no longer reads the code. Practice looks different. Sarkar and Drosos (2025) analysed videos of people at work and found a cycle of prompting, reviewing, accepting or rejecting, testing and refining (p. 95). This course uses the term in that second sense, with human control built in (@fig-01-vibe-coding).
+In Karpathy's original description the developer no longer reads the code. Practice looks different. Sarkar and Drosos [-@sarkar2025, p. 95] analysed videos of people at work and found a cycle of prompting, reviewing, accepting or rejecting, testing and refining. This course uses the term in that second sense, with human control built in (@fig-01-vibe-coding).
 
 ![Vibe coding with control: The result is accepted only after a check, and every round goes into the prompt and decision log.](figures/fig-01-vibe-coding.svg){#fig-01-vibe-coding width=90%}
 
-The strength is obvious: A description becomes software. The weaknesses are code that nobody has read, hidden errors and invented packages. In a test of 16 language models, 19.7 % of 2.23 million suggested software packages did not exist (Spracklen et al. 2025, p. 3693). That is a security problem, not a curiosity, because an attacker can register the invented name and fill it with malicious code. So check every library link a model suggests. The controls are the ones project management already knows: Acceptance criteria, tests and a log of prompts and decisions.
+The strength is obvious: A description becomes software. The weaknesses are code that nobody has read, hidden errors and invented packages. In a test of 16 language models, 19.7 % of 2.23 million suggested software packages did not exist [@spracklen2025, p. 3693]. That is a security problem, not a curiosity, because an attacker can register the invented name and fill it with malicious code. So check every library link a model suggests. The controls are the ones project management already knows: Acceptance criteria, tests and a log of prompts and decisions.
 
 ## The course project {#sec-01-course-project}
 
@@ -342,7 +342,7 @@ The five themes for spring 2027. The focus column gives starting points, not req
 
 ### Rules for AI use
 
-Kristiania's guidelines for artificial intelligence apply (Høyskolen Kristiania 2026). In short: AI use is open and documented, and the group is accountable for every line of code and every figure.
+Kristiania's guidelines for artificial intelligence apply [@kristiania2026]. In short: AI use is open and documented, and the group is accountable for every line of code and every figure.
 
 - **Tools**: Sikt KI or Microsoft Copilot, with your Kristiania account.
 - **Never in a prompt**: Personal data, confidential material, or copyrighted material without permission.
@@ -356,7 +356,7 @@ Kristiania's guidelines for artificial intelligence apply (Høyskolen Kristiania
 ::: {#def-01-sustainable-development}
 ## Sustainable development
 
-Sustainable development meets the needs of the present without compromising the ability of future generations to meet their own needs (World Commission on Environment and Development 1987).
+Sustainable development meets the needs of the present without compromising the ability of future generations to meet their own needs [@wced1987].
 :::
 
 The eighth edition of the PMBOK Guide makes sustainability one of its principles, and the course project covers all three dimensions (@fig-01-sustainability).
@@ -367,19 +367,19 @@ The eighth edition of the PMBOK Guide makes sustainability one of its principles
 - **Social**: *Universal design*, checked against the Web Content Accessibility Guidelines (WCAG 2.1, level AA), and *equality, diversity and inclusion*: Test with users of varied age, language and ability.
 - **Economic**: Benefits and costs for the target group, stated in the business case.
 
-Universal design of digital services is a legal duty in Norway (Likestillings- og diskrimineringsloven 2017, § 18). The regulation behind it refers to the WCAG success criteria at levels A and AA, with exceptions.
+Universal design of digital services is a legal duty in Norway [@likestillingsloven2017, § 18]. The regulation behind it refers to the WCAG success criteria [@w3c2018] at levels A and AA, with exceptions.
 
 The ten milestones are listed in [How to use this script](../how-to-use.qmd). The exam description and the assessment rubric on Canvas decide what is assessed and how.
 
 ## In practice: Berlin Brandenburg airport {#sec-01-in-practice}
 
-Berlin Brandenburg airport (BER) was planned to open in 2010 or 2011. It opened on 31 October 2020. An investigation committee of the Berlin parliament examined why (Abgeordnetenhaus Berlin 2021).
+Berlin Brandenburg airport (BER) was planned to open in 2010 or 2011. It opened on 31 October 2020. An investigation committee of the Berlin parliament examined why [@abgeordnetenhaus2021].
 
-![Target opening dates of the airport and the growth of its cost (Abgeordnetenhaus Berlin 2021, pp. 183-216, 279-280, 296).](figures/fig-01-ber.svg){#fig-01-ber}
+![Target opening dates of the airport and the growth of its cost [@abgeordnetenhaus2021, pp. 183-216, 279-280, 296].](figures/fig-01-ber.svg){#fig-01-ber}
 
 The budget set in 2004 was 2.4 billion euros. By the planned opening in June 2012 the cost stood at about 3.4 billion, and in 2019 a witness stated a forecast of about 5.8 billion. Set against the 2004 budget, that is a ratio of about 2.4: Well into the fat tail of @sec-01-performance-and-failure, although BER is a construction project and not one of the IT projects in those data.
 
-Four points from the committee's summary stand out (pp. 453-462):
+Four points from the committee's summary stand out [-@abgeordnetenhaus2021, pp. 453-462]:
 
 1. **Contracts.** The work was split into very many small contracts, which created interfaces and raised the owner's coordination effort.
 2. **Changes.** The airport was constantly redesigned while it was being built. In 2012 the owner dismissed the general planner and lost its planning know-how with it.
@@ -431,7 +431,7 @@ d. The project charter is written after closeout
 ::: {#exr-01-median-or-mean}
 ## Median or mean?
 
-Why do Flyvbjerg et al. (2022) advise reporting the median cost overrun of IT projects rather than the mean?
+Why do @flyvbjerg2022 advise reporting the median cost overrun of IT projects rather than the mean?
 
 a. The median is always larger than the mean
 b. The mean cannot include projects that stayed under budget
@@ -457,7 +457,7 @@ d. Projects to programmes
 ::: {#exr-01-two-success-rates}
 ## Two success rates
 
-Newspaper A writes that 26 % of IT projects succeed, newspaper B writes 52 %. Both cite Varajão et al. (2021). Explain in two or three sentences how both can be right.
+Newspaper A writes that 26 % of IT projects succeed, newspaper B writes 52 %. Both cite @varajao2021. Explain in two or three sentences how both can be right.
 
 *Basic · @sec-01-performance-and-failure*
 :::
@@ -504,8 +504,11 @@ Before you write, plot your idea on the radar in @fig-01-radar. Upload the resul
 
 Adaptive approach, agility, black swan, fat tail, fixed price, functional integration, gate, generative AI, hallucination, hybrid approach, IT project failure, large language model, operations, predictive approach, progressive elaboration, project, project charter, project lifecycle, project management, project portfolio management, sponsor, strategic fit, strategy, sustainable development, SWOT analysis, time and materials, triple constraint, universal design, vibe coding, water-scrum-fall.
 
-## Sources {#sec-01-sources .unnumbered}
+## Further reading {#sec-01-further-reading .unnumbered}
 
-Before the next chapter, read Cadle & Yeates, Ch. 3-4, Kodukula & Vinueza, pp. 118-120, and Holgeid & Jørgensen (2020). The short citations in this chapter are keyed as in the reading list on Canvas, which gives the full references:
+Before the next chapter, read Cadle and Yeates [-@cadle2008{}, Chapters 3 and 4], Kodukula and Vinueza [-@kodukula2025, pp. 118-120] and Holgeid and Jørgensen [-@holgeid2020].
 
-Abgeordnetenhaus Berlin 2021; Atlassian n.d.-i; Cadle & Yeates 2008; Conboy 2009; Darby & Lane 2024; DIN 2009; Flyvbjerg & Budzier 2011; Flyvbjerg et al. 2022; GitHub n.d.-b; Hafseld et al. 2021; Henderson & Venkatraman 1993; Holgeid & Jørgensen 2020; Høyskolen Kristiania 2026; ISO 2020; Karpathy 2025; Kodukula & Vinueza 2025; Kuhrmann et al. 2022; Likestillings- og diskrimineringsloven 2017; Loureiro et al. 2024; Michałek 2025; Microsoft n.d.-b, n.d.-h, n.d.-k; Muszyńska & Marx 2025; Porter 1996; Project Management Institute 2025; Reiff & Schlegel 2022; Sarkar & Drosos 2025; Schlauderer et al. 2015; Schmidt 2023; Spracklen et al. 2025; Stray et al. 2025; Varajão et al. 2021; W3C 2018; Wieczorrek & Mertens 2011; World Commission on Environment and Development 1987.
+## References {#sec-01-references .unnumbered}
+
+::: {#refs}
+:::

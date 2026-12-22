@@ -58,7 +58,7 @@ A process model fills a lifecycle with detail: It specifies activities, roles, p
 | Phases or cycles | Sprints of one month or less | Milestones and sprints |
 | Review points | Sprint review | Milestone feedback; the group decides |
 
-The elements of a process model, in Scrum and in the course project [after @wieczorrek2011, pp. 78-79; @schwaber2020].
+The elements of a process model, in Scrum and in the course project (elements after Wieczorrek and Mertens [-@wieczorrek2011, pp. 78-79]; Scrum after Schwaber and Sutherland [-@schwaber2020]).
 :::
 
 Some process models are meant to be cut to size. The German *V-Modell XT* is a framework from which each project selects what it needs at the start, which is called *tailoring*. Scrum is the opposite case: It is small, and it is meant to be used whole.
@@ -184,7 +184,7 @@ People find it hard to describe what they need and easy to criticise what they s
 
 Decide which kind you are building *before* you build it. A throwaway prototype may be rough, because it will be deleted. An evolutionary prototype has to meet the quality requirements of the product from the start, which makes it more expensive.
 
-With generative AI, this line gets blurred. A prototype that looks finished after an hour tempts everybody to keep it. In the vibe-coding sessions analysed by Sarkar and Drosos [-@sarkar2025, p. 94; five videos in depth], prototype and early production code seemed to run into each other. If your v0.1 is to become the product, it has to pass the product's tests.
+With generative AI, this line gets blurred. A prototype that looks finished after an hour tempts everybody to keep it. In the vibe-coding sessions analysed by Sarkar and Drosos [-@sarkar2025, p. 94, five videos in depth], prototype and early production code seemed to run into each other. If your v0.1 is to become the product, it has to pass the product's tests.
 
 ### The Unified Process
 
@@ -253,12 +253,12 @@ GitHub shows a lifecycle in miniature, once for every change (@fig-03-github).
 
 ![One change on its way from requirement to delivery in GitHub.](figures/fig-03-github.svg){#fig-03-github}
 
-1. An **issue** describes a bug, a task or a feature [@github-issues].
+1. An **issue** describes a bug, a task or a feature [@github-nd-a].
 2. A **branch** keeps the work apart from the main version while it is being built.
-3. A **pull request** proposes the change. Others review it, and automated checks run. If it says "Closes #12", issue 12 is closed when the change is merged [@github-linking; @github-pull-requests].
-4. A **release** marks a version that can be deployed, with release notes [@github-releases].
+3. A **pull request** proposes the change. Others review it, and automated checks run. If it says "Closes #12", issue 12 is closed when the change is merged [@github-nd-i; @github-nd-j].
+4. A **release** marks a version that can be deployed, with release notes [@github-nd-d].
 
-Rules for the main branch can require a review and passed checks before anything is merged [@github-protected-branches]. Those are exit criteria in the sense of @def-03-etvx, enforced by a tool instead of by good intentions.
+Rules for the main branch can require a review and passed checks before anything is merged [@github-nd-c]. Those are exit criteria in the sense of @def-03-etvx, enforced by a tool instead of by good intentions.
 
 ## Choosing an approach {#sec-03-choosing}
 
@@ -284,7 +284,7 @@ Chapter 1 introduced hybrid approaches. What do they look like in practice? Reif
 
 A survey of 556 practitioners shows where the mixture sits (@fig-03-hybrid). Risk management tends to be traditional, implementation agile, and quality management lies in between. The practices a team chooses shape this more than the name of its method does [@kuhrmann2022, sec. 4.3.1].
 
-![Degree of agility per discipline. The survey reports tendencies, so the figure shows three groups and no scores [@kuhrmann2022; data from 2017].](figures/fig-03-hybrid.svg){#fig-03-hybrid}
+![Degree of agility per discipline. The survey reports tendencies, so the figure shows three groups and no scores [@kuhrmann2022, data from 2017].](figures/fig-03-hybrid.svg){#fig-03-hybrid}
 
 So "Are we agile?" is the wrong question. Ask it for each discipline: How do we handle requirements, how do we test, how do we release, how do we report?
 
@@ -328,7 +328,7 @@ Kodukula and Vinueza [-@kodukula2025, pp. 39-41] propose five steps for working 
 
 Chapter 1 described vibe coding as a cycle of prompting, reviewing, accepting or rejecting, testing and refining (@fig-03-vibe-workflow).
 
-![The workflow observed in vibe-coding videos [@sarkar2025, p. 95; five videos analysed in depth].](figures/fig-03-vibe-workflow.svg){#fig-03-vibe-workflow width=85%}
+![The workflow observed in vibe-coding videos [@sarkar2025, p. 95, five videos analysed in depth].](figures/fig-03-vibe-workflow.svg){#fig-03-vibe-workflow width=85%}
 
 Two small studies suggest what this does to the work:
 
@@ -362,7 +362,7 @@ It took about two months of repair before the site was available more than 90 %
 - **Soft launch**: The new application was first used in September, by people who enrolled outside the main period.
 - **Contingency**: When a new account system was not ready in time, a re-engineered existing one took its place.
 
-![Median time to log in, first and second enrolment period [@oig2016, p. 51; sample size not reported].](figures/fig-03-healthcare-second.svg){#fig-03-healthcare-second}
+![Median time to log in, first and second enrolment period [@oig2016, p. 51, sample size not reported].](figures/fig-03-healthcare-second.svg){#fig-03-healthcare-second}
 
 The second period ran without a system outage. Look at what changed and what did not. The date was still fixed. What gave way this time was the scope.
 
