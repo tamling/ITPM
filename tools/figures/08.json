@@ -1,0 +1,19 @@
+{
+  "fig-08-plan-assure-control": "Quality planning, assurance and control",
+  "fig-08-integrated-assurance": "Integrated quality, security and privacy assurance",
+  "fig-08-vv-grid": "Verification, validation and acceptance",
+  "fig-08-pyramid": "The test automation pyramid",
+  "fig-08-reviews": "Reviews and inspections",
+  "fig-08-wcag": "Accessibility as a quality requirement",
+  "fig-08-risk-classes": "Risk classes for testing",
+  "fig-08-crowdstrike": "Case: The CrowdStrike update of 19 July 2024",
+  "fig-08-threat-opportunity": "Risk, threats and opportunities",
+  "fig-08-rbs": "Sources of risk: The risk breakdown structure",
+  "fig-08-risk-cycle": "Risk management as a cycle",
+  "fig-08-risk-statement": "Identifying risks",
+  "fig-08-heat-map": "Assessing risks",
+  "fig-08-responses": "Responding to threats and opportunities",
+  "fig-08-spreadsheet": "In the tool: A risk register in a spreadsheet",
+  "fig-08-top-ten": "Tracking the top ten risks",
+  "fig-08-ai-register": "Generating a risk register with AI"
+}

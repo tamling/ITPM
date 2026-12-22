@@ -1,0 +1,12 @@
+% BU5300_Lecture8_v1.8.tex: Risk management as a cycle
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\footnotesize\bfseries,text=kristiania] at (0,0) {risk\\register};
+    \foreach \a/\t/\c [count=\i] in {90/Identify/kristiania,18/Assess and prioritise/kristiania,-54/Plan responses/kgrey,-126/Implement/kgrey,-198/Monitor and review/kgrey}{
+      \node[circle,fill=\c,inner sep=0pt,minimum size=8pt,label={[klab,label distance=1pt]\a:\t}] (p\i) at (\a:0.78) {};}
+    \foreach \i/\j in {1/2,2/3,3/4,4/5,5/1}{\draw[carr=18,shorten >=3pt,shorten <=3pt] (p\i) to (p\j);}
+    \node[klab,anchor=west,font=\scriptsize\bfseries] at (3.9,1.0) {AI techniques (conceptual review)};
+    \foreach \s/\t [count=\k] in {Identify/{Machine learning, natural language processing},Assess/{Predictive analytics, Bayesian networks},Mitigate/{Simulation, decision support},Monitor/{Anomaly detection, automated reporting}}{
+      \node[klab,anchor=west,font=\scriptsize\bfseries] at (3.9,0.95-\k*0.3) {\s};
+      \node[klab,anchor=west,font=\tiny] at (5.35,0.95-\k*0.3) {\t};}
+    \node[klab,anchor=west] at (3.9,-0.7) {\textcolor{kristiania}{$\bullet$} Risk assessment\quad \textcolor{kgrey}{$\bullet$} Risk control (Boehm)};
+  \end{tikzpicture}

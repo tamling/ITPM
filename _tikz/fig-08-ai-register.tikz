@@ -1,0 +1,14 @@
+% BU5300_Lecture8_v1.8.tex: Generating a risk register with AI
+\begin{tikzpicture}[font=\scriptsize]
+    \kdoc{0,0}{1.1} \kdoc{0.6,0}{1.1}
+    \node[ktiny] at (0.55,-0.2) {description, WBS};
+    \node[chip,minimum width=1.6cm] (m) at (3.1,0.33) {language model};
+    \draw[arr] (1.3,0.33) -- (m.west);
+    \draw[arr] (m.east) -- (4.8,0.33);
+    \kdoc{4.9,0}{1.1}
+    \node[ktiny] at (5.15,-0.2) {ranked register};
+    \draw[arr] (5.6,0.33) -- (6.4,0.33);
+    \kperson{6.8,0.05}{kgrey}{1.1} \kperson{7.25,0.05}{kgrey}{1.1} \kperson{7.7,0.05}{kristiania}{1.1}
+    \node[ktiny] at (7.25,-0.2) {review session};
+    \draw[-{Stealth[length=2mm]},thick,kgrey] (7.25,0.72) to[bend right=25] node[above,ktiny]{gaps, revisions} (5.15,0.78);
+  \end{tikzpicture}

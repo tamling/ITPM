@@ -1,0 +1,8 @@
+% BU5300_Lecture8_v1.8.tex: Reviews and inspections
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \i/\t/\d in {0/walk-through/author leads,1/technical review/peers assess fitness,2/inspection/{moderator, roles, criteria}}{
+      \fill[kristiania!\the\numexpr 20+30*\i\relax] (\i*2.6,0) rectangle (\i*2.6+2.6,\i*0.3+0.3);
+      \node[klab,above] at (\i*2.6+1.3,\i*0.3+0.3) {\textbf{\t}};
+      \node[ktiny,above] at (\i*2.6+1.3,\i*0.3+0.62) {\d};}
+    \draw[kgrey,->] (0,-0.15) -- (8.1,-0.15) node[right,ktiny]{formality};
+  \end{tikzpicture}

@@ -1,0 +1,15 @@
+% BU5300_Lecture8_v1.8.tex: Responding to threats and opportunities
+\begin{tikzpicture}[font=\tiny]
+    \foreach \p in {1,...,5}{\foreach \i in {1,...,5}{
+      \pgfmathtruncatemacro{\s}{\p*\i}
+      \ifnum\s<5 \def\c{riskLow!45}\else\ifnum\s<10 \def\c{riskMod!55}\else\ifnum\s<16 \def\c{riskHigh!55}\else\def\c{riskCrit!55}\fi\fi\fi
+      \node[kcell=0.34cm,fill=\c] at (\i*0.34,\p*0.34) {};}}
+    \node[ktiny] at (1.02,0.05) {impact}; \node[ktiny,rotate=90] at (0.05,1.02) {probability};
+    \node[kring=8pt,font=\tiny\bfseries,text=kristiania,inner sep=0pt] (r) at (4*0.34,4*0.34) {R};
+    \draw[arr,shorten <=3pt] (r) -- (4*0.34,1*0.34) node[kdot=7pt,text=white,font=\tiny\bfseries]{1};
+    \draw[arr,shorten <=3pt] (r) -- (1*0.34,4*0.34) node[kdot=7pt,text=white,font=\tiny\bfseries]{2};
+    \draw[arr,dashed,shorten <=3pt] (r) to[out=90,in=180] (2.3,2.2) node[kdot=7pt,text=white,font=\tiny\bfseries,anchor=west]{3};
+    \kperson{2.75,2.0}{kgrey}{0.8}
+    \foreach \t [count=\k] in {{\textbf{1} Mitigate: Lower the probability},{\textbf{2} Mitigate: Lower the impact},{\textbf{3} Transfer: Shift to a third party},{Avoid: Change the plan so that the risk disappears},{Accept: Reserve or plan, or no action},{Escalate: Refer to a higher level of authority}}{
+      \node[klab,anchor=west,font=\scriptsize] at (3.6,1.95-\k*0.3) {\t};}
+  \end{tikzpicture}
