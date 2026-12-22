@@ -1,0 +1,17 @@
+% BU5300_Lecture8_v1.8.tex: Assessing risks
+\begin{tikzpicture}[font=\tiny]
+    \foreach \p in {1,...,5}{\foreach \i in {1,...,5}{
+      \pgfmathtruncatemacro{\s}{\p*\i}
+      \ifnum\s<5 \def\c{riskLow!70}\else\ifnum\s<10 \def\c{riskMod!80}\else\ifnum\s<16 \def\c{riskHigh!80}\else\def\c{riskCrit!80}\fi\fi\fi
+      \node[kcell=0.36cm,fill=\c] at (\i*0.36,\p*0.36) {};}}
+    \foreach \k in {1,...,5}{\node[ktiny] at (\k*0.36,0.08) {\k}; \node[ktiny] at (0.08,\k*0.36) {\k};}
+    \node[ktiny] at (1.08,-0.15) {impact}; \node[ktiny,rotate=90] at (-0.15,1.08) {probability};
+    \foreach \i/\p/\n in {4/3/R1,5/2/R2,3/2/R3}{\node[kring=7.5pt,font=\tiny\bfseries,text=kristiania,inner sep=0pt] at (\i*0.36,\p*0.36) {\n};}
+    \begin{scope}[xshift=3.1cm]
+      \node[ktiny,anchor=west] at (0,1.82) {course project: Probability $\times$ impact = score};
+      \foreach \n/\t/\s [count=\k] in {R1/Map service changes its terms/3 $\times$ 4 = 12,R2/Generated code stores locations/2 $\times$ 5 = 10,R3/A member leaves the team/2 $\times$ 3 = 6}{
+        \node[klab,anchor=west,font=\scriptsize] at (0,1.9-\k*0.36) {\textbf{\n}\quad \t};
+        \node[klab,anchor=east,font=\scriptsize] at (7.4,1.9-\k*0.36) {\s};}
+      \node[ktiny,anchor=west,align=left] at (0,0.25) {Colours: Score 1-4 low, 5-9 moderate, 10-15 high, 16-25 critical (course convention)};
+    \end{scope}
+  \end{tikzpicture}

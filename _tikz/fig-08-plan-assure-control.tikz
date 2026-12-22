@@ -1,0 +1,12 @@
+% BU5300_Lecture8_v1.8.tex: Quality planning, assurance and control
+\begin{tikzpicture}[font=\scriptsize,x=0.85cm,y=0.42cm]
+    \foreach \y/\t in {2.6/Planning,1.6/Assurance,0.6/Control}{\node[klab,anchor=east] at (-0.1,\y) {\t};}
+    \fill[kristiania] (0,2.35) rectangle (1.6,2.85);
+    \node[ktiny,anchor=west] at (1.7,2.6) {criteria, methods, Definition of Done};
+    \fill[kristiania!25] (1.2,1.35) rectangle (10.6,1.85);
+    \foreach \x in {3,6.5,9.5}{\node[diamond,fill=kristiania,inner sep=1.5pt] at (\x,1.6) {};}
+    \node[ktiny] at (4.75,1.6) {audits of the process};
+    \foreach \x in {2.2,4,5.6,7.2,8.8,10.2}{\fill[kristiania!70] (\x-0.25,0.35) rectangle (\x+0.25,0.85);}
+    \draw[kgrey,->] (0,0) -- (11,0) node[right,ktiny]{time};
+    \node[ktiny,anchor=north] at (6.2,-0.05) {reviews and tests of each deliverable};
+  \end{tikzpicture}

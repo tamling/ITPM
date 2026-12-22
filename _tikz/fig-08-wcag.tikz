@@ -1,0 +1,27 @@
+% BU5300_Lecture8_v1.8.tex: Accessibility as a quality requirement
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \x in {0,3.1,6.2,9.3}{\fill[kristiania!10] (\x,0) circle (0.36);}
+    % perceivable: eye
+    \draw[kristiania,thick] (-0.24,0) .. controls (-0.08,0.17) and (0.08,0.17) .. (0.24,0) .. controls (0.08,-0.17) and (-0.08,-0.17) .. (-0.24,0);
+    \fill[kristiania] (0,0) circle (0.065);
+    % operable: keyboard
+    \begin{scope}[shift={(3.1,0)}]
+      \draw[kristiania,thick,rounded corners=1pt] (-0.24,-0.14) rectangle (0.24,0.14);
+      \foreach \x in {-0.14,-0.047,0.047,0.14}{\fill[kristiania] (\x-0.03,0.025) rectangle (\x+0.03,0.085);}
+      \fill[kristiania] (-0.12,-0.085) rectangle (0.12,-0.035);
+    \end{scope}
+    % understandable: speech bubble
+    \begin{scope}[shift={(6.2,0)}]
+      \draw[kristiania,thick,fill=white] (-0.08,-0.09) -- (-0.15,-0.2) -- (0.03,-0.09);
+      \draw[kristiania,thick,rounded corners=2pt,fill=white] (-0.24,-0.09) rectangle (0.24,0.17);
+      \draw[kristiania] (-0.15,0.07) -- (0.15,0.07); \draw[kristiania] (-0.15,0.0) -- (0.07,0.0);
+    \end{scope}
+    % robust: gear
+    \begin{scope}[shift={(9.3,0)}]
+      \foreach \a in {0,45,...,315}{\fill[kristiania,rotate=\a] (-0.04,0.12) rectangle (0.04,0.21);}
+      \fill[kristiania] (0,0) circle (0.14); \fill[kristiania!10] (0,0) circle (0.055);
+    \end{scope}
+    \foreach \x/\h/\t in {0/Perceivable/{Text alternatives\\and contrast},3.1/Operable/{Keyboard access\\and enough time},6.2/Understandable/{Clear labels and\\explained errors},9.3/Robust/{Name and role readable\\by assistive technology}}{
+      \node[klab] at (\x,-0.52) {\textbf{\h}};
+      \node[ktiny,anchor=north] at (\x,-0.68) {\t};}
+  \end{tikzpicture}

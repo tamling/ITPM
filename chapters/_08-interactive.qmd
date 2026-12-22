@@ -1,0 +1,237 @@
+::: {#exr-08-cost-of-quality-interactive}
+## The costs of quality, interactive
+
+Sort each activity by the kind of cost it causes. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "p",
+   "label": "Prevention"
+  },
+  {
+   "id": "a",
+   "label": "Appraisal"
+  },
+  {
+   "id": "i",
+   "label": "Internal failure"
+  },
+  {
+   "id": "e",
+   "label": "External failure"
+  }
+ ],
+ "chips": [
+  {
+   "t": "A course on secure code for the developers",
+   "b": "p"
+  },
+  {
+   "t": "A review of the design before anything is built",
+   "b": "p"
+  },
+  {
+   "t": "A user test of the finished version",
+   "b": "a"
+  },
+  {
+   "t": "An audit of the way of working",
+   "b": "a"
+  },
+  {
+   "t": "Rewriting a function that failed its test",
+   "b": "i"
+  },
+  {
+   "t": "A fix for a defect that users reported",
+   "b": "e"
+  }
+ ],
+ "explain": "Prevention avoids defects, and design reviews count as prevention. Appraisal looks for defects. Failure costs are internal before the release and external after it.",
+ "ref": "sec-08-quality",
+ "reflabel": "Quality in IT projects"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-08-done-interactive}
+## A usable Definition of Done, interactive
+
+Select every criterion that somebody else can check with yes or no. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "No personal data is stored or sent",
+   "ok": true
+  },
+  {
+   "t": "The app is user-friendly",
+   "ok": false
+  },
+  {
+   "t": "All functions can be used with the keyboard only",
+   "ok": true
+  },
+  {
+   "t": "The code has a high quality",
+   "ok": false
+  },
+  {
+   "t": "A member who did not write the prompt has tested the change",
+   "ok": true
+  },
+  {
+   "t": "The app is nearly finished",
+   "ok": false
+  }
+ ],
+ "explain": "A criterion needs an answer that does not depend on opinion. \"User-friendly\" and \"high quality\" mean something else to everybody, and \"nearly finished\" is a progress report.",
+ "ref": "sec-08-criteria",
+ "reflabel": "Quality criteria for your product"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-08-responses-interactive}
+## Five responses, interactive
+
+A group fears that its external map service will change its terms. Sort each action to the response. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "v",
+   "label": "Avoid"
+  },
+  {
+   "id": "m",
+   "label": "Mitigate"
+  },
+  {
+   "id": "t",
+   "label": "Transfer"
+  },
+  {
+   "id": "a",
+   "label": "Accept"
+  },
+  {
+   "id": "s",
+   "label": "Escalate"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Use a map that runs without the external service",
+   "b": "v"
+  },
+  {
+   "t": "Show the route as a list of steps if the map fails",
+   "b": "m"
+  },
+  {
+   "t": "Let a contractor guarantee the map view",
+   "b": "t"
+  },
+  {
+   "t": "Plan buffer time in the last sprint",
+   "b": "a"
+  },
+  {
+   "t": "Ask the sponsor to decide",
+   "b": "s"
+  }
+ ],
+ "explain": "Avoidance makes the risk disappear, mitigation makes it smaller, and a transfer moves it to a third party. Buffer time is a reserve, which means active acceptance. Escalation refers the risk to a higher level of authority.",
+ "ref": "sec-08-responding",
+ "reflabel": "Responding and tracking"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-08-cycle-interactive}
+## The risk process, interactive
+
+Put the way of one risk in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Word the risk as event, consequence and effect",
+  "Rate probability and impact",
+  "Choose a response and name an owner",
+  "Carry out the response",
+  "Rate the residual risk and keep it on the list"
+ ],
+ "explain": "Identify, assess, plan the response, implement, monitor and review. Then the cycle starts again, because new risks appear and known ones change.",
+ "ref": "sec-08-assessing",
+ "reflabel": "Identifying and assessing risks",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-08-crowdstrike-interactive}
+## Why the defect passed, interactive
+
+Select every reason why the defect in the CrowdStrike update was not found before the release. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "The test cases used a wildcard in field 21",
+   "ok": true
+  },
+  {
+   "t": "The earlier instances used a wildcard in field 21",
+   "ok": true
+  },
+  {
+   "t": "The Content Validator expected 21 fields, like the faulty instance",
+   "ok": true
+  },
+  {
+   "t": "The instance was not tested in the program that interprets it",
+   "ok": true
+  },
+  {
+   "t": "There had been no tests at all",
+   "ok": false
+  },
+  {
+   "t": "Customers had switched off the validator",
+   "ok": false
+  }
+ ],
+ "explain": "There were tests, but none of them put a specific value into field 21. The validator compared the instance with a definition that did not match the sensor.",
+ "ref": "sec-08-in-practice",
+ "reflabel": "In practice: The CrowdStrike update of 19 July 2024"
+}
+</script>
+</div>
+```
+:::

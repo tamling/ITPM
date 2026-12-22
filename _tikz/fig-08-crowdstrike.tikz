@@ -1,0 +1,8 @@
+% BU5300_Lecture8_v1.8.tex: Case: The CrowdStrike update of 19 July 2024
+\begin{tikzpicture}[font=\scriptsize,x=1cm]
+    \draw[kgrey,thick] (-0.6,0) -- (11.8,0);
+    \foreach \x/\d/\t/\p/\c in {0.4/28 February 2024/{sensor 7.11: Template type with\\21 input fields, sensor gives 20}/1/kgrey,3.0/5 March 2024/{stress test passed,\\first instance released}/0/kgrey,5.6/8-24 April 2024/{three instances, all with\\a wildcard in field 21}/1/kgrey,8.3/{19 July, 04:09 UTC}/{new instance checks field 21:\\Out-of-bounds read, crash}/0/kristiania,10.9/{19 July, 05:27 UTC}/{update reverted\\after 78 minutes}/1/kristiania}{
+      \node[kdot=7pt,fill=\c] at (\x,0) {};
+      \ifnum\p=1 \node[klab,font=\tiny,anchor=south,text=\c] at (\x,0.1) {\textbf{\d}\\\t};
+      \else \node[klab,font=\tiny,anchor=north,text=\c] at (\x,-0.1) {\textbf{\d}\\\t};\fi}
+  \end{tikzpicture}

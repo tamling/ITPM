@@ -1,0 +1,29 @@
+% BU5300_Lecture8_v1.8.tex: In the tool: A risk register in a spreadsheet
+\begin{tikzpicture}[font=\tiny,x=1cm,y=1cm]
+    \fill[gray!12] (0,1.2) rectangle (8.6,1.44);
+    \fill[gray!12] (0,0) rectangle (0.35,1.2);
+    \fill[riskHigh!80] (5.1,0.6) rectangle (5.8,0.9);
+    \fill[riskHigh!80] (5.1,0.3) rectangle (5.8,0.6);
+    \fill[riskMod!80] (5.1,0) rectangle (5.8,0.3);
+    \foreach \x in {0,0.35,0.85,4.2,4.65,5.1,5.8,7.6,8.6}{\draw[kgrey!45] (\x,0) -- (\x,1.44);}
+    \foreach \y in {0,0.3,0.6,0.9,1.2,1.44}{\draw[kgrey!45] (0,\y) -- (8.6,\y);}
+    \foreach \l/\x in {A/0.6,B/2.525,C/4.425,D/4.875,E/5.45,F/6.7,G/8.1}{\node[text=kgrey] at (\x,1.32) {\l};}
+    \foreach \r/\y in {1/1.05,2/0.75,3/0.45,4/0.15}{\node[text=kgrey] at (0.175,\y) {\r};}
+    \foreach \t/\x in {No./0.6,Risk/2.525,P/4.425,I/4.875,Score/5.45,Owner/6.7,Status/8.1}{\node[font=\tiny\bfseries,text=ink] at (\x,1.05) {\t};}
+    \foreach \y/\n/\r/\p/\i/\sc/\o/\st in {0.75/R1/Map service changes its terms/3/4/12/Developer/Open,0.45/R2/Generated code stores locations/2/5/10/Product owner/Open,0.15/R3/A member leaves the team/2/3/6/Project manager/Watched}{
+      \node[text=ink] at (0.6,\y) {\n};
+      \node[text=ink,anchor=west] at (0.88,\y) {\r};
+      \node[text=ink] at (4.425,\y) {\p};
+      \node[text=ink] at (4.875,\y) {\i};
+      \node[text=ink] at (5.45,\y) {\sc};
+      \node[text=ink,anchor=west] at (5.83,\y) {\o};
+      \node[text=ink,anchor=west] at (7.63,\y) {\st};}
+    \draw[kristiania,thick] (5.1,0.6) rectangle (5.8,0.9);
+    \draw[kgrey!45] (0,1.56) rectangle (0.85,1.84); \node[text=ink] at (0.425,1.7) {E2};
+    \draw[kgrey!45] (0.95,1.56) rectangle (8.6,1.84); \node[font=\tiny\ttfamily,text=ink,anchor=west] at (1.0,1.7) {fx\quad =C2*D2};
+    \node[ktiny,anchor=west,align=left] at (8.85,1.55) {\textbf{C2:D4} data validation:\\Whole numbers from 1 to 5};
+    \node[ktiny,anchor=west,align=left] at (8.85,0.95) {\textbf{E2:E4} formula, filled down,\\conditional formatting by band};
+    \foreach \c/\t [count=\k from 0] in {riskLow!70/1-4,riskMod!80/5-9,riskHigh!80/10-15,riskCrit!80/16-25}{
+      \fill[\c] (8.87+\k*0.92,0.12) rectangle (9.07+\k*0.92,0.3); \node[ktiny,anchor=west] at (9.08+\k*0.92,0.21) {\t};}
+    \node[ktiny,anchor=west] at (8.85,0.47) {score bands (course convention):};
+  \end{tikzpicture}

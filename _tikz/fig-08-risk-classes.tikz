@@ -1,0 +1,8 @@
+% BU5300_Lecture8_v1.8.tex: Risk classes for testing
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t [count=\j] in {function\\test,full function\\test,system\\test,simulation\\with data}{\node[klab] at (\j*1.75+3.0,0.5) {\t};}
+    \foreach \o/\c/\cl/\a/\b/\cc/\d [count=\i] in {Help and about pages/riskLow/low/4/0/0/0,Map view and search field/riskMod/medium/4/4/2/0,Accessible route computation/riskHigh/high/4/4/4/4,Handling of location data/riskHigh/high/4/4/4/4}{
+      \node[klab,anchor=east] at (2.55,-\i*0.31+0.36) {\o};
+      \node[fill=\c!70,rounded corners=2pt,font=\tiny,inner sep=1.2pt,minimum width=1.0cm] at (3.2,-\i*0.31+0.36) {\cl};
+      \kball{4.75,-\i*0.31+0.36}{\a} \kball{6.5,-\i*0.31+0.36}{\b} \kball{8.25,-\i*0.31+0.36}{\cc} \kball{10.0,-\i*0.31+0.36}{\d}}
+  \end{tikzpicture}

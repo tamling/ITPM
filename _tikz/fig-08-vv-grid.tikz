@@ -1,0 +1,13 @@
+% BU5300_Lecture8_v1.8.tex: Verification, validation and acceptance
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania!15] (1.875,-0.395) rectangle (5.625,0.4);
+    \draw[kgrey!50] (-1.875,-1.19) rectangle (5.625,0.4); \draw[kgrey!50,dashed] (1.875,-1.19) -- (1.875,0.4); \draw[kgrey!50,dashed] (-1.875,-0.395) -- (5.625,-0.395);
+    \node[klab,font=\tiny] at (0,0) {\textbf{Right product, built wrong}\\Rework};
+    \node[klab,font=\tiny] at (3.75,0) {\textbf{Ready for acceptance}\\Next step: The client decides};
+    \node[klab,font=\tiny] at (0,-0.79) {\textbf{Wrong product, built wrong}\\Back to requirements and design};
+    \node[klab,font=\tiny] at (3.75,-0.79) {\textbf{Wrong product, built right}\\Requirements failure};
+    \draw[kgrey,->] (-1.95,-1.25) -- (5.85,-1.25) node[right,ktiny,align=left]{verification:\\Built as specified};
+    \node[ktiny,below] at (0,-1.25) {no}; \node[ktiny,below] at (3.75,-1.25) {yes};
+    \draw[kgrey,->] (-1.95,-1.25) -- (-1.95,0.5) node[above,ktiny]{validation: Meets the users' need};
+    \node[ktiny,anchor=east] at (-2.0,0) {yes}; \node[ktiny,anchor=east] at (-2.0,-0.79) {no};
+  \end{tikzpicture}

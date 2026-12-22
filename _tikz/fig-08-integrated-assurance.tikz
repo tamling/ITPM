@@ -1,0 +1,7 @@
+% BU5300_Lecture8_v1.8.tex: Integrated quality, security and privacy assurance
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,->] (0,0) -- (11.4,0) node[right,ktiny,align=left]{rank by\\adherence};
+    \foreach \x/\t/\c [count=\i] in {0.6/development/kgrey,2.6/quality/kristiania,4.6/security/kristiania,6.6/privacy/kristiania,8.6/testing/kgrey,10.6/technical debt/kgrey}{
+      \node[kdot=11pt,fill=\c,text=white,font=\tiny\bfseries] at (\x,0) {\i};
+      \node[klab,below=7pt] at (\x,0) {\t};}
+  \end{tikzpicture}

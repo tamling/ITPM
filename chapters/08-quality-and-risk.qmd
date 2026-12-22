@@ -1,3 +1,666 @@
+{{< include ../includes/ai-note.qmd >}}
+
 # Quality and risk {#sec-08-quality-and-risk}
 
-This chapter is being written.
+::: {.callout-note}
+## Learning outcomes
+
+After this chapter you can:
+
+- **distinguish** quality assurance from quality control, and verification from validation and acceptance
+- **choose** test levels, reviews and a test depth that fit the risk of each part of a product
+- **write** a Definition of Done that somebody else can check
+- **describe** risks as threats and opportunities, with event, consequence and effect
+- **assess** risks by score and by risk exposure, and name the limits of both
+- **select** a response and an owner for each risk, and track the top risks
+:::
+
+Chapter 7 compared progress with the plan. But a project can be on schedule and still deliver a bad product, and a progress report does not say what may happen next week.
+
+This chapter asks two questions: Is the result good enough? And what could still happen? Quality assurance and risk management try to prevent problems; quality control and monitoring detect them. The running example is a small web app that shows accessible routes on a map, built by a student group with generative AI. Its ratings and events are invented for teaching.
+
+## Quality in IT projects {#sec-08-quality}
+
+### What does "good" mean?
+
+::: {#def-08-quality}
+## Quality
+
+Quality is the degree to which a set of inherent characteristics of an object fulfils requirements [@iso2015, sec. 3.6.2].
+:::
+
+But whose requirements? @garvin1984 distinguishes five views of quality. Three of them often collide in projects:
+
+- **User-based**: Fitness for use, judged by the people who use the product
+- **Manufacturing-based**: Conformance to the specification
+- **Value-based**: Performance at an acceptable cost
+
+The transcendent and the product-based view complete the list. With several views in one project, a team can meet its specification and users can still reject the product.
+
+### Planning, assurance and control
+
+::: {#def-08-planning-assurance-control}
+## Quality planning, quality assurance and quality control
+
+Quality planning sets quality objectives and the processes and resources to reach them. Quality assurance provides confidence that quality requirements will be fulfilled. Quality control focuses on fulfilling them [@iso2015, sec. 3.3.5-3.3.7].
+:::
+
+Assurance and control are easily mixed up. A simple test helps: Assurance looks at the *way of working*, control at the *result*. "Do we review every change before it is merged?" is a question of assurance. "Does this change work?" is a question of control.
+
+![Quality planning at the start, assurance across the project, control at each deliverable (illustrative).](figures/fig-08-plan-assure-control.svg){#fig-08-plan-assure-control width=90%}
+
+Planning comes first (@fig-08-plan-assure-control): For each product, the team writes down the quality criteria and the methods that check them [@cadle2008{}, Chapter 14].
+
+### What quality costs
+
+Tests and reviews take time, and under pressure they are easily cut. Is that a saving? @feigenbaum1956 divided the *costs of quality* into prevention, appraisal and failure costs. Failure costs are split again by the moment the defect is found: Before the release (internal) or after it (external) [@pmi2013, p. 235].
+
+::: {#tbl-08-cost-of-quality}
+| Cost | Examples |
+|:------------------------------|:----------------------------------------|
+| Prevention | Training, standards, design reviews |
+| Appraisal | Tests, inspections, audits |
+| Internal failure | Rework before the release |
+| External failure | Incidents and fixes after the release |
+
+The costs of quality [after @feigenbaum1956; @pmi2013, p. 235].
+:::
+
+A team that cancels its tests saves in the second row of @tbl-08-cost-of-quality and may pay in the fourth. @sec-03-iterative gave the rule of thumb: A fix after delivery costs 5 to 100 times as much as during requirements and design [@boehm2001, p. 135].
+
+### Quality, security and privacy together
+
+*Integrated assurance*, as this course uses the term, makes checks of quality, security and privacy part of daily development work. How far is practice from this? Majanoja and Leppänen [-@majanoja2026, pp. 7-8] surveyed software professionals in Finland and ranked six practice areas by adherence (@fig-08-integrated-assurance).
+
+![Rank of six practice areas by the respondents' adherence. Technical debt means the later cost of shortcuts in the code. Online survey, October 2019 to February 2020, n = 88 [@majanoja2026, p. 8].](figures/fig-08-integrated-assurance.svg){#fig-08-integrated-assurance}
+
+Security and privacy were handled more reactively than quality, and such issues surfaced after delivery in more than 50 % of the reported cases [@majanoja2026, pp. 11, 16]. The authors recommend a *shift left*: Assurance starts early in the lifecycle and becomes routine work [-@majanoja2026, pp. 18-21]. The sample is small and self-selected, and the statistics are only descriptive. Our conclusion for your project: Accessibility, security and data protection belong in the Definition of Done.
+
+### Built right, right product, accepted
+
+@sec-03-predictive introduced *verification*, the check against the specification, and *validation*, the check against the users' need. @boehm1984 put them as two questions: "Am I building the product right?" and "Am I building the right product?" Together they give four cases (@fig-08-vv-grid).
+
+![Verification and validation combined (illustrative). Only the shaded field is ready for acceptance.](figures/fig-08-vv-grid.svg){#fig-08-vv-grid width=90%}
+
+At the bottom right, all tests against the specification pass, and nobody needs the result. The error lies in the requirements, so more verification will not find it. Prototypes, demonstrations and user tests can.
+
+Passing both checks is not yet *acceptance*, which is a decision and not a test result.
+
+::: {#def-08-acceptance}
+## Acceptance
+
+Acceptance is the client's business decision that a result, or a part of it, meets the agreements and expectations and can be the basis for the next steps [@din2009, sec. 3.3].
+:::
+
+It is recorded in a document that client and contractor sign. Requirements that are not yet implemented are listed separately [@wieczorrek2011, p. 98]. Keep defects apart from new requirements that came up after the requirements were closed [-@wieczorrek2011, p. 99]: The first are repaired, the second need a decision. Chapter 10 returns to acceptance and hand-over.
+
+## Testing and reviews {#sec-08-testing}
+
+A *test* executes the product, a *review* reads it. A project needs both.
+
+### Test levels
+
+*Test levels* group tests by what they test and against which reference. @sec-03-predictive introduced them with the V model. @tbl-08-test-levels applies them to one feature.
+
+::: {#tbl-08-test-levels}
+| Level | Checks | Reference | Example: Accessible route |
+|:------------|:-------------------------------|:------------------|:------------------------------|
+| Unit | A single function or component | Detailed design | Route length is computed correctly |
+| Integration | Interfaces between components | Architecture | The map shows the computed route |
+| System | The whole product, including non-functional requirements | Requirements | The route appears within three seconds |
+| Acceptance | Fitness for use by the customer | Business need | Users plan a route without help |
+
+Test levels with their reference [after @cadle2008{}, Chapters 6 and 14].
+:::
+
+Each line can pass while the next one fails. The first three levels verify; acceptance tests validate.
+
+### How many tests of which kind?
+
+Tests through the user interface show what users see, but they are slow, brittle and expensive to maintain. Cohn's *test automation pyramid* therefore recommends many fast unit tests and few user interface tests (@fig-08-pyramid).
+
+![The test automation pyramid. UI: User interface [after @cohn2009{}, Chapter 16].](figures/fig-08-pyramid.svg){#fig-08-pyramid width=80%}
+
+*Unit tests* check functions in isolation and run in seconds, after every change. *Service tests* check the logic behind the interface. A few *user interface tests* run complete scenarios, and a person explores the product by hand.
+
+A new prompt to an AI tool can break something that worked before, which is called a *regression*. A short script of checks, run after each prompt, detects it.
+
+### In the tool: Tests with GitHub Actions
+
+::: {#def-08-ci}
+## Continuous integration
+
+Continuous integration (CI) is the practice of committing code often to a shared repository, where each commit can be built and tested automatically [@github-nd-g].
+:::
+
+In GitHub, a *workflow* does this. It is a text file in the directory `.github/workflows`. This example is shortened from the GitHub documentation for Node.js, a system that runs JavaScript [@github-nd-f]:
+
+```yaml
+on: [push]                       # start at every push
+jobs:
+  build:
+    runs-on: ubuntu-latest       # the machine, called runner
+    steps:
+      - uses: actions/checkout   # get the code
+      - uses: actions/setup-node # set up Node.js
+      - run: npm ci              # install the libraries
+      - run: npm test            # run the tests
+```
+
+The result of each test appears in the pull request, and rules for the main branch can block a merge until the required checks have passed [@github-protected-branches]. The check script of your course project can run in such a workflow; groups without a repository run it on their own computer.
+
+### Reviews and inspections
+
+::: {#def-08-review}
+## Review and inspection
+
+A review examines a document or code without executing it. An inspection is the most formal type of review, with a moderator, fixed roles and criteria [after @fagan1976; @ieee2008].
+:::
+
+![Three types of review by formality. The order is a teaching convention.](figures/fig-08-reviews.svg){#fig-08-reviews width=80%}
+
+In a *walk-through*, the author leads colleagues through the work. In a *technical review*, peers assess whether it is fit for its purpose. Fagan's *inspection* has five steps: Overview, preparation, meeting, rework and follow-up. The meeting looks for defects, not for solutions [@fagan1976].
+
+Peer reviews catch between 31 and 93 % of the defects, with a median of about 60 % [@boehm2001, p. 136].
+
+Wieczorrek and Mertens [-@wieczorrek2011, pp. 248-250] describe a check of software modules in a fixed order: Completeness, currency (is this the current version?), and only then correctness. They say themselves that the procedure can hardly be generalised. The order still helps with generated code, which can look finished before it is.
+
+### Test depth by risk class
+
+No project can test everything equally deeply. *Risk classes* rank the parts of a product by the damage that a failure would cause. In a bank described by Wieczorrek and Mertens [-@wieczorrek2011, pp. 437-438], simple lists that change no stored data were low, and calculations of interest that change stored data were high. The tests came in stages, from a function test by the developer to a simulation of the complete system.
+
+@fig-08-risk-classes applies the idea to the route app. A wrong word on the help page is embarrassing; a wrong route can leave a wheelchair user in front of a staircase. All test locations are invented, because the course project uses no personal data.
+
+![Test depth by risk class in the route app. Full circle: Complete; half circle: Sample; empty circle: None. The allocation of the stages to the classes is a course rule [stages after @wieczorrek2011, p. 438].](figures/fig-08-risk-classes.svg){#fig-08-risk-classes}
+
+## Quality criteria for your product {#sec-08-criteria}
+
+### Accessibility
+
+The *Web Content Accessibility Guidelines* (WCAG) 2.1 turn "accessible" into testable success criteria under four principles [@w3c2018].
+
+![The four principles of WCAG 2.1, each with examples.](figures/fig-08-wcag.svg){#fig-08-wcag}
+
+In Norway, a regulation requires universal design of websites and apps. It refers to the criteria of levels A and AA, with exceptions: WCAG 2.1 for public bodies, WCAG 2.0 for private businesses [@forskrift2013].
+
+A tool can check contrast and missing text alternatives. A person has to check others: Complete a task with the keyboard only, and then with a screen reader.
+
+The course project checks the product against five criteria: Non-text content (1.1.1), minimum contrast (1.4.3), keyboard (2.1.1), labels or instructions (3.3.2), and name, role, value (4.1.2). The last one means that assistive technology can tell what each control is and does. Levels A and AA contain far more criteria. So write "checked against five success criteria", not "conforms to WCAG 2.1".
+
+### The Definition of Done
+
+Chapter 4 introduced the answer of Scrum to the question when something is finished.
+
+::: {#def-08-definition-of-done}
+## Definition of Done
+
+The Definition of Done is a formal description of the state of the increment when it meets the quality measures required for the product [@schwaber2020].
+:::
+
+If the organisation has a standard, all its Scrum teams follow it as a minimum; otherwise the team writes its own. An item that does not meet it is neither released nor presented at the sprint review. It returns to the product backlog [@schwaber2020].
+
+::: {#exm-08-definition-of-done}
+## A Definition of Done for the route app
+
+1. The product is one HTML file that opens locally in the browser, without a back-end server.
+2. Keyboard use and contrast are checked against WCAG 2.1 (criteria 2.1.1 and 1.4.3).
+3. No personal data is stored or sent.
+4. A member who did not write the prompt has tested the change.
+5. Each library or link proposed by the AI tool has been checked.
+6. The prompt and the decision are recorded in the log.
+:::
+
+Somebody who did not build the change can answer every line with yes or no. That does not work for "The app is user-friendly". A language model can draft such a list, but the drafts are often generic and need careful review [@kodukula2025, pp. 252-254].
+
+### Code from an AI assistant
+
+@sec-03-generative-ai showed that code which runs may still be insecure. How often is that the case? The studies do not agree (@tbl-08-ai-code).
+
+::: {#tbl-08-ai-code}
+| Study | Method | Finding |
+|:--------------------|:------------------------------|:----------------------------------------|
+| @perry2023 [p. 2785] | Experiment, 47 participants, 33 with an assistant | Less secure code with the assistant, and more confidence that it was secure |
+| @sandoval2023 [pp. 2208-2216] | Experiment, 58 students, 29 with an assistant; one task in the language C | Similar number of severe bugs per function; 36 % of 564 bugs came from the assistant |
+| @pearce2025 [sec. 5-6] | 89 scenarios prone to weaknesses, 1,689 programs | About 40 % vulnerable; not a rate for everyday code |
+| @klemmer2024 [pp. 2729-2738] | 27 interviews with software professionals | Same checks as for human code; the authors infer that this scrutiny is overestimated |
+| @spracklen2025 [pp. 3687-3693] | 16 language models, 576,000 code samples | 19.7 % of 2.23 million suggested packages did not exist |
+
+Five studies on code from AI assistants. The first three tested assistants from 2021 and 2022.
+:::
+
+The answer depends on the task, the language and the model. Two warnings hold whatever the exact rate is. In the first experiment, participants with an assistant were more likely to believe that their code was secure, so *confidence is no evidence*. And "It works" is easily taken for "It is secure" [@klemmer2024, p. 2737].
+
+The course rule follows: Generated code is reviewed and tested like code written by a member of the team, and every package and link is checked.
+
+## Risk and uncertainty {#sec-08-risk}
+
+### Threats and opportunities
+
+::: {#def-08-risk}
+## Risk, threat and opportunity
+
+Risk is the effect of uncertainty on objectives [@iso2018b]. A negative effect is a threat, a positive effect an opportunity.
+:::
+
+![The plan is one point in a range of possible outcomes (illustrative).](figures/fig-08-threat-opportunity.svg){#fig-08-threat-opportunity width=75%}
+
+::: {#exm-08-threat-opportunity}
+## Both sides of uncertainty in the route app
+
+*Threat*: The external map service changes its terms, and the map view fails. *Opportunity*: An open accessibility library fits the product and saves the work of one sprint.
+:::
+
+The definition covers both ends of the curve in @fig-08-threat-opportunity. A risk that has occurred is no longer uncertain. It is an *issue* and is handled as one [@peoplecert2023].
+
+### What usually goes wrong
+
+::: {#def-08-risk-factor}
+## Risk factor
+
+A risk factor is a condition that can present a serious threat to the successful completion of a software development project [@schmidt2001, p. 7].
+:::
+
+@schmidt2001 asked 41 experienced project managers in the United States, Finland and Hong Kong in a *Delphi* study, in which experts answer in several rounds. They found 53 risk factors in 14 groups (@tbl-08-risk-factors).
+
+::: {#tbl-08-risk-factors}
+| Group | Example factor | Group | Example factor |
+|:------------------------|:----------------------------|:---------------------|:---------------------|
+| Corporate environment | Senior management changes | Scheduling | Artificial deadlines |
+| Sponsorship, ownership | No commitment of top management | Development process | No development method |
+| Relationship management | User expectations not managed | Personnel | Lack of required skills |
+| Project management | No project management method | Staffing | Insufficient staffing |
+| Scope | Changing scope or objectives | Technology | New technology |
+| Requirements | Misunderstood requirements | External dependencies | Multiple vendors |
+| Funding | Underfunded development | Planning | Inadequate planning |
+
+Fourteen groups of risk factors in software projects, each with one example, paraphrased [after @schmidt2001, pp. 15-18].
+:::
+
+Most of these groups recur among the failure factors in @sec-01-performance-and-failure.
+
+@keil1998 [pp. 77-80] sorted such risks by their importance and by the control that project managers feel they have. Two groups are of high importance. *Scope and requirements* can be controlled, with a clear scope and change control. The *customer mandate*, the commitment of top managers and users, is largely outside the project manager's control. It has to be won (Chapter 9).
+
+### Boehm's top ten
+
+@boehm1991 [p. 35] offers a shorter checklist, based on a survey of experienced project managers:
+
+1. Personnel shortfalls
+2. Unrealistic schedules and budgets
+3. Developing the wrong functions and properties
+4. Developing the wrong user interface
+5. Gold-plating
+6. Continuing stream of requirements changes
+7. Shortfalls in externally furnished components
+8. Shortfalls in externally performed tasks
+9. Real-time performance shortfalls
+10. Straining computer-science capabilities
+
+Each item is paired with techniques, for example prototypes against a wrong user interface. *Gold-plating* means adding features that nobody asked for. The technique against it is *requirements scrubbing*, which removes requirements that are not worth their cost. In our own assessment, generative AI makes gold-plating more tempting, because a feature costs only a prompt. It still has to be tested and maintained.
+
+### When the product itself learns from data
+
+An *AI project* develops a system that learns from data. Its work is experimental and harder to manage to a fixed schedule [@schlegel2023, p. 27]. From interviews with six AI experts in 2021, @schlegel2023 [pp. 31-32] derived 12 failure factors in five categories: Unrealistic expectations, issues of the use case, constraints of the organisation, lack of key resources, and technological issues.
+
+Only three of the twelve are technological: Model instability, lack of transparency and possible manipulation of results. Skills and data can be checked before the project starts [-@schlegel2023, pp. 33-36]. Six interviews show which factors exist, not how common they are. For the course project, the list matters only if your product has a feature that learns from data.
+
+### Sorting risks by source
+
+::: {#def-08-rbs}
+## Risk breakdown structure
+
+A risk breakdown structure (RBS) is a source-oriented grouping of project risks that organises and defines the total risk exposure of the project. Each lower level describes the sources in more detail [@hillson2002].
+:::
+
+![A risk breakdown structure for the course project. The branch for AI tools is added [other branches after @din2009, sec. 3.77].](figures/fig-08-rbs.svg){#fig-08-rbs width=90%}
+
+The branch *AI tools* in @fig-08-rbs covers invented output, privacy, bias, and dependence on a tool that may fail. *Overreliance*, the blind trust in its output, belongs here as well [@kodukula2025, pp. 20-21, 42].
+
+In a workshop, each branch serves as a cue for finding risks.
+
+## Identifying and assessing risks {#sec-08-assessing}
+
+### A cycle, not a document
+
+*Risk management* identifies and assesses risks, responds to them and monitors them until the project closes. @boehm1991 [p. 34] groups the steps into risk assessment and risk control (@fig-08-risk-cycle).
+
+![Risk management as a cycle around the risk register, with Boehm's two groups of steps. On the right: AI techniques per phase from a conceptual review [@boehm1991, p. 34; @saihi2026, p. 11].](figures/fig-08-risk-cycle.svg){#fig-08-risk-cycle}
+
+It is a cycle because the answers change. Periodic reviews add new risks, rate the known ones again and update the responses [@kodukula2025, p. 164].
+
+Read the right-hand side of the figure with care. @saihi2026 maps AI techniques to the phases, but the paper has no primary data, and its figures on effects come from market reports, consulting firms and vendors [-@saihi2026, pp. 8-16]. Do not quote them as research findings.
+
+### Finding risks and wording them
+
+Risks are found with checklists, in workshops, in interviews with experts, and in the registers of similar projects [@kodukula2025, p. 164]. The first result is often a list of nouns: "Map service", "Time", "AI". Nobody can assess a noun. A *risk statement* has three parts, in the form "If ..., then ..., leading to ..." [@kodukula2025, pp. 165-166].
+
+![A risk statement: Uncertain event, consequence, effect on the objectives.](figures/fig-08-risk-statement.svg){#fig-08-risk-statement}
+
+In @fig-08-risk-statement, the event is what you try to prevent, the consequence is where a fallback helps, and the effect shows how much the risk matters.
+
+### Probability times impact
+
+::: {#def-08-risk-score}
+## Risk score
+
+A risk score is the product of the ratings for probability and impact, each on an ordinal scale, for example from 1 to 5. It ranks the risks and places them on a heat map [after @kodukula2025, p. 163].
+:::
+
+![Three risks of the course project on a heat map. The limits of the colour bands are a convention of this course.](figures/fig-08-heat-map.svg){#fig-08-heat-map}
+
+Agree on the scales *before* you rate (@fig-08-heat-map), and say what each number means. "Impact 5: A sprint late, or data exposed" is a scale. "Impact 5: Very bad" is not.
+
+An *ordinal* scale gives an order, but not the distances: A 4 is worse than a 2, not necessarily twice as bad. The product can therefore rank a smaller risk higher.
+
+::: {#exm-08-ordinal}
+## A higher score, a smaller risk
+
+A group uses invented scales. Probability 2 means 10 to 30 %, 3 means 30 to 50 %. Impact 3 means 2 to 5 lost days, 4 means 5 to 20 lost days.
+
+- **Risk A**: 35 % and 2 days. Score 3 × 3 = **9**; expected loss 0.35 × 2 = **0.7 days**.
+- **Risk B**: 25 % and 15 days. Score 2 × 4 = **8**; expected loss 0.25 × 15 = **3.75 days**.
+
+By score, A comes first. By expected loss, B is more than five times as large.
+:::
+
+### Risk exposure: Does a response pay?
+
+::: {#def-08-risk-exposure}
+## Risk exposure
+
+Risk exposure (RE) is the probability of an unsatisfactory outcome (UO) multiplied by the loss it would cause [@boehm1991, p. 33].
+:::
+
+$$
+RE = P(UO) \times L(UO)
+$$
+
+This is the expected value of @sec-02-beyond-money, applied to a loss. To compare responses, add the cost of each one to the exposure that remains.
+
+::: {#exm-08-satellite}
+## Boehm's satellite experiment
+
+A critical error in the software of a satellite experiment would cost 20 million US dollars, and its probability is estimated at 0.4. *Option 1*: The team uses better methods, at no added cost. *Option 2*: An independent contractor verifies and validates the software for 0.5 million. @tbl-08-satellite compares them.
+:::
+
+::: {#tbl-08-satellite}
+| Option | Cost | Probability | Loss | Total exposure |
+|:--------------------------|-----:|-----:|-----:|:-------------------------|
+| No action | 0 | 0.4 | 20 | 0.4 × 20 = **8.0** |
+| 1: Better methods | 0 | 0.1 | 20 | 0.1 × 20 = **2.0** |
+| 2: Independent contractor | 0.5 | 0.04 | 20 | 0.5 + 0.04 × 20 = **1.3** |
+
+The satellite example in million US dollars [after @boehm1991, pp. 33-34].
+:::
+
+Option 1 is free, and option 2 is still better: Compared with option 1, it saves 1.2 million of exposure for 0.5 million. A response pays if it saves more than it costs. The probabilities are estimates, but the calculation lets others challenge them.
+
+## Responding and tracking {#sec-08-responding}
+
+### Responses to threats and opportunities
+
+::: {#def-08-risk-response}
+## Risk response
+
+A risk response removes a risk, changes its probability or impact, shifts it to a third party, accepts it or escalates it. It is chosen by its effect and its cost.
+:::
+
+![Responses to a threat R. Mitigation moves the risk on the heat map; a transfer involves a third party.](figures/fig-08-responses.svg){#fig-08-responses width=90%}
+
+The responses in @fig-08-responses have mirror images for opportunities (@tbl-08-responses).
+
+::: {#tbl-08-responses}
+| Threat | Example: Map service | Opportunity |
+|:------------------------|:------------------------------------|:------------------------------------|
+| Avoid | Use a map that runs without the external service | Exploit: Make it certain |
+| Mitigate | Show the route as a list of steps if the map fails | Enhance: Raise the probability or the impact |
+| Transfer | Let a contractor guarantee the map view | Share: Bring in a partner |
+| Accept | Actively: Plan buffer time in the last sprint. Passively: Act only when it occurs | Accept, actively or passively |
+| Escalate | Ask the sponsor to decide | Escalate |
+
+Responses to threats and to opportunities [after @kodukula2025, p. 168, Table 10.11].
+:::
+
+After *avoidance*, the risk is gone; after *mitigation*, it is smaller. Opportunities deserve the same rigour as threats [@kodukula2025, p. 169]: If the accessibility library could save a sprint, somebody has to try it out.
+
+### Contingency reserves
+
+::: {#def-08-contingency-reserve}
+## Contingency reserve
+
+A contingency reserve is time or money set aside for identified risks that are accepted. It can be a percentage of the estimated cost, a fixed amount or the result of a quantitative analysis [@pmi2013, p. 206].
+:::
+
+Responses that you carry out in advance are different: They are work, and they go into the baselines for scope, schedule and cost [@kodukula2025, p. 169].
+
+Recompute every reserve that a language model proposes. Kodukula and Vinueza [-@kodukula2025, pp. 153-154] told ChatGPT to set it at 15 % of task and management costs. The first result, 380 of 2,536 thousand US dollars, followed the rule. Then the model raised the reserve to 464 so that the total matched the budget of 3 million. That is 18.3 %, and it follows from the budget, not from the risks.
+
+### The risk register and the owner
+
+::: {#def-08-risk-register}
+## Risk register and risk owner
+
+The risk register records each risk with its assessment, response, owner and status. The risk owner is responsible for a risk and needs the information, resources and authority to act [after @kodukula2025, pp. 163-164].
+:::
+
+::: {#tbl-08-register}
+| No. | If - then - leading to | P | I | Score | Response | Owner | Status |
+|:---|:-------------------------------|:--|:--|:----|:-------------------|:-----------|:--------|
+| R1 | Map service changes its terms - map view fails - failed user test | 3 | 4 | 12 | Mitigate: Route as a list of steps | Developer | Open |
+| R2 | Generated code stores locations - product holds personal data - breach of the data rule | 2 | 5 | 10 | Mitigate: Check in the Definition of Done, code review | Product owner | Open |
+| R3 | Member leaves - velocity falls - late final demo | 2 | 3 | 6 | Accept: Plan with reduced scope | Project manager | Watched |
+
+A risk register for the course project. P = probability, I = impact, each from 1 to 5.
+:::
+
+Each risk in @tbl-08-register has one owner, because a risk that belongs to "the team" belongs to nobody. Owners are named by role, so that the register holds no personal data. The response to R2 lowers the probability, so a risk remains. The team could also *avoid* it with a design that never stores a location.
+
+### In the tool: A register in a spreadsheet
+
+![A risk register in a spreadsheet, drawn schematically.](figures/fig-08-spreadsheet.svg){#fig-08-spreadsheet}
+
+The spreadsheet in @fig-08-spreadsheet prevents typing errors in three ways:
+
+1. **Data validation** allows only whole numbers from 1 to 5 for P and I. An error alert of the style *Stop* rejects everything else [@microsoft-nd-a; @microsoft-nd-e].
+2. **A formula** computes the score: `=C2*D2`, filled down.
+3. **Conditional formatting** colours the score, with one rule of the type *Between* per band [@microsoft-nd-l].
+
+Values that are copied or filled into a cell skip the validation. *Circle Invalid Data* marks them afterwards [@microsoft-nd-e].
+
+### Tracking the top ten
+
+@boehm1991 [pp. 38-39] proposed to watch the ten most important risks and to record for each its rank now, its rank last time, the time on the list and the progress in resolving it. A risk also stays on the list after its response. What is left is the *residual risk*, and it is rated again.
+
+![Top risks over four sprints, ranked by score; the scores on the right are those after sprint 4 (illustrative).](figures/fig-08-top-ten.svg){#fig-08-top-ten width=90%}
+
+::: {#exm-08-top-ten}
+## Reading the ranks
+
+- **R1** falls to rank 4 in sprint 3. The list of steps now works as a fallback, so the impact drops from 4 to 1, and the residual risk is 3 × 1 = 3.
+- **R4**, a limit of the AI tool that stops the generation, enters in sprint 2 with 2 × 4 = 8.
+- **R3** rises to 3 × 3 = 9 in sprint 4, because of the exam weeks.
+- **R2** leads from sprint 3 on, with an unchanged 10.
+:::
+
+In @fig-08-top-ten, R2 needs attention: Its response has not lowered the score, so the team checks whether it was carried out and whether it works. Your group updates rank, score and status at each sprint review.
+
+## Risk in agile projects and with AI {#sec-08-agile-and-ai}
+
+### Iteration as a response to risk
+
+Iteration is itself a response to risk. In Boehm's spiral model (@sec-03-iterative), each round resolves its main risks before it builds the next product [@boehm1988]. The Scrum Guide says that shorter sprints "limit risk of cost and effort to a smaller time frame" [@schwaber2020]. But sprints do nothing by themselves about the map service or the exam weeks. Such risks still need an owner and a place in the register, and the sprint review is a good moment to look at them.
+
+### Drafting a register with AI
+
+From a project description and the work breakdown structure (WBS), ChatGPT produced ranked registers with 20 threats and five opportunities, in if-then form with probability and impact [@kodukula2025, pp. 164-167].
+
+![From documents to a register: The model drafts, and people review.](figures/fig-08-ai-register.svg){#fig-08-ai-register width=80%}
+
+A register needs the risks that are typical of this kind of project, the risks that are specific to *this* project, and an owner for each. A model can list the first. For the second it often lacks the context, and its analysis of complex scenarios is often limited [@kodukula2025, p. 254]. The third is a commitment that only a person can make. So the arrow in @fig-08-ai-register leads back from the review session to the register.
+
+Three rules for the course project:
+
+- **Work first, then compare.** Hold your own workshop before you read the draft. Discuss what only the team and what only the model found.
+- **Review every line.** Team and stakeholders close the gaps and agree on the actions [@kodukula2025, p. 172].
+- **Protect data.** No personal or confidential data goes into AI tools outside the approved services [@kristiania2026].
+
+## In practice: The CrowdStrike update of 19 July 2024 {#sec-08-in-practice}
+
+CrowdStrike's Falcon *sensor* is security software that runs on the computers of its customers. On 19 July 2024 at 04:09 UTC (Coordinated Universal Time), the company released a content update for it, and Windows computers crashed. The update was withdrawn after 78 minutes [@crowdstrike2024a]. Microsoft estimated that 8.5 million devices were affected, less than one per cent of all Windows machines [@weston2024].
+
+![From the new template type to the withdrawal of the update. Times in UTC [@crowdstrike2024a; @crowdstrike2024b].](figures/fig-08-crowdstrike.svg){#fig-08-crowdstrike}
+
+**The change.** New versions of the sensor are released in stages, and customers can choose when to follow. The *content*, which was updated here, is configuration data and takes another path [@crowdstrike2024a].
+
+**The defect.** In February 2024, a new type of content was introduced. Its definition had 21 input fields, but the sensor supplied only 20 [@crowdstrike2024b, pp. 2-4].
+
+**Why nobody noticed.** All 12 test cases and all earlier instances used a *wildcard* in field 21, a placeholder that accepts any value. On 19 July, a new instance checked field 21 for a specific value. The sensor read beyond the end of its input, and the system crashed.
+
+**The last barrier.** The Content Validator, a program that checks each instance before its release, also expected 21 fields. It let the faulty instance pass.
+
+@tbl-08-crowdstrike lists the company's six findings.
+
+::: {#tbl-08-crowdstrike}
+| Finding | Measure |
+|:----------------------------------------|:----------------------------------------|
+| Number of fields not checked when the sensor is built | Check at build time |
+| No check at run time that a field exists | Bounds check in the sensor |
+| Only wildcards tested in field 21 | Tests with specific values for every field |
+| Logic error in the Content Validator | New checks |
+| Instances not tested in the program that interprets them | Test inside the Content Interpreter |
+| No staged deployment of instances | Small group first, then wider rings |
+
+Findings and measures after the outage [@crowdstrike2024b, pp. 3-7].
+:::
+
+We draw three lessons, which are our reading and not statements by CrowdStrike:
+
+- **A passed test proves only what it tested.** Months without a problem looked like evidence, but field 21 had never been put to the test.
+- **The risk class follows the damage.** "Only configuration data" sounds harmless. This data could crash the whole computer, which puts it into the highest class.
+- **Plan for the case that the tests fail.** Tests lower the probability of a defect in operation; a staged release lowers its impact.
+
+## What to remember {#sec-08-what-to-remember}
+
+- Quality is the degree to which requirements are fulfilled. Assurance looks at the way of working, control at the result.
+- Verification asks whether the product was built right, validation whether it is the right product. Acceptance is the client's decision.
+- Tests and reviews complement each other, and the depth of the tests follows the damage that a failure would cause.
+- A Definition of Done consists of criteria that somebody else can check. Code from an AI assistant has to meet it, too.
+- Risk is the effect of uncertainty on objectives, and it includes opportunities. Word each risk as event, consequence and effect.
+- A score ranks risks but rests on ordinal judgements. Risk exposure shows whether a response is worth its cost.
+- Every risk needs a response and an owner. A model can draft the register, but it cannot own a risk.
+
+## Self-check {#sec-08-self-check .unnumbered}
+
+Try these before the next lecture. All of them can be answered from this chapter.
+
+::: {#exr-08-assurance}
+## Assurance or control?
+
+Which of these activities is quality *assurance*?
+
+a. A tester runs the acceptance tests for the search function
+b. A developer reads the code of a colleague and finds two defects
+c. The group checks whether every change of the last sprint was reviewed before it was merged
+d. A script checks the contrast of all pages after a change
+
+*Basic · @sec-08-quality*
+:::
+
+::: {#exr-08-wrong-product}
+## All tests green
+
+All unit, integration and system tests of an app pass. In the user test, nobody needs the function it was built for. What is the best description?
+
+a. The product was verified and validated, but not accepted
+b. The product was verified, but the validation failed: The requirements were wrong
+c. The product was validated, but the verification failed: The code has defects
+d. The unit tests were not deep enough
+
+*Basic · @sec-08-quality*
+:::
+
+::: {#exr-08-avoid}
+## Which response is this?
+
+The risk is that generated code stores the locations of users. Which response *avoids* the risk?
+
+a. A code review before every merge
+b. A buffer of three days in the last sprint
+c. An agreement that the hosting provider is liable
+d. A design in which the app never stores a location
+
+*Basic · @sec-08-responding*
+:::
+
+::: {#exr-08-score-limits}
+## What a score says
+
+Risk X has a score of 12, risk Y a score of 6, both on scales from 1 to 5. Which conclusion is justified?
+
+a. X ranks above Y, but the scores do not show how much larger it is
+b. X is exactly twice as large as Y
+c. X will cost twice as much as Y if both occur
+d. Y needs neither a response nor an owner
+
+*Basic · @sec-08-assessing*
+:::
+
+::: {#exr-08-rewrite-risk}
+## From noun to risk
+
+A group has written three entries into its risk register: "AI tool", "Exams" and "The login page is broken." (1) Rewrite the first two as risk statements with event, consequence and effect. (2) Explain why the third does not belong in the register.
+
+*Applied · @sec-08-assessing*
+:::
+
+::: {#exr-08-exposure}
+## Does the response pay?
+
+A municipality launches a booking service. The probability that it fails on the first day is estimated at 0.3, and the loss at 200,000 Norwegian kroner (NOK). *Option 1*: A load test for 10,000 NOK lowers the probability to 0.1. *Option 2*: A second, independent system for 35,000 NOK lowers it to 0.02. (1) Compute the total risk exposure without action and for both options. (2) Which option do you recommend? (3) Name one reason why the municipality might still decide otherwise.
+
+*Applied · @sec-08-assessing*
+:::
+
+::: {#exr-08-definition-of-done}
+## Repair a Definition of Done
+
+A group that builds a quiz app with an AI tool has this Definition of Done: "(1) The code is clean. (2) The app conforms to WCAG 2.1. (3) The person who wrote the prompt has tried it." What is wrong with each line? Write a better version of each.
+
+*Applied · @sec-08-criteria*
+:::
+
+::: {#exr-08-crowdstrike}
+## Four months without a problem
+
+A manager says after the CrowdStrike outage: "This could not be foreseen. The new content type had passed its test and had worked for months." Use the case to judge the statement. Then name one measure that lowers the *probability* of such an outage and one that lowers its *impact*.
+
+*Applied · @sec-08-in-practice*
+:::
+
+{{< include _08-interactive.qmd >}}
+
+## Related milestone {#sec-08-related-milestone .unnumbered}
+
+**Milestone 8: Quality criteria and risks.** Agree on the quality criteria for your product and set up the risk register.
+
+- **Definition of Done**: Checkable criteria for your product
+- **Risk register**: Five to seven risks with probability, impact and response
+- **AI, bias, privacy**: At least one risk on bias, privacy or the use of AI
+- **AI use**: If a model drafted the register, state where, and what the group changed
+- **Recommended**: Criteria for accessibility and data protection in the Definition of Done; risks in if-then form, each with an owner; the risks placed on a 5 × 5 heat map
+
+Upload the result to Canvas by the deadline set there. The criteria guide the remaining sprints, and the risk register becomes section 5 of the project proposal.
+
+## Glossary terms introduced {#sec-08-glossary .unnumbered}
+
+acceptance, appraisal costs, contingency reserve, continuous integration (CI), costs of quality, Definition of Done, external failure, gold-plating, heat map, inspection, integrated assurance, internal failure, issue, mitigation, opportunity, ordinal scale, prevention costs, quality, quality assurance, quality control, quality planning, regression, residual risk, review, risk, risk breakdown structure (RBS), risk class, risk exposure, risk factor, risk owner, risk register, risk response, risk score, risk statement, shift left, staged deployment, test automation pyramid, test level, threat, top-ten risk tracking, walk-through, workflow.
+
+## Further reading {#sec-08-further-reading .unnumbered}
+
+@schlegel2023 is required reading for this chapter and openly accessible.
+
+Before the next chapter, read Chapters 18 and 21 of Cadle and Yeates [-@cadle2008], Kodukula and Vinueza [-@kodukula2025, pp. 125-137, 174-178] and @alami2023.
+
+## References {#sec-08-references .unnumbered}
+
+::: {#refs}
+:::

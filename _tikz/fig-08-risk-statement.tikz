@@ -1,0 +1,9 @@
+% BU5300_Lecture8_v1.8.tex: Identifying risks
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,anchor=west] (a) at (0,0) {\textbf{If} the map service changes its terms,};
+    \node[klab,anchor=west] (b) at (a.east) {\textbf{then} the map view stops working,};
+    \node[klab,anchor=west] (c) at (b.east) {\textbf{leading to} a failed user test.};
+    \draw[decorate,decoration={brace,mirror,amplitude=4pt},kristiania,thick] (a.south west) -- (a.south east) node[midway,below=5pt,ktiny]{uncertain event};
+    \draw[decorate,decoration={brace,mirror,amplitude=4pt},kristiania,thick] (b.south west) -- (b.south east) node[midway,below=5pt,ktiny]{consequence};
+    \draw[decorate,decoration={brace,mirror,amplitude=4pt},kristiania,thick] (c.south west) -- (c.south east) node[midway,below=5pt,ktiny]{effect on objectives};
+  \end{tikzpicture}
