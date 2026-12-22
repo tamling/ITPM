@@ -1,0 +1,11 @@
+% BU5300_Lecture1_v1.10.tex: Hybrid approaches
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania!20] (0,0) rectangle (2.7,0.5); \node at (1.35,0.25) {\textbf{Water}: Plan, approve};
+    \foreach \i in {1,...,5}{
+      \fill[kristiania!55] ({1.95+\i*0.95},0) rectangle ({2.75+\i*0.95},0.5);
+      \node[text=white,font=\tiny\bfseries] at ({2.35+\i*0.95},0.25) {\i};
+      \draw[kristiania!55,thick,-{Stealth[length=1.4mm]}] ({2.6+\i*0.95},0.55) arc (0:180:0.25);}
+    \node[klab,anchor=north] at (5.2,-0.16) {\textbf{Scrum}: Sprints with feedback};
+    \fill[kristiania] (7.8,0) rectangle (10.5,0.5); \node[text=white] at (9.15,0.25) {\textbf{Fall}: Release};
+    \draw[kgrey,->] (0,-0.12) -- (10.9,-0.12) node[right,ktiny]{time};
+  \end{tikzpicture}

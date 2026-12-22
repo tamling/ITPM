@@ -1,0 +1,14 @@
+% BU5300_Lecture1_v1.10.tex: Vibe coding
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\tiny\bfseries,text=kristiania] at (0,0) {prompt and decision log};
+    \node[kdot=8pt] (v1) at (150:1.9 and 0.8) {}; \node[klab,anchor=south east,inner sep=1pt] at (v1.north west) {describe};
+    \node[kdot=8pt] (v2) at (30:1.9 and 0.8) {}; \node[klab,anchor=south west,inner sep=1pt] at (v2.north east) {generate};
+    \node[kdot=8pt] (v3) at (-30:1.9 and 0.8) {}; \node[klab,anchor=north west,inner sep=1pt] at (v3.south east) {run};
+    \node[kdot=8pt] (v4) at (210:1.9 and 0.8) {}; \node[klab,anchor=north east,inner sep=1pt] at (v4.south west) {check};
+    \draw[carr=22,shorten >=2pt,shorten <=2pt] (v1) to (v2);
+    \draw[carr=25,shorten >=2pt,shorten <=2pt] (v2) to (v3);
+    \draw[carr=22,shorten >=2pt,shorten <=2pt] (v3) to (v4);
+    \draw[carr=25,shorten >=2pt,shorten <=2pt] (v4) to node[left,ktiny,inner sep=2pt]{refine} (v1);
+    \node[fill=kristiania,text=white,rounded corners=2pt,font=\tiny\bfseries,inner sep=3pt] (acc) at (-4.4,-0.4) {accept};
+    \draw[arr,kgrey,shorten <=2pt] (v4) -- (acc);
+  \end{tikzpicture}

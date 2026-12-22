@@ -1,0 +1,19 @@
+<!-- Answer key - source-only. answers/ is excluded from every render (see _quarto.yml), so this never appears on the site. DRAFT for review by the lecturer. -->
+
+# Chapter 1 - answer key {.unnumbered}
+
+1. **Project or operations? - c.** The Bergen version is temporary (end date), unique and has its own budget. Support, updates and monitoring are ongoing and repetitive, so they are operations. (*What a project is*)
+
+2. **Who decides at the gate? - b.** The sponsor or project board decides on go or no-go. If the project manager also decided on continuation, nobody could stop a failing project. (a) is wrong because the project manager usually knows the status best; (c) gates review progress and the investment, not only technical quality; (d) the charter follows the first gate. (*Lifecycle and constraints*)
+
+3. **Median or mean? - c.** The distribution has a fat tail; the largest ratio in the data is about 280, so a few projects pull the mean (1.8) while the median is 1.0. (a) is the reverse of the truth here; (b) is wrong, underruns are included; (d) is wrong, terminated projects are excluded from the data altogether. (*How IT projects perform*)
+
+4. **Fit or integration? - b.** Strategic fit is the vertical link from a strategy to the infrastructure and processes that carry it out. (a) describes functional integration, the horizontal link. (*Business strategy*)
+
+5. **Two success rates.** Both numbers describe the same 472 projects with different criteria: 26.1 % met scope, time and cost without changes (strict), 52.1 % were rated 9 or 10 out of 10 by the respondents (judgement). A good answer adds that a success rate without its criterion says little.
+
+6. **Types and contract.** Types: Package implementation (standard product), systems migration (moving the data and leaving the unsupported system), outsourcing (the supplier runs it); infrastructure is also acceptable. Fixed price where the scope can be specified precisely, for example the licences and standard configuration, because the supplier then carries the risk of the result. Time and materials, with an upper limit, where the scope is uncertain, for example cleaning and migrating old data or designing new interfaces. Other splits are acceptable if they follow the certainty of the scope.
+
+7. **What the evidence supports.** Any two: The 23 minutes are self-reported (perceived), not measured; they come from two teams in one organisation, so they do not generalise; saved time is not project success, and none of the 13 studies measures effects on success.
+
+8. **A gate for BER.** Examples: "What is the June date based on, and who has inspected the state of the site?" (dates); "Does the smoke extraction system work, and will the authority approve it?" (fire safety); "Which design changes are still open, and what do they do to the plan?" (changes); "Who coordinates the interfaces between the contracts, and which are behind?" (contracts). A good answer asks for evidence, not for assurance.

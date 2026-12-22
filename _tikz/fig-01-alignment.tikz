@@ -1,0 +1,13 @@
+% BU5300_Lecture1_v1.10.tex: Strategic alignment
+\begin{tikzpicture}[font=\scriptsize]
+    \node[flowfill,minimum width=3.6cm,minimum height=0.85cm] (bs) at (0,1.45) {\textbf{Business strategy}};
+    \node[flowfill,minimum width=3.6cm,minimum height=0.85cm] (is) at (5.2,1.45) {\textbf{IT strategy}};
+    \node[flow,fill=kgrey!6,minimum width=3.6cm,minimum height=0.85cm] (bo) at (0,0) {Organisational infrastructure\\and processes};
+    \node[flow,fill=kgrey!6,minimum width=3.6cm,minimum height=0.85cm] (io) at (5.2,0) {IT infrastructure\\and processes};
+    \draw[arr,{Stealth[length=2.4mm]}-{Stealth[length=2.4mm]}] (bs)--(is);
+    \draw[arr,{Stealth[length=2.4mm]}-{Stealth[length=2.4mm]}] (bo)--(io);
+    \draw[arr,{Stealth[length=2.4mm]}-{Stealth[length=2.4mm]}] (bs)--(bo);
+    \draw[arr,{Stealth[length=2.4mm]}-{Stealth[length=2.4mm]}] (is)--(io);
+    \node[font=\tiny,text=kgrey,anchor=south] at (2.6,1.91) {functional integration};
+    \node[font=\tiny,text=kgrey,rotate=90] at (-2.25,0.72) {strategic fit};
+  \end{tikzpicture}

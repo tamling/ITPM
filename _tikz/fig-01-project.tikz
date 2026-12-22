@@ -1,0 +1,10 @@
+% BU5300_Lecture1_v1.10.tex: What a project is
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,->] (0,0) -- (8.6,0) node[right,ktiny]{time};
+    \fill[kristiania!18] (0.4,0.03) -- (6.4,0.03) -- (6.4,0.62) -- cycle;
+    \node[ktiny,anchor=east] at (6.3,0.2) {details of scope and plans};
+    \node[kdot=8pt] at (0.4,0) {}; \node[klab,below=3pt] at (0.4,0) {start};
+    \node[kdot=8pt] at (6.4,0) {}; \node[klab,below=3pt] at (6.4,0) {end};
+    \draw[kguide] (6.45,0.32) -- (6.95,0.32);
+    \node[fill=kristiania,text=white,rounded corners=2pt,font=\tiny\bfseries,inner sep=3pt] at (7.75,0.32) {unique result};
+  \end{tikzpicture}

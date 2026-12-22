@@ -1,0 +1,17 @@
+% BU5300_Lecture1_v1.10.tex: What project management is
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\tiny\bfseries,text=kristiania] at (0,0) {requirements};
+    \node[kdot=8pt] (pl) at (90:0.95) {};
+    \node[kdot=8pt] (ex) at (-30:0.95) {};
+    \node[kdot=8pt] (mc) at (210:0.95) {};
+    \node[klab,anchor=south] at (pl.north) {planning};
+    \node[klab,anchor=north west,inner sep=1pt] at (ex.south east) {executing};
+    \node[klab,anchor=north east,inner sep=1pt] at (mc.south west) {monitoring and controlling};
+    \draw[carr=30,shorten >=2pt,shorten <=2pt] (pl) to (ex);
+    \draw[carr=30,shorten >=2pt,shorten <=2pt] (ex) to (mc);
+    \draw[carr=30,shorten >=2pt,shorten <=2pt] (mc) to (pl);
+    \node[kring=8pt] (ini) at (-3.6,0.95) {}; \node[klab,anchor=east] at (ini.west) {initiating};
+    \node[kring=8pt] (clo) at (3.6,-0.475) {}; \node[klab,anchor=west] at (clo.east) {closing};
+    \draw[arr,kgrey,shorten >=2pt] (ini) -- (pl);
+    \draw[arr,kgrey,shorten <=2pt] (ex) -- (clo);
+  \end{tikzpicture}

@@ -1,0 +1,10 @@
+% BU5300_Lecture1_v1.10.tex: Why IT projects fail
+\begin{tikzpicture}
+    \begin{axis}[width=8.6cm,height=3.75cm,xbar,bar width=2.6pt,xmin=0,xmax=106,
+      symbolic y coords={{Risk management},{Development method},{Contractors},{Technology},{User involvement},{Requirements},{Staff},{Planning},{Senior management},{Objectives},{Execution and control}},ytick=data,
+      axis lines*=left,tick label style={font=\tiny},xtick={0,25,50,75,100},
+      point meta=rawx,nodes near coords={\pgfmathprintnumber{\pgfplotspointmeta}\,\%},nodes near coords align={horizontal},nodes near coords style={font=\tiny},
+      xlabel={Share of the studies that name the factor (n = 24)},xlabel style={font=\tiny,text=kgrey,yshift=3pt},enlarge y limits=0.06]
+      \addplot[fill=kristiania!70,draw=none] coordinates {(17,{Risk management}) (25,{Development method}) (46,{Contractors}) (58,{Technology}) (62,{User involvement}) (62,{Requirements}) (67,{Staff}) (79,{Planning}) (83,{Senior management}) (83,{Objectives}) (92,{Execution and control})};
+    \end{axis}
+  \end{tikzpicture}

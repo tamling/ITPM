@@ -1,0 +1,20 @@
+% BU5300_Lecture1_v1.10.tex: The project radar
+\begin{tikzpicture}[font=\scriptsize,x=0.19cm,y=0.19cm]
+    \foreach \r in {1,2,3,4}{\draw[kguide] (90:\r) -- (18:\r) -- (-54:\r) -- (-126:\r) -- (162:\r) -- cycle;}
+    \foreach \a in {90,18,-54,-126,162}{\draw[kguide] (0,0) -- (\a:4);}
+    \node[klab,anchor=south,inner sep=1pt] at (90:4.2) {unique conditions};
+    \node[klab,anchor=west,inner sep=1pt] at (18:4.3) {fixed start and end};
+    \node[klab,anchor=north west,inner sep=1pt] at (-54:4.1) {defined objectives};
+    \node[klab,anchor=north east,inner sep=1pt] at (-126:4.1) {limited budget and staff};
+    \node[klab,anchor=east,inner sep=1pt] at (162:4.3) {own organisation};
+    \fill[kgrey,opacity=0.25] (90:0.6) -- (18:3) -- (-54:4) -- (-126:3.4) -- (162:0.5) -- cycle;
+    \draw[kgrey,thick] (90:0.6) -- (18:3) -- (-54:4) -- (-126:3.4) -- (162:0.5) -- cycle;
+    \draw[kristiania!60,thick,dashed] (90:4) -- (18:0.6) -- (-54:1) -- (-126:0.6) -- (162:1.4) -- cycle;
+    \fill[kristiania,opacity=0.18] (90:3.9) -- (18:3.6) -- (-54:3.8) -- (-126:3.5) -- (162:3.6) -- cycle;
+    \draw[kristiania,very thick] (90:3.9) -- (18:3.6) -- (-54:3.8) -- (-126:3.5) -- (162:3.6) -- cycle;
+    \begin{scope}[shift={(20,2.2)}]
+      \draw[kristiania,very thick] (0,0) -- (3,0); \node[klab,anchor=west] at (3.5,0) {project};
+      \draw[kgrey,thick] (0,-2.4) -- (3,-2.4); \node[klab,anchor=west] at (3.5,-2.4) {work order};
+      \draw[kristiania!60,thick,dashed] (0,-4.8) -- (3,-4.8); \node[klab,anchor=west] at (3.5,-4.8) {open problem};
+    \end{scope}
+  \end{tikzpicture}

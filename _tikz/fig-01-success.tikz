@@ -1,0 +1,9 @@
+% BU5300_Lecture1_v1.10.tex: Success depends on the criterion
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \x/\p/\t in {0/26.1/{scope, time and cost\\met without changes},5.4/52.1/{rated 9 or 10\\on a scale from 0 to 10}}{
+      \fill[kristiania!12] (\x,0) circle (0.5);
+      \fill[kristiania] (\x,0) -- (\x,0.5) arc (90:{90-3.6*\p}:0.5) -- cycle;
+      \fill[white] (\x,0) circle (0.31);
+      \node[font=\tiny\bfseries,text=kristiania] at (\x,0) {\p\,\%};
+      \node[klab,anchor=west,align=left] at (\x+0.62,0) {\t};}
+  \end{tikzpicture}

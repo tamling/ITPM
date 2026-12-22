@@ -1,0 +1,10 @@
+% BU5300_Lecture1_v1.10.tex: The task
+\begin{tikzpicture}[font=\scriptsize,node distance=0.4cm]
+    \node[flowfill,minimum width=1.6cm,minimum height=0.5cm,align=center] (a) {theme,\\problem};
+    \node[flowfill,minimum width=1.6cm,minimum height=0.5cm,align=center,right=of a] (b) {business\\case};
+    \node[flowfill,minimum width=1.6cm,minimum height=0.5cm,align=center,right=of b] (c) {prototype\\v0.1};
+    \node[flowfill,minimum width=1.6cm,minimum height=0.5cm,align=center,right=of c] (d) {plan};
+    \node[flowfill,minimum width=1.6cm,minimum height=0.5cm,align=center,right=of d] (e) {build, test\\in sprints};
+    \node[flowdark,minimum width=1.6cm,minimum height=0.5cm,align=center,right=of e] (f) {product\\v1.0};
+    \foreach \u/\v in {a/b,b/c,c/d,d/e,e/f}{\draw[arr] (\u)--(\v);}
+  \end{tikzpicture}

@@ -1,0 +1,9 @@
+% BU5300_Lecture1_v1.10.tex: Agility as a concept
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\tiny\bfseries,text=kristiania] at (0,-0.08) {customer\\value};
+    \foreach \a [count=\i] in {90,-30,210}{\node[kdot=8pt] (c\i) at (\a:0.68) {};}
+    \node[klab,anchor=south] at (c1.north) {create change};
+    \node[klab,anchor=west] at (c2.east) {embrace change};
+    \node[klab,anchor=east] at (c3.west) {learn from change};
+    \foreach \i/\j in {1/2,2/3,3/1}{\draw[thick,kristiania,bend left=30,shorten >=2pt,shorten <=2pt] (c\i) to (c\j);}
+  \end{tikzpicture}

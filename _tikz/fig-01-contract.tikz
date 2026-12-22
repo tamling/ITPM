@@ -1,0 +1,7 @@
+% BU5300_Lecture1_v1.10.tex: What the project type changes
+\begin{tikzpicture}[font=\scriptsize]
+  \shade[left color=kristiania!15,right color=kristiania] (0,0) rectangle (7,0.3);
+  \node[anchor=east] at (-0.1,0.15) {fixed price};
+  \node[anchor=west] at (7.1,0.15) {time and materials};
+  \draw[kgrey,<-] (0,-0.25) -- (7,-0.25) node[midway,below,font=\tiny]{certainty of scope};
+\end{tikzpicture}

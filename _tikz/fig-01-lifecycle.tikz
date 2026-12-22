@@ -1,0 +1,11 @@
+% BU5300_Lecture1_v1.10.tex: The project lifecycle
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \x/\t/\d/\c/\tc in {0/Initiation/{business case}/kristiania!12/ink,2.9/Planning/{plans, baselines}/kristiania!28/ink,5.8/Execution/{build, control}/kristiania!50/ink,8.7/Closeout/{hand-over}/kristiania/white}{
+      \fill[\c] (\x,0) rectangle (\x+2.7,0.55);
+      \node[text=\tc,font=\scriptsize\bfseries] at (\x+1.35,0.275) {\t};
+      \node[ktiny,anchor=north] at (\x+1.35,-0.22) {\d};}
+    \foreach \x [count=\g] in {2.8,5.7,8.6}{
+      \node[diamond,fill=ink,draw=white,thick,inner sep=2.6pt] at (\x,0.275) {};
+      \node[ktiny,anchor=south] at (\x,0.6) {gate \g: Go or no-go};}
+    \draw[kgrey,->] (0,-0.12) -- (11.8,-0.12) node[right,ktiny]{time};
+  \end{tikzpicture}

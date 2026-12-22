@@ -1,0 +1,8 @@
+% BU5300_Lecture1_v1.10.tex: The triple constraint
+\begin{tikzpicture}[font=\footnotesize,scale=0.85]
+    \draw[kristiania,very thick] (0,0.85) -- (-1.45,-0.72) -- (1.45,-0.72) -- cycle;
+    \node[kristiania] at (0,1.13) {\textbf{Scope}};
+    \node[kristiania,anchor=east] at (-1.55,-0.8) {\textbf{Time}};
+    \node[kristiania,anchor=west] at (1.55,-0.8) {\textbf{Cost}};
+    \node[font=\scriptsize,text=kgrey] at (0,-0.2) {quality};
+  \end{tikzpicture}

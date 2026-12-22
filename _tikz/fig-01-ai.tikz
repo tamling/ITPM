@@ -1,0 +1,11 @@
+% BU5300_Lecture1_v1.10.tex: Artificial intelligence and generative AI
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kristiania,thick,fill=kristiania!5,rounded corners=3pt] (-5.0,-0.5) rectangle (5.0,0.5);
+    \draw[kristiania,thick,fill=kristiania!12,rounded corners=3pt] (-4.1,-0.38) rectangle (4.85,0.38);
+    \draw[kristiania,thick,fill=kristiania!22,rounded corners=3pt] (-1.6,-0.27) rectangle (4.7,0.27);
+    \draw[kristiania,thick,fill=kristiania,rounded corners=3pt] (0.6,-0.16) rectangle (4.55,0.16);
+    \node at (-4.55,0) {AI};
+    \node at (-2.85,0) {machine learning};
+    \node at (-0.5,0) {deep learning};
+    \node[text=white] at (2.575,0) {generative AI};
+  \end{tikzpicture}

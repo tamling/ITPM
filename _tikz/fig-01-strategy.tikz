@@ -1,0 +1,10 @@
+% BU5300_Lecture1_v1.10.tex: What a business strategy is
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania,opacity=0.20] (0,0.32) circle (0.6);
+    \fill[kgrey,opacity=0.16] (-0.52,-0.32) circle (0.6);
+    \fill[kristiania!50,opacity=0.20] (0.52,-0.32) circle (0.6);
+    \node[klab] at (0,0.62) {position};
+    \node[klab,anchor=east] at (-1.17,-0.4) {trade-offs};
+    \node[klab,anchor=west] at (1.17,-0.4) {fit};
+    \node[font=\tiny\bfseries,text=kristiania] at (0,-0.1) {strategy};
+  \end{tikzpicture}

@@ -1,0 +1,244 @@
+::: {#exr-01-radar-interactive}
+## Work order, open problem or project, interactive
+
+Sort each idea by the profile it shows on the project radar. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "w",
+   "label": "Work order"
+  },
+  {
+   "id": "o",
+   "label": "Open problem"
+  },
+  {
+   "id": "p",
+   "label": "Project"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Replace ten laptops from the approved list by Friday",
+   "b": "w"
+  },
+  {
+   "t": "Set up the usual accounts for a new employee",
+   "b": "w"
+  },
+  {
+   "t": "\"Something should be done about our customer data\"",
+   "b": "o"
+  },
+  {
+   "t": "\"Could AI help us somehow?\"",
+   "b": "o"
+  },
+  {
+   "t": "Build a booking app by June, with a fixed budget and a team of its own",
+   "b": "p"
+  },
+  {
+   "t": "Move the case-handling system to a new platform by a set date, with its own budget and staff",
+   "b": "p"
+  }
+ ],
+ "explain": "A work order has a clear objective, end and budget but is routine. An open problem is novel but has no defined objectives or limits yet. A project scores high on all five criteria.",
+ "ref": "sec-01-what-a-project-is",
+ "reflabel": "What a project is"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-01-lifecycle-interactive}
+## The phases of the lifecycle, interactive
+
+Click the steps of the predictive lifecycle in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Write the business case",
+  "Go or no-go on the business case",
+  "Authorise the project with a charter",
+  "Set the baselines for scope, time and cost",
+  "Build the result and control changes",
+  "Hand the result over to operations"
+ ],
+ "explain": "Initiation ends with the first gate, on the business case; the charter then authorises the project. Planning sets the baselines, execution builds, closeout hands over.",
+ "ref": "sec-01-lifecycle-and-constraints",
+ "reflabel": "Lifecycle and constraints",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-01-approaches-interactive}
+## Predictive or adaptive, interactive
+
+Sort each statement to the approach it describes. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "p",
+   "label": "Predictive"
+  },
+  {
+   "id": "a",
+   "label": "Adaptive"
+  }
+ ],
+ "chips": [
+  {
+   "t": "The whole solution is delivered at the end",
+   "b": "p"
+  },
+  {
+   "t": "Change is formal and costly",
+   "b": "p"
+  },
+  {
+   "t": "Suits stable, well-defined requirements",
+   "b": "p"
+  },
+  {
+   "t": "Planning is rolling, per iteration",
+   "b": "a"
+  },
+  {
+   "t": "The customer is involved continuously",
+   "b": "a"
+  },
+  {
+   "t": "Progress is shown in demos and on visible boards",
+   "b": "a"
+  }
+ ],
+ "explain": "A predictive approach plans the whole project up front; an adaptive approach plans in short cycles and expects requirements to change.",
+ "ref": "sec-01-approaches",
+ "reflabel": "Approaches to managing projects"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-01-swot-interactive}
+## Sorting a SWOT analysis, interactive
+
+Sort each item for the STN app. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "s",
+   "label": "Strength"
+  },
+  {
+   "id": "w",
+   "label": "Weakness"
+  },
+  {
+   "id": "o",
+   "label": "Opportunity"
+  },
+  {
+   "id": "t",
+   "label": "Threat"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Business experts in the team",
+   "b": "s"
+  },
+  {
+   "t": "Requires an internet connection",
+   "b": "w"
+  },
+  {
+   "t": "Limited to Oslo",
+   "b": "w"
+  },
+  {
+   "t": "Clear need in a growing market",
+   "b": "o"
+  },
+  {
+   "t": "Potential local users",
+   "b": "o"
+  },
+  {
+   "t": "Competitors",
+   "b": "t"
+  },
+  {
+   "t": "Technology change",
+   "b": "t"
+  }
+ ],
+ "explain": "Strengths and weaknesses are internal, opportunities and threats are external.",
+ "ref": "sec-01-strategy",
+ "reflabel": "Business strategy and information systems"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-01-ai-rules-interactive}
+## What may go into a prompt, interactive
+
+Select everything the course rules allow. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "Your own user stories for the product",
+   "ok": true
+  },
+  {
+   "t": "Invented test data",
+   "ok": true
+  },
+  {
+   "t": "The names of the people who tested your product",
+   "ok": false
+  },
+  {
+   "t": "A confidential report from your employer",
+   "ok": false
+  },
+  {
+   "t": "A copyrighted article, without permission",
+   "ok": false
+  }
+ ],
+ "explain": "Personal data, confidential material and copyrighted material without permission never go into a prompt; test data is invented.",
+ "ref": "sec-01-course-project",
+ "reflabel": "The course project"
+}
+</script>
+</div>
+```
+:::

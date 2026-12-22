@@ -1,0 +1,9 @@
+% BU5300_Lecture1_v1.10.tex: Sustainability, equality and diversity
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania] (-0.2,0.45) -- (7.8,0.45) -- (3.8,0.7) -- cycle;
+    \node[text=white,font=\tiny\bfseries] at (3.8,0.52) {product};
+    \foreach \x/\c/\t in {0/kristiania!15/environmental,2.65/kristiania!30/social,5.3/kristiania!15/economic}{
+      \fill[\c] (\x,0.07) rectangle (\x+2.3,0.4);
+      \node[klab] at (\x+1.15,0.235) {\t};}
+    \fill[kgrey!35] (-0.2,0) rectangle (7.8,0.07);
+  \end{tikzpicture}
