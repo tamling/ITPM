@@ -23,3 +23,4 @@ by name or handle.
 - Further reading per chapter added from the reading list v1.7.
 - Chapters 1-5 and 7-11 rewritten in connected prose after the lecturer's
   review; facts, figures, tables and sources unchanged. Chapter 6 kept as it is.
+- Chapter 1 released by the lecturer; AI-draft note removed there.

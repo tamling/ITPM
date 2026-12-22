@@ -1,5 +1,3 @@
-{{< include ../includes/ai-note.qmd >}}
-
 # Projects, project types and business strategy {#sec-01-projects-and-business-strategy}
 
 ::: {.callout-note}
