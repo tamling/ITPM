@@ -57,7 +57,7 @@ questions:
     type: applied
     section: sec-03-predictive
     difficulty: basic
-    text: "A fellow student writes: \"Royce (1970) invented the waterfall model and recommended it for large projects.\" Correct the sentence in two or three sentences."
+    text: "A fellow student writes: \"Royce invented the waterfall model and recommended it for large projects.\" Correct the sentence in two or three sentences."
     sample_answer: "Royce described the sequence but called it risky and wrote that it invites failure, because testing comes last. He proposed remedies such as a pilot run and the involvement of the customer. The word waterfall does not appear in the paper."
 
   - id: q6

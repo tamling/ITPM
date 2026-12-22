@@ -1,0 +1,215 @@
+# Bibliography for the whole script, in CSL YAML. Quarto formats citations
+# and reference lists from it in APA 7 (apa.csl). One entry per source,
+# sorted by id. Titles are written in APA sentence case; they are printed
+# as typed. Keys starting with "x-" are notes for the editors and are not
+# printed: x-missing lists fields that still have to be checked against the
+# course reading list.
+references:
+- id: beck2001
+  type: webpage
+  author: [{family: Beck}]
+  issued: {date-parts: [[2001]]}
+  title: Manifesto for agile software development
+  URL: https://agilemanifesto.org/
+  x-missing: [given names, co-authors]
+- id: birrell1985
+  type: book
+  author: [{family: Birrell}, {family: Ould}]
+  issued: {date-parts: [[1985]]}
+  title: A practical handbook for software development
+  publisher: Cambridge University Press
+  x-missing: [given names]
+- id: boehm1988
+  type: article-journal
+  author: [{family: Boehm}]
+  issued: {date-parts: [[1988]]}
+  container-title: Computer
+  volume: 21
+  issue: 5
+  page: 61-72
+  x-missing: [given names, title, DOI]
+- id: boehm2001
+  type: article-journal
+  author: [{family: Boehm}, {family: Basili}]
+  issued: {date-parts: [[2001]]}
+  title: Software defect reduction top 10 list
+  container-title: Computer
+  volume: 34
+  issue: 1
+  page: 135-137
+  x-missing: [given names, DOI]
+- id: bygstad2017
+  type: article-journal
+  author: [{family: Bygstad}]
+  issued: {date-parts: [[2017]]}
+  title: "Generative innovation: A comparison of lightweight and heavyweight IT"
+  container-title: Journal of Information Technology
+  volume: 32
+  issue: 2
+  page: 180-193
+  x-missing: [given names, DOI]
+- id: cadle2008
+  type: book
+  author: [{family: Cadle}, {family: Yeates}]
+  issued: {date-parts: [[2008]]}
+  x-missing: [given names, title, edition, publisher]
+- id: gao2014
+  type: report
+  author: [{literal: Government Accountability Office}]
+  issued: {date-parts: [[2014, 7]]}
+  number: GAO-14-694
+  x-missing: [title, URL]
+- id: github-issues
+  type: webpage
+  author: [{literal: GitHub}]
+  title: About issues
+  container-title: GitHub Docs
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: github-linking
+  type: webpage
+  author: [{literal: GitHub}]
+  title: Linking a pull request to an issue
+  container-title: GitHub Docs
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: github-protected-branches
+  type: webpage
+  author: [{literal: GitHub}]
+  title: About protected branches
+  container-title: GitHub Docs
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: github-pull-requests
+  type: webpage
+  author: [{literal: GitHub}]
+  title: Pull requests
+  container-title: GitHub Docs
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: github-releases
+  type: webpage
+  author: [{literal: GitHub}]
+  title: About releases
+  container-title: GitHub Docs
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: griffiths2026
+  type: post-weblog
+  author: [{family: Griffiths}]
+  issued: {date-parts: [[2026, 9, 2]]}
+  container-title: PMI blog
+  x-missing: [given names, title, URL]
+- id: humble2017
+  type: article-journal
+  author: [{family: Humble}]
+  issued: {date-parts: [[2017]]}
+  title: Continuous delivery sounds great, but will it work here?
+  container-title: ACM Queue
+  volume: 15
+  issue: 6
+  x-missing: [given names, pages, DOI]
+- id: kodukula2025
+  type: book
+  author: [{family: Kodukula}, {family: Vinueza}]
+  issued: {date-parts: [[2025]]}
+  x-missing: [given names, title, publisher]
+- id: kuhrmann2022
+  type: article-journal
+  author: [{family: Kuhrmann}]
+  issued: {date-parts: [[2022]]}
+  container-title: IEEE Transactions on Software Engineering
+  volume: 48
+  issue: 9
+  page: 3523-3539
+  x-missing: [given names, co-authors (47 authors; APA lists the first 19, an ellipsis and the last), title, DOI]
+- id: oig2016
+  type: report
+  author: [{literal: Office of Inspector General}]
+  issued: {date-parts: [[2016, 2]]}
+  number: OEI-06-14-00350
+  publisher: U.S. Department of Health and Human Services
+  x-missing: [title, URL]
+- id: pearce2025
+  type: article-journal
+  author: [{family: Pearce}, {family: Ahmad}, {family: Tan}, {family: Dolan-Gavitt}, {family: Karri}]
+  issued: {date-parts: [[2025]]}
+  container-title: Communications of the ACM
+  volume: 68
+  issue: 2
+  x-missing: [given names, title, pages, DOI]
+- id: pmi2017
+  type: book
+  author: [{literal: Project Management Institute}, {literal: Agile Alliance}]
+  issued: {date-parts: [[2017]]}
+  title: Agile practice guide
+  publisher: Project Management Institute
+  x-missing: [check publisher line]
+- id: radice1985
+  type: article-journal
+  author: [{family: Radice}, {family: Roth}, {family: "O'Hara"}, {family: Ciarfella}]
+  issued: {date-parts: [[1985]]}
+  title: A programming process architecture
+  container-title: IBM Systems Journal
+  volume: 24
+  issue: 2
+  page: 79-90
+  x-missing: [given names, DOI]
+- id: rajlich2000
+  type: article-journal
+  author: [{family: Rajlich}, {family: Bennett}]
+  issued: {date-parts: [[2000]]}
+  title: A staged model for the software life cycle
+  container-title: Computer
+  volume: 33
+  issue: 7
+  page: 66-71
+  x-missing: [given names, DOI]
+- id: reiff2022
+  type: article-journal
+  author: [{family: Reiff, given: J.}, {family: Schlegel, given: D.}]
+  issued: {date-parts: [[2022]]}
+  title: "Hybrid project management: A systematic literature review"
+  container-title: International Journal of Information Systems and Project Management
+  volume: 10
+  issue: 2
+  page: 45-63
+  DOI: 10.12821/ijispm100203
+- id: royce1970
+  type: paper-conference
+  author: [{family: Royce}]
+  issued: {date-parts: [[1970]]}
+  container-title: Proceedings of IEEE WESCON
+  page: 328-338
+  x-missing: [given names, title, "pages are those of the reprint"]
+- id: sarkar2025
+  type: paper-conference
+  author: [{family: Sarkar}, {family: Drosos}]
+  issued: {date-parts: [[2025]]}
+  x-missing: [given names, title, proceedings title (PPIG), pages 87-111 to confirm, URL]
+- id: schwaber2020
+  type: book
+  author: [{family: Schwaber}, {family: Sutherland}]
+  issued: {date-parts: [[2020]]}
+  title: The Scrum guide
+  x-missing: [given names, subtitle, URL]
+- id: stray2025
+  type: paper-conference
+  author: [{family: Stray}, {family: Moe}, {family: Ganeshan}, {family: Kobbenes}]
+  issued: {date-parts: [[2025]]}
+  title: Generative AI and developer workflows
+  container-title: Proceedings of the 58th Hawaii International Conference on System Sciences
+  page: 7381-7390
+  URL: https://hdl.handle.net/10125/109735
+  x-missing: [given names, full title to confirm]
+- id: weber2024
+  type: article-journal
+  author: [{family: Weber}, {family: Brandmaier}, {family: Schmidt}, {family: Mayer}]
+  issued: {date-parts: [[2024]]}
+  container-title: Proceedings of the ACM on Human-Computer Interaction
+  x-missing: [given names, title, volume, issue (EICS), article number 256, DOI]
+- id: wieczorrek2011
+  type: book
+  author: [{family: Wieczorrek}, {family: Mertens}]
+  issued: {date-parts: [[2011]]}
+  x-missing: [given names, title, edition, publisher]

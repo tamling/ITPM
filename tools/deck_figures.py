@@ -7,8 +7,8 @@ the path to the .tex file is an argument:
     python3 tools/deck_figures.py path/to/BU5300_Lecture1_v1.10.tex 01
     sh _tikz/build.sh 01
 
-Which frame becomes which figure is listed in tools/figures.json:
-{"01": {"fig-01-slug": "Frame title", ...}}. A frame title that is missing,
+Which frame becomes which figure is listed per chapter in
+tools/figures/NN.json: {"fig-NN-slug": "Frame title", ...}. A frame title that is missing,
 ambiguous or without a tikzpicture stops the script. The TikZ code is copied
 unchanged; only the frame around it (scaling, caption line) is dropped.
 """
@@ -28,7 +28,7 @@ def frames(tex):
 
 def main():
     deck, chapter = pathlib.Path(sys.argv[1]), sys.argv[2]
-    wanted = json.loads((ROOT / "tools/figures.json").read_text())[chapter]
+    wanted = json.loads((ROOT / f"tools/figures/{chapter}.json").read_text())
     found = list(frames(deck.read_text()))
     for name, title in wanted.items():
         hits = [body for t, body in found if t == title]

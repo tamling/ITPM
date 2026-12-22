@@ -9,7 +9,11 @@ cd "$(dirname "$0")"
 # Optional argument: a chapter number, e.g. "sh build.sh 01"
 for f in fig-${1:-}*.tikz; do
   n="${f%.tikz}"
-  { cat preamble.tex; cat "$f"; printf '\\end{document}\n'; } > "/tmp/$n.tex"
+  # preamble.tex ends with \begin{document}; macros that only one chapter
+  # needs can live in preamble-NN.tex and are put in before that line
+  c="$(echo "$n" | cut -c5-6)"
+  { grep -v '^\\begin{document}' preamble.tex; [ -f "preamble-$c.tex" ] && cat "preamble-$c.tex"
+    printf '\\begin{document}\n'; cat "$f"; printf '\\end{document}\n'; } > "/tmp/$n.tex"
   pdflatex -interaction=batchmode -halt-on-error -output-directory /tmp "/tmp/$n.tex" >/dev/null
   pdftocairo -svg "/tmp/$n.pdf" "../chapters/figures/$n.svg"
   # 4x the display size (the viewBox stays, so it scales losslessly);

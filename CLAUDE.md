@@ -5,8 +5,14 @@
 >   §4.2 ("wording preserved exactly") therefore cannot apply: The chapters
 >   are connected text written from the slides and notes. Nothing is added
 >   that the deck does not support; page numbers are kept.
-> - Work goes chapter by chapter (§1). Chapters 1 to 3 are drafted and wait
->   for review; no further chapter without an explicit release.
+> - All eleven chapters were released for drafting (December 2026). They
+>   stay marked as AI drafts until the lecturer has reviewed them.
+> - Citations are APA 7 and generated: Sources live in `references.yaml`
+>   (CSL YAML), chapters cite with keys (`[@key, p. 12]`), `apa.csl` formats
+>   in-text citations and the reference list at the end of each chapter.
+>   Never type a citation or reference by hand in a chapter. Add no
+>   bibliographic data from memory; `x-missing` on an entry lists what still
+>   has to be checked.
 > - `legacy/` does not exist: This repo is public and the decks carry
 >   internal notes. Never commit a deck or quote internal notes.
 > - Answers are not in the chapters; keys live in `answers/` (not rendered).

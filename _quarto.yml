@@ -27,8 +27,31 @@ book:
     - chapters/01-projects-and-business-strategy.qmd
     - chapters/02-business-case-and-organisation.qmd
     - chapters/03-development-lifecycles.qmd
+    - chapters/04-agile-development.qmd
+    - chapters/05-project-profile-and-planning.qmd
+    - chapters/06-requirements-and-estimating.qmd
+    - chapters/07-monitoring-control-and-reporting.qmd
+    - chapters/08-quality-and-risk.qmd
+    - chapters/09-stakeholders-and-leadership.qmd
+    - chapters/10-change-and-leadership.qmd
+    - chapters/11-summary-and-exam-preparation.qmd
   appendices:
     - appendix/how-to-annotate.qmd
+# Citations: Every source is one entry in references.yaml; Quarto prints
+# in-text citations and the reference list of each chapter in APA 7.
+bibliography:
+  - references.yaml
+  - refs/04.yaml
+  - refs/05.yaml
+  - refs/06.yaml
+  - refs/07.yaml
+  - refs/08.yaml
+  - refs/09.yaml
+  - refs/10.yaml
+  - refs/11.yaml
+csl: apa.csl
+link-citations: true
+
 format:
   html:
     # Light/dark theme pair: every page gets the dark-mode toggle.
