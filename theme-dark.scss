@@ -27,3 +27,8 @@ p > img {
 @media (max-width: 576px) {
   main .table { display: block; overflow-x: auto; }
 }
+
+// APA 7: English translations of titles stand upright in italic titles
+.csl-entry .nodecor { font-style: normal; }
+// Long links in the reference lists wrap on phones
+.csl-entry { overflow-wrap: anywhere; }

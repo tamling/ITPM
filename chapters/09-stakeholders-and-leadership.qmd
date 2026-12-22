@@ -599,5 +599,4 @@ Before the next chapter, read Chapter 20 of Cadle and Yeates [-@cadle2008], Kodu
 
 ## References {#sec-09-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>

@@ -613,5 +613,4 @@ Chapter 11 summarises the course and prepares the exam. Before it, read the exam
 
 ## References {#sec-10-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>

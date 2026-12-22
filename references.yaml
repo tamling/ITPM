@@ -5,15 +5,155 @@
 # printed: x-check says how far the record was confirmed by web search
 # (verified, partial, not-found), x-missing lists fields that are still open.
 references:
+- id: abdelhamid1988
+  type: article-journal
+  author: [{family: Abdel-Hamid, given: Tarek K.}]
+  issued: {date-parts: [[1988]]}
+  title: 'Understanding the "90% syndrome" in software project management: A simulation-based case study'
+  container-title: Journal of Systems and Software
+  volume: 8
+  issue: 4
+  page: 319-330
+  DOI: 10.1016/0164-1212(88)90015-5
+  x-check: verified
 - id: abgeordnetenhaus2021
   type: report
   author: [{literal: Abgeordnetenhaus von Berlin}]
   issued: {date-parts: [[2021]]}
-  title: Bericht des 2. Untersuchungsausschusses
+  title: Bericht des 2. Untersuchungsausschusses <span class="nodecor">[Report of the 2nd committee of inquiry]</span>
   number: Drucksache 18/4010
   URL: https://www.parlament-berlin.de/ados/18/IIIPlen/vorgang/d18-4010.pdf
   x-check: partial
   x-missing: [full wording of the title page]
+- id: adair1973
+  type: book
+  author: [{family: Adair, given: John}]
+  issued: {date-parts: [[1973]]}
+  title: Action-centred leadership
+  publisher: McGraw-Hill
+  x-check: verified
+- id: akershus2025
+  type: report
+  author: [{literal: Akershus fylkeskommune}]
+  issued: {date-parts: [[2025, 11, 12]]}
+  title: Fornebubanen – orientering om forsinket fremdrift og økt kostnadsprognose <span class="nodecor">[The Fornebu Line – briefing on delayed progress and increased cost forecast]</span>
+  number: 2025/12021-4
+  genre: Letter
+  URL: https://afk.no/_f/p104/i1beb9328-349c-47b0-abcd-9a95dfc9896d/fornebubanen-orientering-om-forsinket-fremdrift-og-okt-kostnadsprognose.pdf
+  x-check: verified
+  language: 'no'
+- id: alami2023
+  type: article-journal
+  author: [{family: Alami, given: Adam}, {family: Zahedi, given: Mansooreh}, {family: Krancher, given: Oliver}]
+  issued: {date-parts: [[2023]]}
+  title: Antecedents of psychological safety in agile software development teams
+  container-title: Information and Software Technology
+  volume: 162
+  number: '107267'
+  DOI: 10.1016/j.infsof.2023.107267
+  x-check: verified
+- id: alami2024
+  type: article-journal
+  author: [{family: Alami, given: Adam}, {family: Zahedi, given: Mansooreh}, {family: Krancher, given: Oliver}]
+  issued: {date-parts: [[2024]]}
+  title: The role of psychological safety in promoting software quality in agile teams
+  container-title: Empirical Software Engineering
+  volume: 29
+  issue: 5
+  number: '119'
+  DOI: 10.1007/s10664-024-10512-1
+  x-check: verified
+- id: albrecht1979
+  type: paper-conference
+  author: [{family: Albrecht, given: Allan J.}]
+  issued: {date-parts: [[1979]]}
+  title: Measuring application development productivity
+  container-title: Proceedings of the Joint SHARE/GUIDE/IBM Application Development Symposium
+  page: 83-92
+  publisher: IBM Corporation
+  x-check: verified
+- id: alexander2005
+  type: article-journal
+  author: [{family: Alexander, given: Ian F.}]
+  issued: {date-parts: [[2005]]}
+  title: 'A taxonomy of stakeholders: Human roles in system development'
+  container-title: International Journal of Technology and Human Interaction
+  volume: 1
+  issue: 1
+  page: 23-59
+  DOI: 10.4018/jthi.2005010102
+  x-check: verified
+- id: apm-nd
+  type: webpage
+  author: [{literal: Association for Project Management}]
+  accessed: {date-parts: [[2026, 12]]}
+  title: What is resource optimisation?
+  URL: https://apm.org.uk/resources/what-is-project-management/what-is-resource-optimisation
+  x-check: verified
+- id: atlassian-nd-a
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Configure columns
+  container-title: Atlassian Support
+  URL: https://support.atlassian.com/jira-software-cloud/docs/configure-columns/
+  x-check: verified
+- id: atlassian-nd-b
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Configure how your board estimates and tracks work
+  container-title: Atlassian Support
+  URL: https://support.atlassian.com/jira-software-cloud/docs/configure-estimation-and-tracking/
+  x-check: verified
+- id: atlassian-nd-c
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Enable estimation
+  container-title: Atlassian Support
+  URL: https://support.atlassian.com/jira-software-cloud/docs/enable-estimation/
+  x-check: verified
+- id: atlassian-nd-d
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Sprint retrospectives
+  container-title: Atlassian Team Playbook
+  URL: https://www.atlassian.com/team-playbook/plays/retrospective
+  x-check: verified
+- id: atlassian-nd-e
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Start a sprint in company-managed spaces
+  container-title: Atlassian Support
+  URL: https://support.atlassian.com/jira-software-cloud/docs/plan-a-sprint/
+  x-check: verified
+- id: atlassian-nd-f
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Use your scrum backlog
+  container-title: Atlassian Support
+  URL: https://support.atlassian.com/jira-software-cloud/docs/use-your-scrum-backlog/
+  x-check: verified
+- id: atlassian-nd-g
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: View and understand the burndown chart
+  container-title: Atlassian Support
+  URL: https://support.atlassian.com/jira-software-cloud/docs/view-and-understand-the-burndown-chart/
+  x-check: verified
+- id: atlassian-nd-h
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: View and understand the velocity chart
+  container-title: Atlassian Support
+  URL: https://support.atlassian.com/jira-software-cloud/docs/view-and-understand-the-velocity-chart/
+  x-check: verified
 - id: atlassian-nd-i
   type: webpage
   author: [{literal: Atlassian}]
@@ -22,13 +162,51 @@ references:
   container-title: Atlassian Support
   URL: https://support.atlassian.com/jira-software-cloud/docs/what-is-a-jira-software-project/
   x-check: verified
+- id: atlassian-nd-j
+  type: webpage
+  author: [{literal: Atlassian}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: What is the sprint burndown report?
+  container-title: Atlassian Support
+  URL: https://support.atlassian.com/jira-software-cloud/docs/what-is-the-sprint-burndown-report/
+  x-check: verified
+- id: baccarini1999
+  type: article-journal
+  author: [{family: Baccarini, given: David}]
+  issued: {date-parts: [[1999]]}
+  title: The logical framework method for defining project success
+  container-title: Project Management Journal
+  volume: 30
+  issue: 4
+  page: 25-32
+  DOI: 10.1177/875697289903000405
+  x-check: verified
 - id: bamberg2019
   type: book
   author: [{family: Bamberg, given: Günter}, {family: Coenenberg, given: Adolf G.}, {family: Krapp, given: Michael}]
   issued: {date-parts: [[2019]]}
-  title: Betriebswirtschaftliche Entscheidungslehre
+  title: Betriebswirtschaftliche Entscheidungslehre <span class="nodecor">[Business decision theory]</span>
   edition: 16
   publisher: Verlag Franz Vahlen
+  x-check: verified
+- id: banenor2019
+  type: webpage
+  author: [{literal: Bane NOR}]
+  issued: {date-parts: [[2019, 1, 24]]}
+  title: Åpning av Follobanen utsettes ett år til desember 2022 <span class="nodecor">[Opening of the Follo Line postponed by one year to December 2022]</span>
+  container-title: NTB Kommunikasjon
+  genre: Press release
+  URL: https://kommunikasjon.ntb.no/pressemelding/17859611/apning-av-follobanen-utsettes-ett-ar-til-desember-2022?publisherId=11953034
+  x-check: verified
+- id: barcaui2023
+  type: article-journal
+  author: [{family: Barcaui, given: André}, {family: Monat, given: André}]
+  issued: {date-parts: [[2023]]}
+  title: Who is better in project planning? Generative artificial intelligence or project managers?
+  container-title: Project Leadership and Society
+  volume: 4
+  number: '100101'
+  DOI: 10.1016/j.plas.2023.100101
   x-check: verified
 - id: beck2001
   type: webpage
@@ -37,12 +215,82 @@ references:
   title: Manifesto for agile software development
   URL: https://agilemanifesto.org/
   x-check: verified
+- id: beecham2008
+  type: article-journal
+  author: [{family: Beecham, given: Sarah}, {family: Baddoo, given: Nathan}, {family: Hall, given: Tracy}, {family: Robinson, given: Hugh}, {family: Sharp, given: Helen}]
+  issued: {date-parts: [[2008]]}
+  title: 'Motivation in software engineering: A systematic literature review'
+  container-title: Information and Software Technology
+  volume: 50
+  issue: 9-10
+  page: 860-878
+  DOI: 10.1016/j.infsof.2007.09.004
+  x-check: verified
+- id: bernhardt2022
+  type: chapter
+  author: [{family: Bernhardt, given: Hulda Brastad}]
+  editor: [{family: Mikalef, given: Patrick}, {family: Parmiggiani, given: Elena}]
+  issued: {date-parts: [[2022]]}
+  title: 'Digital transformation in NAV IT 2016–2020: Key factors for the journey of change'
+  container-title: Digital transformation in Norwegian enterprises
+  page: 115-134
+  publisher: Springer
+  DOI: 10.1007/978-3-031-05276-7_7
+  x-check: verified
+- id: beyer2016
+  type: book
+  editor: [{family: Beyer, given: Betsy}, {family: Jones, given: Chris}, {family: Petoff, given: Jennifer}, {family: Murphy, given: Niall Richard}]
+  issued: {date-parts: [[2016]]}
+  title: 'Site reliability engineering: How Google runs production systems'
+  publisher: O'Reilly Media
+  x-check: verified
 - id: birrell1985
   type: book
   author: [{family: Birrell, given: N. D.}, {family: Ould, given: Martyn A.}]
   issued: {date-parts: [[1985]]}
   title: A practical handbook for software development
   publisher: Cambridge University Press
+  x-check: verified
+- id: blut2022
+  type: article-journal
+  author: [{family: Blut, given: Markus}, {family: Chong, given: Alain Yee Loong}, {family: Tsiga, given: Zayyad}, {family: Venkatesh, given: Viswanath}]
+  issued: {date-parts: [[2022]]}
+  title: 'Meta-analysis of the unified theory of acceptance and use of technology (UTAUT): Challenging its validity and charting a research agenda in the red ocean'
+  container-title: Journal of the Association for Information Systems
+  volume: 23
+  issue: 1
+  page: 13-95
+  DOI: 10.17705/1jais.00719
+  x-check: partial
+  x-missing: [spelling of third author's family name]
+- id: boehm1981
+  type: book
+  author: [{family: Boehm, given: Barry W.}]
+  issued: {date-parts: [[1981]]}
+  title: Software engineering economics
+  publisher: Prentice-Hall
+  x-check: verified
+- id: boehm1984
+  type: article-journal
+  author: [{family: Boehm, given: Barry W.}]
+  issued: {date-parts: [[1984]]}
+  title: Software engineering economics
+  container-title: IEEE Transactions on Software Engineering
+  volume: SE-10
+  issue: 1
+  page: 4-21
+  DOI: 10.1109/TSE.1984.5010193
+  x-check: verified
+- id: boehm1984b
+  type: article-journal
+  author: [{family: Boehm, given: Barry W.}]
+  issued: {date-parts: [[1984]]}
+  title: Verifying and validating software requirements and design specifications
+  container-title: IEEE Software
+  volume: 1
+  issue: 1
+  page: 75-88
+  DOI: 10.1109/MS.1984.233702
   x-check: verified
 - id: boehm1988
   type: article-journal
@@ -54,6 +302,17 @@ references:
   issue: 5
   page: 61-72
   DOI: 10.1109/2.59
+  x-check: verified
+- id: boehm1991
+  type: article-journal
+  author: [{family: Boehm, given: Barry W.}]
+  issued: {date-parts: [[1991]]}
+  title: 'Software risk management: Principles and practices'
+  container-title: IEEE Software
+  volume: 8
+  issue: 1
+  page: 32-41
+  DOI: 10.1109/52.62930
   x-check: verified
 - id: boehm2001
   type: article-journal
@@ -77,6 +336,64 @@ references:
   page: 17-26
   DOI: 10.1016/j.ijproman.2019.09.009
   x-check: verified
+- id: brooks1987
+  type: article-journal
+  author: [{family: Brooks, given: Frederick P., suffix: Jr.}]
+  issued: {date-parts: [[1987]]}
+  title: 'No silver bullet: Essence and accidents of software engineering'
+  container-title: Computer
+  volume: 20
+  issue: 4
+  page: 10-19
+  DOI: 10.1109/MC.1987.1663532
+  x-check: verified
+- id: brooks1995
+  type: book
+  author: [{family: Brooks, given: Frederick P., suffix: Jr.}]
+  issued: {date-parts: [[1995]]}
+  title: 'The mythical man-month: Essays on software engineering'
+  edition: 2
+  publisher: Addison-Wesley
+  x-check: verified
+- id: broomandi2026
+  type: paper-conference
+  author: [{family: Broomandi, given: Fateme}, {family: Christensen, given: Emily Laue}, {family: Paasivaara, given: Maria}]
+  editor: [{family: Goldman, given: Alfredo}, {family: Marczak, given: Sabrina}, {family: Tonin, given: Graziela Simone}, {family: Bassi, given: Dairton}, {family: da Silva, given: Tiago Silva}, {family: Schön, given: Eva-Maria}, {family: Neumann, given: Michael}, {family: Pinna, given: Andrea}]
+  issued: {date-parts: [[2026]]}
+  title: What shapes hybrid work preferences and behaviors in agile software engineering?
+  container-title: Agile processes in software engineering and extreme programming
+  volume: 578
+  page: 73-89
+  publisher: Springer
+  DOI: 10.1007/978-3-032-22375-3_5
+  x-check: verified
+  collection-title: Lecture Notes in Business Information Processing
+  collection-number: 578
+- id: bu5300-2027b
+  type: webpage
+  author: [{literal: Høyskolen Kristiania}]
+  issued: {date-parts: [[2027]]}
+  title: 'BU5300 IT Project Management: Exam description 2027'
+  container-title: Canvas
+  x-missing: [exact title, URL]
+- id: bu5300-2027c
+  type: webpage
+  author: [{literal: Høyskolen Kristiania}]
+  issued: {date-parts: [[2027]]}
+  title: 'BU5300 IT Project Management: Guidance for students 2027'
+  container-title: Canvas
+  x-missing: [exact title, URL]
+- id: burnes2020
+  type: article-journal
+  author: [{family: Burnes, given: Bernard}]
+  issued: {date-parts: [[2020]]}
+  title: The origins of Lewin's three-step model of change
+  container-title: The Journal of Applied Behavioral Science
+  volume: 56
+  issue: 1
+  page: 32-59
+  DOI: 10.1177/0021886319892685
+  x-check: verified
 - id: bygstad2017
   type: article-journal
   author: [{family: Bygstad, given: Bendik}]
@@ -96,6 +413,45 @@ references:
   edition: 5
   publisher: Pearson Prentice Hall
   x-check: verified
+- id: calikli2025
+  type: article-journal
+  author: [{family: Çalıklı, given: Gül}, {family: Alhamed, given: Mohammed}]
+  issued: {date-parts: [[2025]]}
+  title: 'Impact of request formats on effort estimation: Are LLMs different than humans?'
+  container-title: Proceedings of the ACM on Software Engineering
+  volume: 2
+  issue: FSE
+  number: FSE051
+  DOI: 10.1145/3715771
+  x-check: verified
+- id: canlas2026
+  type: article-journal
+  author: [{family: Canlas, given: Carl Lorenz M.}]
+  issued: {date-parts: [[2026]]}
+  title: 'Artificial intelligence in agile IT project management: A SWOT analysis'
+  container-title: International Journal of Information Systems and Project Management
+  volume: 14
+  issue: 3
+  number: e140303
+  DOI: 10.12821/ijispm140303
+  x-check: verified
+- id: christensen1993
+  type: article-journal
+  author: [{family: Christensen, given: David S.}, {family: Heise, given: Scott R.}]
+  issued: {date-parts: [[1993]]}
+  title: Cost performance index stability
+  container-title: National Contract Management Journal
+  volume: 25
+  page: 7-15
+  x-check: partial
+  x-missing: [issue]
+- id: cohn2009
+  type: book
+  author: [{family: Cohn, given: Mike}]
+  issued: {date-parts: [[2009]]}
+  title: 'Succeeding with agile: Software development using Scrum'
+  publisher: Addison-Wesley Professional
+  x-check: verified
 - id: conboy2009
   type: article-journal
   author: [{family: Conboy, given: Kieran}]
@@ -107,6 +463,32 @@ references:
   page: 329-354
   DOI: 10.1287/isre.1090.0236
   x-check: verified
+- id: crowdstrike2024a
+  type: post-weblog
+  author: [{literal: CrowdStrike}]
+  issued: {date-parts: [[2024, 7, 24]]}
+  title: 'Preliminary post incident review (PIR): Content configuration update impacting the Falcon sensor and the Windows operating system (BSOD)'
+  container-title: CrowdStrike Blog
+  URL: https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/
+  x-check: verified
+- id: crowdstrike2024b
+  type: report
+  author: [{literal: CrowdStrike}]
+  issued: {date-parts: [[2024, 8, 6]]}
+  title: 'External technical root cause analysis: Channel File 291'
+  URL: https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf
+  x-check: verified
+- id: cummings2016
+  type: article-journal
+  author: [{family: Cummings, given: Stephen}, {family: Bridgman, given: Todd}, {family: Brown, given: Kenneth G.}]
+  issued: {date-parts: [[2016]]}
+  title: 'Unfreezing change as three steps: Rethinking Kurt Lewin''s legacy for change management'
+  container-title: Human Relations
+  volume: 69
+  issue: 1
+  page: 33-60
+  DOI: 10.1177/0018726715577707
+  x-check: verified
 - id: darby2024
   type: paper-conference
   author: [{family: Darby, given: Ryan}, {family: Lane, given: Michael}]
@@ -115,6 +497,28 @@ references:
   container-title: ACIS 2024 Proceedings
   number: '141'
   URL: https://aisel.aisnet.org/acis2024/141
+  x-check: verified
+- id: davis1989
+  type: article-journal
+  author: [{family: Davis, given: Fred D.}]
+  issued: {date-parts: [[1989]]}
+  title: Perceived usefulness, perceived ease of use, and user acceptance of information technology
+  container-title: MIS Quarterly
+  volume: 13
+  issue: 3
+  page: 319-340
+  DOI: 10.2307/249008
+  x-check: verified
+- id: dedreu2003
+  type: article-journal
+  author: [{family: De Dreu, given: Carsten K. W.}, {family: Weingart, given: Laurie R.}]
+  issued: {date-parts: [[2003]]}
+  title: 'Task versus relationship conflict, team performance, and team member satisfaction: A meta-analysis'
+  container-title: Journal of Applied Psychology
+  volume: 88
+  issue: 4
+  page: 741-749
+  DOI: 10.1037/0021-9010.88.4.741
   x-check: verified
 - id: delisle2025
   type: article-journal
@@ -131,19 +535,121 @@ references:
   type: standard
   author: [{literal: Deutsches Institut für Normung}]
   issued: {date-parts: [[2009]]}
-  title: 'Projektmanagement – Projektmanagementsysteme – Teil 5: Begriffe'
+  title: 'Projektmanagement – Projektmanagementsysteme – Teil 5: Begriffe <span class="nodecor">[Project management – Project management systems – Part 5: Concepts]</span>'
   number: DIN 69901-5:2009-01
   URL: https://www.dinmedia.de/de/norm/din-69901-5/113428752
   x-check: verified
-  x-translation: 'Project management – Project management systems – Part 5: Concepts'
+- id: dingsoyr2018
+  type: article-journal
+  author: [{family: Dingsøyr, given: Torgeir}, {family: Moe, given: Nils Brede}, {family: Fægri, given: Tor Erlend}, {family: Seim, given: Eva Amdahl}]
+  issued: {date-parts: [[2018]]}
+  title: 'Exploring software development at the very large-scale: A revelatory case study and research agenda for agile method adaptation'
+  container-title: Empirical Software Engineering
+  volume: 23
+  issue: 1
+  page: 490-520
+  DOI: 10.1007/s10664-017-9524-2
+  x-check: verified
+- id: dingsoyr2019
+  type: article-journal
+  author: [{family: Dingsøyr, given: Torgeir}, {family: Falessi, given: Davide}, {family: Power, given: Ken}]
+  issued: {date-parts: [[2019]]}
+  title: 'Agile development at scale: The next frontier'
+  container-title: IEEE Software
+  volume: 36
+  issue: 2
+  page: 30-38
+  DOI: 10.1109/MS.2018.2884884
+  x-check: verified
+- id: dowson2024
+  type: article-journal
+  author: [{family: Dowson, given: J.}, {family: Unterhitzenberger, given: C.}, {family: Bryde, given: D. J.}]
+  issued: {date-parts: [[2024]]}
+  title: 'Facilitating and improving learning in projects: Evidence from a lean approach'
+  container-title: International Journal of Project Management
+  volume: 42
+  number: '102559'
+  DOI: 10.1016/j.ijproman.2024.102559
+  x-check: verified
+- id: edmondson1999
+  type: article-journal
+  author: [{family: Edmondson, given: Amy}]
+  issued: {date-parts: [[1999]]}
+  title: Psychological safety and learning behavior in work teams
+  container-title: Administrative Science Quarterly
+  volume: 44
+  issue: 2
+  page: 350-383
+  DOI: 10.2307/2666999
+  x-check: verified
+- id: elrod2002
+  type: article-journal
+  author: [{family: Elrod, given: P. David, suffix: II}, {family: Tippett, given: Donald D.}]
+  issued: {date-parts: [[2002]]}
+  title: The “death valley” of change
+  container-title: Journal of Organizational Change Management
+  volume: 15
+  issue: 3
+  page: 273-291
+  DOI: 10.1108/09534810210429309
+  x-check: verified
+- id: ericsson1993
+  type: book
+  author: [{family: Ericsson, given: K. Anders}, {family: Simon, given: Herbert A.}]
+  issued: {date-parts: [[1993]]}
+  title: 'Protocol analysis: Verbal reports as data'
+  edition: Rev. ed.
+  publisher: MIT Press
+  DOI: 10.7551/mitpress/5657.001.0001
+  x-check: verified
+- id: fagan1976
+  type: article-journal
+  author: [{family: Fagan, given: M. E.}]
+  issued: {date-parts: [[1976]]}
+  title: Design and code inspections to reduce errors in program development
+  container-title: IBM Systems Journal
+  volume: 15
+  issue: 3
+  page: 182-211
+  DOI: 10.1147/sj.153.0182
+  x-check: verified
+- id: feigenbaum1956
+  type: article-journal
+  author: [{family: Feigenbaum, given: Armand V.}]
+  issued: {date-parts: [[1956]]}
+  title: Total quality control
+  container-title: Harvard Business Review
+  volume: 34
+  issue: 6
+  page: 93-101
+  x-check: verified
 - id: finne2024
   type: report
   author: [{family: Finne, given: Håkon}, {family: Landmark, given: Andreas Dypvik}, {family: Halvorsen, given: Trond}]
   issued: {date-parts: [[2024]]}
-  title: 'Et digitaliseringssprang i skrittvis fart: Evaluering av Brønnøysundregistrenes BRsys-prosjekt'
+  title: 'Et digitaliseringssprang i skrittvis fart: Evaluering av Brønnøysundregistrenes BRsys-prosjekt <span class="nodecor">[A digital leap at a step-by-step pace: Evaluation of the BRsys project of the Brønnøysund Register Centre]</span>'
   number: 2024:01533
   publisher: SINTEF Digital
   URL: https://www.ntnu.no/documents/1261860271/1262012574/Et+digitaliseringssprang+i+skrittvis+fart.pdf
+  x-check: verified
+- id: fisher2011
+  type: book
+  author: [{family: Fisher, given: Roger}, {family: Ury, given: William}, {family: Patton, given: Bruce}]
+  issued: {date-parts: [[2011]]}
+  title: 'Getting to yes: Negotiating agreement without giving in'
+  edition: 3
+  publisher: Penguin Books
+  x-check: verified
+- id: fleming1996
+  type: article-magazine
+  author: [{family: Fleming, given: Quentin W.}, {family: Koppelman, given: Joel M.}]
+  issued: {date-parts: [[1996]]}
+  title: Forecasting the final cost and schedule results
+  container-title: PM Network
+  volume: 10
+  issue: 1
+  page: 13-18
+  URL: https://www.pmi.org/learning/library/earned-value-management-forecasting-cost-schedule-3330
   x-check: verified
 - id: flyvbjerg2011
   type: article-magazine
@@ -173,6 +679,33 @@ references:
   title: 'How big things get done: The surprising factors that determine the fate of every project, from home renovations to space exploration and everything in between'
   publisher: Currency
   x-check: verified
+- id: fornebubanen2022
+  type: webpage
+  author: [{literal: Fornebubanen}]
+  issued: {date-parts: [[2022, 4, 1]]}
+  title: '[Press release on the new cost frames and the later completion of Fornebubanen]'
+  publisher: Oslo kommune
+  x-check: partial
+  x-missing: [title of the press release, URL]
+  language: 'no'
+- id: forskrift2013
+  type: webpage
+  author: [{literal: Forskrift om universell utforming av IKT-løsninger}]
+  issued: {date-parts: [[2013]]}
+  title: Forskrift om universell utforming av informasjons- og kommunikasjonsteknologiske (IKT)-løsninger <span class="nodecor">[Regulation on universal design of information and communication technology (ICT) solutions]</span>
+  container-title: Lovdata
+  number: FOR-2013-06-21-732
+  URL: https://lovdata.no/dokument/SF/forskrift/2013-06-21-732
+  x-check: verified
+  language: nb
+- id: fowler2013
+  type: post-weblog
+  author: [{family: Fowler, given: Martin}]
+  issued: {date-parts: [[2013, 8, 21]]}
+  title: Given when then
+  container-title: martinfowler.com
+  URL: https://martinfowler.com/bliki/GivenWhenThen.html
+  x-check: verified
 - id: gao2014
   type: report
   author: [{literal: U.S. Government Accountability Office}]
@@ -181,6 +714,28 @@ references:
   number: GAO-14-694
   URL: https://www.gao.gov/products/gao-14-694
   x-check: verified
+- id: garvin1984
+  type: article-journal
+  author: [{family: Garvin, given: David A.}]
+  issued: {date-parts: [[1984]]}
+  title: What does “product quality” really mean?
+  container-title: Sloan Management Review
+  volume: 26
+  issue: 1
+  page: 25-43
+  URL: https://sloanreview.mit.edu/article/what-does-product-quality-really-mean
+  x-check: verified
+- id: gilb2005
+  type: article-magazine
+  author: [{family: Gilb, given: Tom}]
+  issued: {date-parts: [[2005, 12]]}
+  title: 'How to quantify quality: Finding scales of measure'
+  container-title: Overload
+  volume: 13
+  issue: 70
+  URL: https://accu.org/journals/overload/13/70/gilb_299
+  x-check: partial
+  x-missing: [page]
 - id: github-nd-a
   type: webpage
   author: [{literal: GitHub}]
@@ -213,6 +768,30 @@ references:
   container-title: GitHub Docs
   URL: https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases
   x-check: verified
+- id: github-nd-f
+  type: webpage
+  author: [{literal: GitHub}]
+  accessed: {date-parts: [[2026, 12]]}
+  title: Building and testing Node.js
+  container-title: GitHub Docs
+  URL: https://docs.github.com/en/actions/tutorials/build-and-test-code/nodejs
+  x-check: verified
+- id: github-nd-g
+  type: webpage
+  author: [{literal: GitHub}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Continuous integration
+  container-title: GitHub Docs
+  URL: https://docs.github.com/en/actions/get-started/continuous-integration
+  x-check: verified
+- id: github-nd-h
+  type: webpage
+  author: [{literal: GitHub}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Customizing the roadmap layout
+  container-title: GitHub Docs
+  URL: https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout
+  x-check: verified
 - id: github-nd-i
   type: webpage
   author: [{literal: GitHub}]
@@ -228,6 +807,45 @@ references:
   title: Pull requests
   container-title: GitHub Docs
   URL: https://docs.github.com/en/pull-requests/reference/pull-requests
+  x-check: verified
+- id: glasl1982
+  type: chapter
+  author: [{family: Glasl, given: Friedrich}]
+  editor: [{family: Bomers, given: Gerard B. J.}, {family: Peterson, given: Richard B.}]
+  issued: {date-parts: [[1982]]}
+  title: The process of conflict escalation and roles of third parties
+  container-title: Conflict management and industrial relations
+  page: 119-140
+  publisher: Kluwer-Nijhoff Publishing
+  DOI: 10.1007/978-94-017-1132-6_6
+  x-check: verified
+- id: google2015
+  type: webpage
+  author: [{literal: 'Google re:Work'}]
+  issued: {date-parts: [[2015]]}
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Understand team effectiveness
+  URL: https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness
+  x-check: verified
+- id: google2016
+  type: webpage
+  author: [{literal: 'Google re:Work'}]
+  issued: {date-parts: [[2016]]}
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Set goals with OKRs
+  URL: https://rework.withgoogle.com/en/guides/set-goals-with-okrs
+  x-check: partial
+  x-missing: [publication year on Google's own page]
+- id: gren2021
+  type: article-journal
+  author: [{family: Gren, given: Lucas}, {family: Berntsson Svensson, given: Richard}]
+  issued: {date-parts: [[2021]]}
+  title: Is it possible to disregard obsolete requirements? A family of experiments in software effort estimation
+  container-title: Requirements Engineering
+  volume: 26
+  issue: 3
+  page: 459-480
+  DOI: 10.1007/s00766-021-00351-7
   x-check: verified
 - id: griffiths2026
   type: post-weblog
@@ -259,6 +877,33 @@ references:
   page: 4-16
   x-check: partial
   x-missing: [DOI]
+- id: hersey1969
+  type: article-journal
+  author: [{family: Hersey, given: Paul}, {family: Blanchard, given: Kenneth H.}]
+  issued: {date-parts: [[1969]]}
+  title: Life cycle theory of leadership
+  container-title: Training and Development Journal
+  volume: 23
+  issue: 5
+  page: 26-34
+  x-check: verified
+- id: hiatt2006
+  type: book
+  author: [{family: Hiatt, given: Jeffrey M.}]
+  issued: {date-parts: [[2006]]}
+  title: 'ADKAR: A model for change in business, government and our community'
+  publisher: Prosci Learning Center Publications
+  x-check: verified
+- id: hillson2002
+  type: paper-conference
+  author: [{family: Hillson, given: David}]
+  issued: {date-parts: [[2002]]}
+  title: Use a risk breakdown structure (RBS) to understand your risks
+  genre: Paper presentation
+  URL: https://www.pmi.org/learning/library/risk-breakdown-structure-understand-risks-1042
+  x-check: verified
+  event-title: PMI Annual Seminars & Symposium
+  event-place: San Antonio, TX
 - id: holgeid2020
   type: paper-conference
   author: [{family: Holgeid, given: Knut Kjetil}, {family: Jørgensen, given: Magne}]
@@ -280,6 +925,57 @@ references:
   page: 57-76
   DOI: 10.1145/3178368.3190610
   x-check: verified
+- id: humlum2025
+  type: article-journal
+  author: [{family: Humlum, given: Anders}, {family: Vestergaard, given: Emilie}]
+  issued: {date-parts: [[2025]]}
+  title: The unequal adoption of ChatGPT exacerbates existing inequalities among workers
+  container-title: Proceedings of the National Academy of Sciences
+  volume: 122
+  issue: 1
+  number: e2414972121
+  DOI: 10.1073/pnas.2414972121
+  x-check: verified
+- id: ieee2008
+  type: standard
+  author: [{literal: Institute of Electrical and Electronics Engineers}]
+  issued: {date-parts: [[2008]]}
+  title: IEEE standard for software reviews and audits
+  number: IEEE Std 1028-2008
+  DOI: 10.1109/IEEESTD.2008.4601584
+  x-check: verified
+- id: implement2023
+  type: report
+  author: [{literal: Implement Consulting Group}, {literal: Schjødt}]
+  issued: {date-parts: [[2023]]}
+  title: Ekstern gjennomgang av driftsstans på Follobanen <span class="nodecor">[External review of the suspension of operations on the Follo Line]</span>
+  publisher: Samferdselsdepartementet
+  URL: https://regjeringen.no/contentassets/20913f1bc8f6443cbc31d12c8522bdc3/ekstern-gjennomgang-av-driftsstans-pa-follobanen-25.06.23.pdf
+  x-check: verified
+- id: iso2015
+  type: standard
+  author: [{literal: International Organization for Standardization}]
+  issued: {date-parts: [[2015]]}
+  title: Quality management systems — Fundamentals and vocabulary
+  number: ISO 9000:2015
+  URL: https://www.iso.org/standard/45481.html
+  x-check: verified
+- id: iso2018
+  type: standard
+  author: [{literal: International Organization for Standardization}]
+  issued: {date-parts: [[2018]]}
+  title: 'Ergonomics of human-system interaction — Part 11: Usability: Definitions and concepts'
+  number: ISO 9241-11:2018
+  URL: https://www.iso.org/standard/63500.html
+  x-check: verified
+- id: iso2018b
+  type: standard
+  author: [{literal: International Organization for Standardization}]
+  issued: {date-parts: [[2018]]}
+  title: Risk management — Guidelines
+  number: ISO 31000:2018
+  URL: https://www.iso.org/standard/65694.html
+  x-check: verified
 - id: iso2020
   type: standard
   author: [{literal: International Organization for Standardization}]
@@ -287,6 +983,15 @@ references:
   title: Project, programme and portfolio management — Guidance on project management
   number: ISO 21502:2020
   URL: https://www.iso.org/standard/74947.html
+  x-check: verified
+- id: isoiec2023
+  type: standard
+  author: [{literal: International Organization for Standardization}, {literal: International Electrotechnical Commission}]
+  issued: {date-parts: [[2023]]}
+  title: Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model
+  edition: 2
+  number: ISO/IEC 25010:2023
+  URL: https://www.iso.org/standard/78176.html
   x-check: verified
 - id: istqb2024
   type: report
@@ -296,6 +1001,18 @@ references:
   number: v4.0.1
   URL: https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf
   x-check: verified
+- id: jorgensen2024
+  type: article-journal
+  author: [{family: Jørgensen, given: Magne}]
+  issued: {date-parts: [[2024]]}
+  title: Smidigere oppstart av smidig IT-utvikling i offentlig sektor <span class="nodecor">[A more agile start-up of agile IT development in the public sector]</span>
+  container-title: Magma
+  volume: 27
+  issue: 1
+  page: 79-85
+  DOI: 10.23865/magma.v27.1438
+  x-check: verified
+  language: 'no'
 - id: karpathy2025
   type: webpage
   author: [{family: Karpathy, given: Andrej}]
@@ -305,12 +1022,95 @@ references:
   genre: Post
   URL: https://x.com/karpathy/status/1886192184808149383
   x-check: verified
+- id: kasauli2021
+  type: article-journal
+  author: [{family: Kasauli, given: Rashidah}, {family: Knauss, given: Eric}, {family: Horkoff, given: Jennifer}, {family: Liebel, given: Grischa}, {family: Gomes de Oliveira Neto, given: Francisco}]
+  issued: {date-parts: [[2021]]}
+  title: Requirements engineering challenges and practices in large-scale agile system development
+  container-title: Journal of Systems and Software
+  volume: 172
+  number: '110851'
+  DOI: 10.1016/j.jss.2020.110851
+  x-check: verified
+- id: keil1998
+  type: article-journal
+  author: [{family: Keil, given: Mark}, {family: Cule, given: Paul E.}, {family: Lyytinen, given: Kalle}, {family: Schmidt, given: Roy C.}]
+  issued: {date-parts: [[1998]]}
+  title: A framework for identifying software project risks
+  container-title: Communications of the ACM
+  volume: 41
+  issue: 11
+  page: 76-83
+  DOI: 10.1145/287831.287843
+  x-check: verified
+- id: keil2001
+  type: article-journal
+  author: [{family: Keil, given: Mark}, {family: Robey, given: Daniel}]
+  issued: {date-parts: [[2001]]}
+  title: Blowing the whistle on troubled software projects
+  container-title: Communications of the ACM
+  volume: 44
+  issue: 4
+  page: 87-93
+  DOI: 10.1145/367211.367274
+  x-check: verified
+- id: kilmann1977
+  type: article-journal
+  author: [{family: Kilmann, given: Ralph H.}, {family: Thomas, given: Kenneth W.}]
+  issued: {date-parts: [[1977]]}
+  title: 'Developing a forced-choice measure of conflict-handling behavior: The “mode” instrument'
+  container-title: Educational and Psychological Measurement
+  volume: 37
+  issue: 2
+  page: 309-325
+  DOI: 10.1177/001316447703700204
+  x-check: verified
+- id: klemmer2024
+  type: paper-conference
+  author: [{family: Klemmer, given: Jan H.}, {family: Horstmann, given: Stefan Albert}, {family: Patnaik, given: Nikhil}, {family: Ludden, given: Cordelia}, {family: Burton, given: Cordell, suffix: Jr.}, {family: Powers, given: Carson}, {family: Massacci, given: Fabio}, {family: Rahman, given: Akond}, {family: Votipka, given: Daniel}, {family: Lipford, given: Heather Richter}, {family: Rashid, given: Awais}, {family: Naiakshina, given: Alena}, {family: Fahl, given: Sascha}]
+  issued: {date-parts: [[2024]]}
+  title: 'Using AI assistants in software development: A qualitative study on security practices and concerns'
+  container-title: Proceedings of the 2024 ACM SIGSAC Conference on Computer and Communications Security
+  page: 2726-2740
+  publisher: Association for Computing Machinery
+  DOI: 10.1145/3658644.3690283
+  x-check: verified
 - id: kodukula2025
   type: book
   author: [{family: Kodukula, given: Prasad S.}, {family: Vinueza, given: Gustavo}]
   issued: {date-parts: [[2025]]}
   title: 'The project management AI handbook: Leveraging generative tools in waterfall and agile environments'
   publisher: J. Ross Publishing
+  x-check: verified
+- id: kommunerevisjonen2024
+  type: report
+  author: [{literal: Kommunerevisjonen}]
+  issued: {date-parts: [[2024]]}
+  title: Kontraktsoppfølging i Fornebubanen <span class="nodecor">[Contract follow-up in the Fornebubanen project]</span>
+  number: Rapport 14/2024
+  publisher: Oslo kommune
+  URL: https://www.oslo.kommune.no/politikk/budsjett-regnskap-og-rapportering/rapporter-fra-kommunerevisjonen/rapport-14-2024-kontraktsoppfolging-i-fornebubanen/
+  x-check: verified
+  language: 'no'
+- id: kotter1990
+  type: article-journal
+  author: [{family: Kotter, given: John P.}]
+  issued: {date-parts: [[1990]]}
+  title: What leaders really do
+  container-title: Harvard Business Review
+  volume: 68
+  issue: 3
+  page: 103-111
+  x-check: verified
+- id: kotter1995
+  type: article-journal
+  author: [{family: Kotter, given: John P.}]
+  issued: {date-parts: [[1995]]}
+  title: 'Leading change: Why transformation efforts fail'
+  container-title: Harvard Business Review
+  volume: 73
+  issue: 2
+  page: 59-67
   x-check: verified
 - id: kristiania2026
   type: webpage
@@ -332,6 +1132,24 @@ references:
   DOI: 10.1109/TSE.2021.3099532
   x-check: partial
   x-missing: [given names of authors 16-20 to check]
+- id: kujala2003
+  type: article-journal
+  author: [{family: Kujala, given: Sari}]
+  issued: {date-parts: [[2003]]}
+  title: 'User involvement: A review of the benefits and challenges'
+  container-title: Behaviour & Information Technology
+  volume: 22
+  issue: 1
+  page: 1-16
+  DOI: 10.1080/01449290301782
+  x-check: verified
+- id: larman2017
+  type: book
+  author: [{family: Larman, given: Craig}, {family: Vodde, given: Bas}]
+  issued: {date-parts: [[2017]]}
+  title: 'Large-scale Scrum: More with LeSS'
+  publisher: Addison-Wesley Professional
+  x-check: verified
 - id: lenberg2018
   type: paper-conference
   author: [{family: Lenberg, given: Per}, {family: Feldt, given: Robert}]
@@ -342,16 +1160,26 @@ references:
   publisher: Association for Computing Machinery
   DOI: 10.1145/3195836.3195847
   x-check: verified
+- id: lewin1947
+  type: article-journal
+  author: [{family: Lewin, given: Kurt}]
+  issued: {date-parts: [[1947]]}
+  title: 'Frontiers in group dynamics: Concept, method and reality in social science; social equilibria and social change'
+  container-title: Human Relations
+  volume: 1
+  issue: 1
+  page: 5-41
+  DOI: 10.1177/001872674700100103
+  x-check: verified
 - id: likestillingsloven2017
   type: webpage
   author: [{literal: Likestillings- og diskrimineringsloven}]
   issued: {date-parts: [[2017]]}
-  title: Lov om likestilling og forbud mot diskriminering
+  title: Lov om likestilling og forbud mot diskriminering <span class="nodecor">[Act relating to equality and a prohibition against discrimination (Equality and Anti-Discrimination Act)]</span>
   container-title: Lovdata
   number: LOV-2017-06-16-51
   URL: https://lovdata.no/dokument/NL/lov/2017-06-16-51
   x-check: verified
-  x-translation: Act relating to equality and a prohibition against discrimination (Equality and Anti-Discrimination Act)
 - id: loureiro2024
   type: article-journal
   author: [{family: Loureiro, given: Elsa}, {family: Gomes, given: Bruna}, {family: Varajão, given: João}, {family: Silva, given: Cândida}]
@@ -363,15 +1191,74 @@ references:
   number: e40619
   DOI: 10.1016/j.heliyon.2024.e40619
   x-check: verified
+- id: lunney2016
+  type: chapter
+  author: [{family: Lunney, given: John}, {family: Lueder, given: Sue}]
+  editor: [{family: Beyer, given: Betsy}, {family: Jones, given: Chris}, {family: Petoff, given: Jennifer}, {family: Murphy, given: Niall Richard}]
+  issued: {date-parts: [[2016]]}
+  title: 'Postmortem culture: Learning from failure'
+  container-title: 'Site reliability engineering: How Google runs production systems'
+  publisher: O'Reilly Media
+  URL: https://sre.google/sre-book/postmortem-culture/
+  x-check: partial
+  x-missing: [page]
+- id: majanoja2026
+  type: article-journal
+  author: [{family: Majanoja, given: Anne-Maarit}, {family: Leppänen, given: Ville}]
+  issued: {date-parts: [[2026]]}
+  title: 'Quality, security, and privacy assurance in software development: Proactive integration or just workflow-slowing checkpoints?'
+  container-title: International Journal of Information Systems and Project Management
+  volume: 14
+  issue: 1
+  number: e140102
+  DOI: 10.12821/ijispm140102
+  x-check: verified
+- id: malcolm1959
+  type: article-journal
+  author: [{family: Malcolm, given: D. G.}, {family: Roseboom, given: J. H.}, {family: Clark, given: C. E.}, {family: Fazar, given: W.}]
+  issued: {date-parts: [[1959]]}
+  title: Application of a technique for research and development program evaluation
+  container-title: Operations Research
+  volume: 7
+  issue: 5
+  page: 646-669
+  DOI: 10.1287/opre.7.5.646
+  x-check: verified
+- id: mcconnell2006
+  type: book
+  author: [{family: McConnell, given: Steve}]
+  issued: {date-parts: [[2006]]}
+  title: 'Software estimation: Demystifying the black art'
+  publisher: Microsoft Press
+  x-check: verified
+- id: memmert2025
+  type: article-journal
+  author: [{family: Memmert, given: Lucas}, {family: Soroko, given: Daria}, {family: Bittner, given: Eva}]
+  issued: {date-parts: [[2025]]}
+  title: 'From effort reduction to effort management: An expectancy theory perspective on professionals'' work practices with generative AI'
+  container-title: Business & Information Systems Engineering
+  volume: 67
+  issue: 5
+  page: 615-635
+  DOI: 10.1007/s12599-025-00960-4
+  x-check: verified
 - id: michalek2025
   type: paper-conference
   author: [{family: Michałek, given: Natalia}]
   editor: [{family: Luković, given: Ivan}, {family: Bjeladinović, given: Srđa}, {family: Delibašić, given: Boris}, {family: Barać, given: Dušan}, {family: Iivari, given: Netta}, {family: Insfran, given: Emilio}, {family: Lang, given: Michael}, {family: Linger, given: Henry}, {family: Schneider, given: Christoph}]
   issued: {date-parts: [[2025]]}
   title: Familiarity and level of implementation of AI technology in the project management domain
-  container-title: Empowering the Interdisciplinary Role of ISD in Addressing Contemporary Issues in Digital Transformation (ISD2025 Proceedings)
+  container-title: Empowering the interdisciplinary role of ISD in addressing contemporary issues in digital transformation (ISD2025 Proceedings)
   publisher: University of Gdańsk, Department of Business Informatics & University of Belgrade, Faculty of Organizational Sciences
   DOI: 10.62036/ISD.2025.100
+  x-check: verified
+- id: microsoft-nd-a
+  type: webpage
+  author: [{literal: Microsoft}]
+  accessed: {date-parts: [[2026, 12]]}
+  title: Apply data validation to cells
+  container-title: Microsoft Support
+  URL: https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells
   x-check: verified
 - id: microsoft-nd-b
   type: webpage
@@ -381,6 +1268,30 @@ references:
   container-title: Microsoft Support
   URL: https://support.microsoft.com/en-us/planner/compare-microsoft-planner-basic-vs-premium-plans
   x-check: verified
+- id: microsoft-nd-c
+  type: webpage
+  author: [{literal: Microsoft}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Flag your tasks with labels
+  container-title: Microsoft Support
+  URL: https://support.microsoft.com/en-us/planner/flag-your-tasks-with-labels
+  x-check: verified
+- id: microsoft-nd-d
+  type: webpage
+  author: [{literal: Microsoft}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Link tasks in a project
+  container-title: Microsoft Support
+  URL: https://support.microsoft.com/en-us/project/link-tasks-in-a-project
+  x-check: verified
+- id: microsoft-nd-e
+  type: webpage
+  author: [{literal: Microsoft}]
+  accessed: {date-parts: [[2026, 12]]}
+  title: More on data validation
+  container-title: Microsoft Support
+  URL: https://support.microsoft.com/en-us/excel/more-on-data-validation
+  x-check: verified
 - id: microsoft-nd-f
   type: webpage
   author: [{literal: Microsoft}]
@@ -388,6 +1299,14 @@ references:
   title: NPV function
   container-title: Microsoft Support
   URL: https://support.microsoft.com/en-us/excel/functions/npv-function
+  x-check: verified
+- id: microsoft-nd-g
+  type: webpage
+  author: [{literal: Microsoft}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Organize your team's tasks in Microsoft Planner
+  container-title: Microsoft Support
+  URL: https://support.microsoft.com/en-us/planner/training/organize-your-team-s-tasks-in-microsoft-planner
   x-check: verified
 - id: microsoft-nd-h
   type: webpage
@@ -397,6 +1316,14 @@ references:
   container-title: Microsoft Support
   URL: https://support.microsoft.com/en-us/excel/present-your-data-in-a-gantt-chart-in-excel
   x-check: verified
+- id: microsoft-nd-j
+  type: webpage
+  author: [{literal: Microsoft}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Recurring tasks in Planner
+  container-title: Microsoft Support
+  URL: https://support.microsoft.com/en-us/planner/recurring-tasks-in-planner
+  x-check: verified
 - id: microsoft-nd-k
   type: webpage
   author: [{literal: Microsoft}]
@@ -404,6 +1331,14 @@ references:
   title: Show the critical path of your project in Project
   container-title: Microsoft Support
   URL: https://support.microsoft.com/en-us/office/show-the-critical-path-of-your-project-in-project-ad6e3b08-7748-4231-afc4-a2046207fd86
+  x-check: verified
+- id: microsoft-nd-l
+  type: webpage
+  author: [{literal: Microsoft}]
+  accessed: {date-parts: [[2026, 12]]}
+  title: Use conditional formatting to highlight information in Excel
+  container-title: Microsoft Support
+  URL: https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel
   x-check: verified
 - id: ministryoffinance2025
   type: report
@@ -424,15 +1359,111 @@ references:
   page: 322-341
   DOI: 10.1287/mnsc.26.3.322
   x-check: verified
+- id: mitchell1997
+  type: article-journal
+  author: [{family: Mitchell, given: Ronald K.}, {family: Agle, given: Bradley R.}, {family: Wood, given: Donna J.}]
+  issued: {date-parts: [[1997]]}
+  title: 'Toward a theory of stakeholder identification and salience: Defining the principle of who and what really counts'
+  container-title: Academy of Management Review
+  volume: 22
+  issue: 4
+  page: 853-886
+  DOI: 10.5465/amr.1997.9711022105
+  x-check: verified
+- id: mohagheghi2020
+  type: paper-conference
+  author: [{family: Mohagheghi, given: Parastoo}, {family: Lassenius, given: Casper}, {family: Bakken, given: Ingrid Omang}]
+  editor: [{family: Paasivaara, given: Maria}, {family: Kruchten, given: Philippe}]
+  issued: {date-parts: [[2020]]}
+  title: Enabling team autonomy in a large public organization
+  container-title: Agile processes in software engineering and extreme programming – Workshops
+  page: 245-252
+  publisher: Springer
+  DOI: 10.1007/978-3-030-58858-8_25
+  x-check: verified
+  collection-title: Lecture Notes in Business Information Processing
+  collection-number: 396
 - id: muszynska2025
   type: paper-conference
   author: [{family: Muszyńska, given: Karolina}, {family: Marx, given: Susanne}]
   editor: [{family: Luković, given: Ivan}, {family: Bjeladinović, given: Srđa}, {family: Delibašić, given: Boris}, {family: Barać, given: Dušan}, {family: Iivari, given: Netta}, {family: Insfran, given: Emilio}, {family: Lang, given: Michael}, {family: Linger, given: Henry}, {family: Schneider, given: Christoph}]
   issued: {date-parts: [[2025]]}
   title: AI-based functionalities for project communication management
-  container-title: Empowering the Interdisciplinary Role of ISD in Addressing Contemporary Issues in Digital Transformation (ISD2025 Proceedings)
+  container-title: Empowering the interdisciplinary role of ISD in addressing contemporary issues in digital transformation (ISD2025 Proceedings)
   publisher: University of Gdańsk, Department of Business Informatics & University of Belgrade, Faculty of Organizational Sciences
   DOI: 10.62036/ISD.2025.20
+  x-check: verified
+- id: nao2013
+  type: report
+  author: [{literal: National Audit Office}]
+  issued: {date-parts: [[2013]]}
+  title: 'Universal Credit: Early progress'
+  number: HC 621
+  URL: https://www.nao.org.uk/reports/universal-credit-early-progress/
+  x-check: verified
+- id: nao2018
+  type: report
+  author: [{literal: National Audit Office}]
+  issued: {date-parts: [[2018]]}
+  title: Rolling out Universal Credit
+  number: HC 1123
+  URL: https://www.nao.org.uk/reports/rolling-out-universal-credit/
+  x-check: verified
+- id: nao2024
+  type: report
+  author: [{literal: National Audit Office}]
+  issued: {date-parts: [[2024]]}
+  title: Progress in implementing Universal Credit
+  number: HC 552
+  URL: https://www.nao.org.uk/reports/progress-in-implementing-universal-credit/
+  x-check: verified
+- id: ngereja2024
+  type: article-journal
+  author: [{family: Ngereja, given: Bertha Joseph}, {family: Hussein, given: Bassam}, {family: Wolff, given: Carsten}]
+  issued: {date-parts: [[2024]]}
+  title: 'A comparison of soft factors in the implementation and adoption of digitalization projects: A systematic literature review'
+  container-title: International Journal of Information Systems and Project Management
+  volume: 12
+  issue: 2
+  page: 70-86
+  DOI: 10.12821/ijispm120204
+  x-check: verified
+- id: nielsen1993
+  type: paper-conference
+  author: [{family: Nielsen, given: Jakob}, {family: Landauer, given: Thomas K.}]
+  issued: {date-parts: [[1993]]}
+  title: A mathematical model of the finding of usability problems
+  container-title: Proceedings of the INTERACT '93 and CHI '93 Conference on Human Factors in Computing Systems
+  page: 206-213
+  publisher: ACM
+  DOI: 10.1145/169059.169166
+  x-check: verified
+- id: nielsen2000
+  type: webpage
+  author: [{family: Nielsen, given: Jakob}]
+  issued: {date-parts: [[2000, 3, 18]]}
+  title: Why you only need to test with 5 users
+  container-title: Nielsen Norman Group
+  URL: https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/
+  x-check: verified
+- id: norad1999
+  type: report
+  author: [{literal: Norad}]
+  issued: {date-parts: [[1999]]}
+  title: 'The logical framework approach (LFA): Handbook for objectives-oriented planning'
+  edition: 4
+  URL: https://www.norad.no/publikasjoner/2009/logical-framework-approach\-\-handbook-for-objectives-oriented-planning/
+  x-check: verified
+- id: nuijten2025
+  type: article-journal
+  author: [{family: Nuijten, given: Arno L. P.}, {family: Verbraak-Kolevska, given: Violeta}, {family: Keil, given: Mark}]
+  issued: {date-parts: [[2025]]}
+  title: Can nudging with descriptive norms help internal auditors stop runaway information systems projects?
+  container-title: Journal of Management and Governance
+  volume: 29
+  issue: 1
+  page: 193-230
+  DOI: 10.1007/s10997-024-09705-z
   x-check: verified
 - id: oig2016
   type: report
@@ -443,6 +1474,47 @@ references:
   publisher: U.S. Department of Health and Human Services
   URL: https://oig.hhs.gov/reports/all/2016/healthcaregov-case-study-of-cms-management-of-the-federal-marketplace
   x-check: verified
+- id: osloeconomics2020
+  type: report
+  author: [{literal: Oslo Economics}]
+  issued: {date-parts: [[2020]]}
+  title: Evaluering av Follobane-prosjektet <span class="nodecor">[Evaluation of the Follo Line project]</span>
+  number: OE-rapport 2020-59
+  URL: https://kudos.dfo.no/documents/19045/files/19308.pdf
+  x-check: verified
+- id: park2008
+  type: article-journal
+  author: [{family: Park, given: ChongWoo}, {family: Im, given: Ghiyoung}, {family: Keil, given: Mark}]
+  issued: {date-parts: [[2008]]}
+  title: 'Overcoming the mum effect in IT project reporting: Impacts of fault responsibility and time urgency'
+  container-title: Journal of the Association for Information Systems
+  volume: 9
+  issue: 7
+  page: 409-431
+  DOI: 10.17705/1jais.00163
+  x-check: verified
+- id: pasuksmit2022
+  type: article-journal
+  author: [{family: Pasuksmit, given: Jirat}, {family: Thongtanunam, given: Patanamon}, {family: Karunasekera, given: Shanika}]
+  issued: {date-parts: [[2022]]}
+  title: 'Story points changes in agile iterative development: An empirical study and a prediction approach'
+  container-title: Empirical Software Engineering
+  volume: 27
+  issue: 6
+  number: 156
+  DOI: 10.1007/s10664-022-10192-9
+  x-check: verified
+- id: paweloszek2025
+  type: paper-conference
+  author: [{family: Pawełoszek, given: Ilona}]
+  editor: [{family: Luković, given: Ivan}, {family: Bjeladinović, given: Srđa}, {family: Delibašić, given: Boris}, {family: Barać, given: Dušan}, {family: Iivari, given: Netta}, {family: Insfran, given: Emilio}, {family: Lang, given: Michael}, {family: Linger, given: Henry}, {family: Schneider, given: Christoph}]
+  issued: {date-parts: [[2025]]}
+  title: 'Benefits and challenges of generative AI in software development: A survey-based study'
+  container-title: Empowering the interdisciplinary role of ISD in addressing contemporary issues in digital transformation (ISD2025 Proceedings)
+  publisher: University of Gdańsk, Department of Business Informatics & University of Belgrade, Faculty of Organizational Sciences
+  URL: https://aisel.aisnet.org/isd2014/proceedings2025/managingdevops/4/
+  x-check: partial
+  x-missing: [DOI]
 - id: pearce2025
   type: article-journal
   author: [{family: Pearce, given: Hammond}, {family: Ahmad, given: Baleegh}, {family: Tan, given: Benjamin}, {family: Dolan-Gavitt, given: Brendan}, {family: Karri, given: Ramesh}]
@@ -454,6 +1526,13 @@ references:
   page: 96-105
   DOI: 10.1145/3610721
   x-check: verified
+- id: peoplecert2023
+  type: book
+  author: [{literal: PeopleCert}]
+  issued: {date-parts: [[2023]]}
+  title: 'PRINCE2 7: Managing successful projects'
+  x-check: partial
+  x-missing: [title confirmed by publisher or library catalogue]
 - id: pereira2022
   type: article-journal
   author: [{family: Pereira, given: Jaime}, {family: Varajão, given: João}, {family: Takagi, given: Nilton}]
@@ -465,6 +1544,32 @@ references:
   page: 138-155
   DOI: 10.1080/10580530.2021.1887982
   x-check: verified
+- id: perry2023
+  type: paper-conference
+  author: [{family: Perry, given: Neil}, {family: Srivastava, given: Megha}, {family: Kumar, given: Deepak}, {family: Boneh, given: Dan}]
+  issued: {date-parts: [[2023]]}
+  title: Do users write more insecure code with AI assistants?
+  container-title: Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security
+  page: 2785-2799
+  publisher: ACM
+  DOI: 10.1145/3576915.3623157
+  x-check: verified
+- id: philipp2022
+  type: paper-conference
+  author: [{family: Philipp, given: Pascal}, {family: Tobisch, given: Franziska}, {family: Matthes, given: Florian}]
+  issued: {date-parts: [[2022]]}
+  title: Investigating the adoption of metrics in large-scale agile software development
+  container-title: PACIS 2022 Proceedings
+  number: 231
+  URL: https://aisel.aisnet.org/pacis2022/231
+  x-check: verified
+- id: pmi2013
+  type: book
+  author: [{literal: Project Management Institute}]
+  issued: {date-parts: [[2013]]}
+  title: A guide to the project management body of knowledge (PMBOK guide)
+  edition: 5
+  x-check: verified
 - id: pmi2017
   type: book
   author: [{literal: Project Management Institute}, {literal: Agile Alliance}]
@@ -473,6 +1578,17 @@ references:
   publisher: Project Management Institute
   URL: https://www.agilealliance.org/wp-content/uploads/2021/02/AgilePracticeGuide.pdf
   x-check: verified
+- id: poniszewskamaranda2025
+  type: paper-conference
+  author: [{family: Poniszewska-Maranda, given: Aneta}, {family: Wawrzynkiewicz, given: P.}, {family: Ochelska-Mierzejewska, given: Joanna}]
+  editor: [{family: Luković, given: Ivan}, {family: Bjeladinović, given: Srđa}, {family: Delibašić, given: Boris}, {family: Barać, given: Dušan}, {family: Iivari, given: Netta}, {family: Insfran, given: Emilio}, {family: Lang, given: Michael}, {family: Linger, given: Henry}, {family: Schneider, given: Christoph}]
+  issued: {date-parts: [[2025]]}
+  title: Automation of selected processes in IT project management with natural language processing
+  container-title: Empowering the interdisciplinary role of ISD in addressing contemporary issues in digital transformation (ISD2025 Proceedings)
+  publisher: University of Gdańsk, Department of Business Informatics & University of Belgrade, Faculty of Organizational Sciences
+  URL: https://aisel.aisnet.org/isd2014/proceedings2025/managingdevops/3/
+  x-check: partial
+  x-missing: [DOI, given name of second author]
 - id: porter1996
   type: article-journal
   author: [{family: Porter, given: Michael E.}]
@@ -482,6 +1598,14 @@ references:
   volume: 74
   issue: 6
   page: 61-78
+  x-check: verified
+- id: pressman2005
+  type: book
+  author: [{family: Pressman, given: Roger S.}]
+  issued: {date-parts: [[2005]]}
+  title: 'Software engineering: A practitioner''s approach'
+  edition: 6
+  publisher: McGraw-Hill
   x-check: verified
 - id: radice1985
   type: article-journal
@@ -505,6 +1629,17 @@ references:
   page: 66-71
   DOI: 10.1109/2.869374
   x-check: verified
+- id: ramesh2010
+  type: article-journal
+  author: [{family: Ramesh, given: B.}, {family: Cao, given: Lan}, {family: Baskerville, given: Richard}]
+  issued: {date-parts: [[2010]]}
+  title: 'Agile requirements engineering practices and challenges: An empirical study'
+  container-title: Information Systems Journal
+  volume: 20
+  issue: 5
+  page: 449-480
+  DOI: 10.1111/j.1365-2575.2007.00259.x
+  x-check: verified
 - id: reiff2022
   type: article-journal
   author: [{family: Reiff, given: Janine}, {family: Schlegel, given: Dennis}]
@@ -516,6 +1651,44 @@ references:
   page: 45-63
   DOI: 10.12821/ijispm100203
   x-check: verified
+- id: riksrevisjonen2024
+  type: report
+  author: [{literal: Riksrevisjonen}]
+  issued: {date-parts: [[2024]]}
+  title: Riksrevisjonens undersøkelse av Helseplattformen i Midt-Norge <span class="nodecor">[The Office of the Auditor General's investigation of Helseplattformen in Central Norway]</span>
+  number: Dokument 3:3 (2024–2025)
+  URL: https://www.riksrevisjonen.no/rapporter-mappe/no-2024-2025/helseplattformen-i-midt-norge/
+  x-check: verified
+- id: rogers2003
+  type: book
+  author: [{family: Rogers, given: Everett M.}]
+  issued: {date-parts: [[2003]]}
+  title: Diffusion of innovations
+  edition: 5
+  publisher: Free Press
+  x-check: verified
+- id: ronanki2024
+  type: paper-conference
+  author: [{family: Ronanki, given: Krishna}, {family: Cabrero-Daniel, given: Beatriz}, {family: Berger, given: Christian}]
+  editor: [{family: Kruchten, given: Philippe}, {family: Gregory, given: Peggy}]
+  issued: {date-parts: [[2024]]}
+  title: 'ChatGPT as a tool for user story quality evaluation: Trustworthy out of the box?'
+  container-title: Agile processes in software engineering and extreme programming – Workshops
+  page: 173-181
+  publisher: Springer
+  DOI: 10.1007/978-3-031-48550-3_17
+  x-check: verified
+- id: rosen1970
+  type: article-journal
+  author: [{family: Rosen, given: Sidney}, {family: Tesser, given: Abraham}]
+  issued: {date-parts: [[1970]]}
+  title: 'On reluctance to communicate undesirable information: The MUM effect'
+  container-title: Sociometry
+  volume: 33
+  page: 253-263
+  DOI: 10.2307/2786156
+  x-check: partial
+  x-missing: [issue]
 - id: royce1970
   type: paper-conference
   author: [{family: Royce, given: Winston W.}]
@@ -526,6 +1699,49 @@ references:
   publisher: IEEE Computer Society Press
   x-check: verified
   original-date: {date-parts: [[1970]]}
+- id: ryan2000
+  type: article-journal
+  author: [{family: Ryan, given: R. M.}, {family: Deci, given: E. L.}]
+  issued: {date-parts: [[2000]]}
+  title: Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being
+  container-title: American Psychologist
+  volume: 55
+  issue: 1
+  page: 68-78
+  DOI: 10.1037/0003-066X.55.1.68
+  x-check: verified
+- id: safari2024
+  type: paper-conference
+  author: [{family: Safari, given: Narges}, {family: Techatassanasoontorn, given: Angsana A.}, {family: Díaz Andrade, given: Antonio}]
+  issued: {date-parts: [[2024]]}
+  title: 'Auto-pilot, co-pilot and pilot: Human and generative AI configurations in software development'
+  container-title: ICIS 2024 Proceedings
+  number: '7'
+  genre: Short paper
+  URL: https://aisel.aisnet.org/icis2024/isdesign/isdesign/7
+  x-check: verified
+- id: saihi2026
+  type: article-journal
+  author: [{family: Saihi, given: Afef}]
+  issued: {date-parts: [[2026]]}
+  title: 'Leveraging artificial intelligence for project risk management: Insights from evidence based analyses and case studies'
+  container-title: International Journal of Information Systems and Project Management
+  volume: 14
+  issue: 2
+  page: 1-23
+  number: e140204
+  DOI: 10.12821/ijispm140204
+  x-check: verified
+- id: sandoval2023
+  type: paper-conference
+  author: [{family: Sandoval, given: Gustavo}, {family: Pearce, given: Hammond}, {family: Nys, given: Teo}, {family: Karri, given: Ramesh}, {family: Garg, given: Siddharth}, {family: Dolan-Gavitt, given: Brendan}]
+  issued: {date-parts: [[2023]]}
+  title: 'Lost at C: A user study on the security implications of large language model code assistants'
+  container-title: 32nd USENIX Security Symposium (USENIX Security 23)
+  page: 2205-2222
+  publisher: USENIX Association
+  URL: https://www.usenix.org/conference/usenixsecurity23/presentation/sandoval
+  x-check: verified
 - id: sarkar2025
   type: paper-conference
   author: [{family: Sarkar, given: Advait}, {family: Drosos, given: Ian}]
@@ -546,6 +1762,15 @@ references:
   page: 55-67
   DOI: 10.1080/01621459.1951.10500768
   x-check: verified
+- id: scaledagile-nd
+  type: webpage
+  author: [{literal: Scaled Agile}]
+  accessed: {date-parts: [[2026, 12, 7]]}
+  title: Agile Release Train
+  container-title: Scaled Agile Framework
+  URL: https://www.scaledagileframework.com/agile-release-train
+  x-check: partial
+  x-missing: [page URL on framework.scaledagile.com]
 - id: schlauderer2015
   type: paper-conference
   author: [{family: Schlauderer, given: Sebastian}, {family: Overhage, given: Sven}, {family: Fehrenbach, given: Björn}]
@@ -553,6 +1778,29 @@ references:
   title: Widely used but also highly valued? Acceptance factors and their perceptions in Water-Scrum-Fall projects
   container-title: Proceedings of the 36th International Conference on Information Systems
   URL: https://aisel.aisnet.org/icis2015/proceedings/ManagingIS/7
+  x-check: verified
+- id: schlegel2023
+  type: article-journal
+  author: [{family: Schlegel, given: Dennis}, {family: Schuler, given: Kajetan}, {family: Westenberger, given: Jens}]
+  issued: {date-parts: [[2023]]}
+  title: 'Failure factors of AI projects: Results from expert interviews'
+  container-title: International Journal of Information Systems and Project Management
+  volume: 11
+  issue: 3
+  page: 25-40
+  DOI: 10.12821/ijispm110302
+  x-check: partial
+  x-missing: [page]
+- id: schmidt2001
+  type: article-journal
+  author: [{family: Schmidt, given: Roy C.}, {family: Lyytinen, given: Kalle}, {family: Keil, given: Mark}, {family: Cule, given: Paul E.}]
+  issued: {date-parts: [[2001]]}
+  title: 'Identifying software project risks: An international Delphi study'
+  container-title: Journal of Management Information Systems
+  volume: 17
+  issue: 4
+  page: 5-36
+  DOI: 10.1080/07421222.2001.11045662
   x-check: verified
 - id: schmidt2023
   type: article-journal
@@ -564,12 +1812,76 @@ references:
   number: '100097'
   DOI: 10.1016/j.plas.2023.100097
   x-check: verified
+- id: schulzvonthun1981
+  type: book
+  author: [{family: Schulz von Thun, given: Friedemann}]
+  issued: {date-parts: [[1981]]}
+  title: 'Miteinander reden 1: Störungen und Klärungen. Allgemeine Psychologie der Kommunikation <span class="nodecor">[Talking with each other 1: Disturbances and clarifications. General psychology of communication]</span>'
+  publisher: Rowohlt
+  x-check: verified
+- id: schwaber2017
+  type: report
+  author: [{family: Schwaber, given: Ken}, {family: Sutherland, given: Jeff}]
+  issued: {date-parts: [[2017]]}
+  title: 'The Scrum Guide: The definitive guide to Scrum: The rules of the game'
+  URL: https://scrumguides.org/scrum-guide-2017.html
+  x-check: verified
 - id: schwaber2020
   type: report
   author: [{family: Schwaber, given: Ken}, {family: Sutherland, given: Jeff}]
   issued: {date-parts: [[2020]]}
   title: 'The Scrum Guide: The definitive guide to Scrum: The rules of the game'
   URL: https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
+  x-check: verified
+- id: scott2012
+  type: paper-conference
+  author: [{family: Scott, given: William J.}]
+  issued: {date-parts: [[2012]]}
+  title: 'TCPI: The tower of power'
+  genre: Paper presentation
+  URL: https://www.pmi.org/learning/library/to-complete-performance-index-tcpi-6009
+  x-check: verified
+  event-title: PMI Global Congress 2012 – North America
+  event-place: Vancouver, British Columbia, Canada
+- id: smith2001
+  type: article-journal
+  author: [{family: Smith, given: H. Jeff}, {family: Keil, given: Mark}, {family: Depledge, given: Gordon}]
+  issued: {date-parts: [[2001]]}
+  title: 'Keeping mum as the project goes under: Toward an explanatory model'
+  container-title: Journal of Management Information Systems
+  volume: 18
+  issue: 2
+  page: 189-227
+  DOI: 10.1080/07421222.2001.11045677
+  x-check: verified
+- id: snow2007
+  type: article-journal
+  author: [{family: Snow, given: Andrew P.}, {family: Keil, given: Mark}, {family: Wallace, given: Linda G.}]
+  issued: {date-parts: [[2007]]}
+  title: The effects of optimistic and pessimistic biasing on software project status reporting
+  container-title: Information & Management
+  volume: 44
+  issue: 2
+  page: 130-141
+  DOI: 10.1016/j.im.2006.10.009
+  x-check: verified
+- id: sommerville1997
+  type: book
+  author: [{family: Sommerville, given: Ian}, {family: Sawyer, given: Pete}]
+  issued: {date-parts: [[1997]]}
+  title: 'Requirements engineering: A good practice guide'
+  publisher: John Wiley
+  x-check: verified
+- id: spiegler2021
+  type: article-journal
+  author: [{family: Spiegler, given: Simone V.}, {family: Heinecke, given: Christoph}, {family: Wagner, given: Stefan}]
+  issued: {date-parts: [[2021]]}
+  title: An empirical study on changing leadership in agile teams
+  container-title: Empirical Software Engineering
+  volume: 26
+  issue: 3
+  number: '41'
+  DOI: 10.1007/s10664-021-09949-5
   x-check: verified
 - id: spracklen2025
   type: paper-conference
@@ -602,6 +1914,57 @@ references:
   DOI: 10.24251/HICSS.2025.883
   URL: https://hdl.handle.net/10125/109735
   x-check: verified
+- id: tannenbaum1958
+  type: article-journal
+  author: [{family: Tannenbaum, given: Robert}, {family: Schmidt, given: Warren H.}]
+  issued: {date-parts: [[1958]]}
+  title: How to choose a leadership pattern
+  container-title: Harvard Business Review
+  volume: 36
+  issue: 2
+  page: 95-101
+  x-check: verified
+- id: tuckman1965
+  type: article-journal
+  author: [{family: Tuckman, given: Bruce W.}]
+  issued: {date-parts: [[1965]]}
+  title: Developmental sequence in small groups
+  container-title: Psychological Bulletin
+  volume: 63
+  issue: 6
+  page: 384-399
+  DOI: 10.1037/h0022100
+  x-check: verified
+- id: tuckman1977
+  type: article-journal
+  author: [{family: Tuckman, given: Bruce W.}, {family: Jensen, given: Mary Ann C.}]
+  issued: {date-parts: [[1977]]}
+  title: Stages of small-group development revisited
+  container-title: Group & Organization Studies
+  volume: 2
+  issue: 4
+  page: 419-427
+  DOI: 10.1177/105960117700200404
+  x-check: verified
+- id: un2015
+  type: report
+  author: [{literal: United Nations}]
+  issued: {date-parts: [[2015]]}
+  title: 'Transforming our world: The 2030 Agenda for Sustainable Development'
+  number: A/RES/70/1
+  URL: https://sdgs.un.org/2030agenda
+  x-check: verified
+- id: valtonen2025
+  type: article-journal
+  author: [{family: Valtonen, given: Alena}, {family: Holopainen, given: Mira}]
+  issued: {date-parts: [[2025]]}
+  title: Mitigating employee resistance and achieving well-being in digital transformation
+  container-title: Information Technology & People
+  volume: 38
+  issue: 8
+  page: 42-72
+  DOI: 10.1108/ITP-05-2024-0701
+  x-check: verified
 - id: varajao2021
   type: article-journal
   author: [{family: Varajão, given: João}, {family: Trigo, given: António}, {family: Pereira, given: José Luís}, {family: Moura, given: Isabel}]
@@ -613,12 +1976,23 @@ references:
   page: 62-74
   DOI: 10.12821/ijispm090404
   x-check: verified
+- id: venkatesh2003
+  type: article-journal
+  author: [{family: Venkatesh, given: Viswanath}, {family: Morris, given: Michael G.}, {family: Davis, given: Gordon B.}, {family: Davis, given: Fred D.}]
+  issued: {date-parts: [[2003]]}
+  title: 'User acceptance of information technology: Toward a unified view'
+  container-title: MIS Quarterly
+  volume: 27
+  issue: 3
+  page: 425-478
+  DOI: 10.2307/30036540
+  x-check: verified
 - id: w3c2018
-  type: standard
+  type: webpage
   author: [{literal: World Wide Web Consortium}]
   issued: {date-parts: [[2018]]}
   title: Web Content Accessibility Guidelines (WCAG) 2.1
-  number: W3C Recommendation
+  genre: W3C Recommendation, updated May 6, 2025
   URL: https://www.w3.org/TR/WCAG21
   x-check: verified
 - id: ward2012
@@ -628,6 +2002,13 @@ references:
   title: 'Benefits management: How to increase the business value of your IT projects'
   edition: 2
   publisher: John Wiley & Sons
+  x-check: verified
+- id: watzlawick1967
+  type: book
+  author: [{family: Watzlawick, given: Paul}, {family: Beavin, given: Janet Helmick}, {family: Jackson, given: Don D.}]
+  issued: {date-parts: [[1967]]}
+  title: 'Pragmatics of human communication: A study of interactional patterns, pathologies, and paradoxes'
+  publisher: W. W. Norton
   x-check: verified
 - id: wced1987
   type: book
@@ -657,13 +2038,54 @@ references:
   issue: 2
   page: 26-34
   x-check: verified
+- id: weston2024
+  type: post-weblog
+  author: [{family: Weston, given: David}]
+  issued: {date-parts: [[2024, 7, 20]]}
+  title: Helping our customers through the CrowdStrike outage
+  container-title: Official Microsoft Blog
+  URL: https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/
+  x-check: verified
 - id: wieczorrek2011
   type: book
   author: [{family: Wieczorrek, given: Hans W.}, {family: Mertens, given: Peter}]
   issued: {date-parts: [[2011]]}
-  title: 'Management von IT-Projekten: Von der Planung zur Realisierung'
+  title: 'Management von IT-Projekten: Von der Planung zur Realisierung <span class="nodecor">[Management of IT projects: From planning to realisation]</span>'
   edition: 4
   publisher: Springer
   DOI: 10.1007/978-3-642-16127-8
   x-check: partial
-  x-translation: 'Management of IT projects: From planning to realisation'
+- id: wiegers2013
+  type: book
+  author: [{family: Wiegers, given: Karl}, {family: Beatty, given: Joy}]
+  issued: {date-parts: [[2013]]}
+  title: Software requirements
+  edition: 3
+  publisher: Microsoft Press
+  x-check: verified
+- id: wivestad2025
+  type: paper-conference
+  author: [{family: Wivestad, given: Viggo Tellefsen}, {family: Barbala, given: Astri}, {family: Stray, given: Viktoria}]
+  editor: [{family: Marchesi, given: Lodovica}, {family: Goldman, given: Alfredo}, {family: Lunesu, given: Maria Ilaria}, {family: Przybyłek, given: Adam}, {family: Aguiar, given: Ademar}, {family: Morgan, given: Lorraine}, {family: Wang, given: Xiaofeng}, {family: Pinna, given: Andrea}]
+  issued: {date-parts: [[2025]]}
+  title: 'Copilot''s island of joy: Balancing individual satisfaction with team interaction in agile development'
+  container-title: Agile processes in software engineering and extreme programming – Workshops
+  page: 123-129
+  publisher: Springer
+  DOI: 10.1007/978-3-031-72781-8_13
+  x-check: verified
+  collection-title: Lecture Notes in Business Information Processing
+  collection-number: 524
+- id: wivestad2025b
+  type: paper-conference
+  author: [{family: Wivestad, given: Viggo Tellefsen}, {family: Ulfsnes, given: Rasmus}]
+  editor: [{family: Marchesi, given: Lodovica}, {family: Goldman, given: Alfredo}, {family: Lunesu, given: Maria Ilaria}, {family: Przybyłek, given: Adam}, {family: Aguiar, given: Ademar}, {family: Morgan, given: Lorraine}, {family: Wang, given: Xiaofeng}, {family: Pinna, given: Andrea}]
+  issued: {date-parts: [[2025]]}
+  title: 'A journey through SPACE: Unpacking the perceived productivity of GitHub Copilot'
+  container-title: Agile processes in software engineering and extreme programming – Workshops
+  page: 42-50
+  publisher: Springer
+  DOI: 10.1007/978-3-031-72781-8_5
+  x-check: verified
+  collection-title: Lecture Notes in Business Information Processing
+  collection-number: 524

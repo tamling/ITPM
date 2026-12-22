@@ -2,7 +2,7 @@
 
 Quarto book for BU5300 (Høyskolen Kristiania), modelled on the GRC1100,
 SKY2100 and IKT448 course-script repositories. One chapter per lecture,
-written from the Spring 2027 slide decks. Chapters are added one at a time.
+written from the Spring 2027 slide decks.
 
 ```
 _quarto.yml               project config; annotations flag (ON); answers/ excluded
@@ -13,6 +13,7 @@ answers/                  answer keys - source-only, never rendered
 canvas-export/            the self-check questions as Canvas quizzes
 appendix/                 how-to-annotate
 includes/                 Hypothesis, noindex, exercise engine, AI note
+references.yaml, apa.csl  all sources; Quarto prints them in APA 7
 tools/                    deck_figures.py, check_tables.py, annotation audit trail
 ```
 

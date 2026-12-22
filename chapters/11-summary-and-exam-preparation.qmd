@@ -303,7 +303,7 @@ A perceived result rests on self-reports: People say what they think or feel. A 
 | Evidence | Result | n | Source |
 |:----------|:---------------------------------------|:-------|:-----------------------|
 | Perceived | 44 % of the respondents use AI for status reports, 44 % for minutes | 34 | [@muszynska2025, p. 6 of the PDF] |
-| Perceived | 67 % of the respondents feel more productive with GitHub Copilot | 120 | [@wivestad2025, p. 46] |
+| Perceived | 67 % of the respondents feel more productive with GitHub Copilot | 120 | [@wivestad2025b, p. 46] |
 | Measured | Generative AI was used in 46 of 49 observed programming sessions | 49 | [@stray2025, p. 7381] |
 | Measured | A model that flags failing projects from status data: Precision 82 %, recall 50 % | not reported | [@darby2024, p. 5] |
 | Measured | Effort estimates by GPT-4: Median 4,000 or 150 hours, depending on the wording of the request | 2 × 88 prompts | [@calikli2025{}, FSE051:9-11] |
@@ -311,7 +311,7 @@ A perceived result rests on self-reports: People say what they think or feel. A 
 Five studies of AI in projects; n counts respondents, sessions or prompts. The studies are small, and two of the five rest on self-reports.
 :::
 
-Handle @tbl-11-ai-evidence with care. *The question shapes the answer*: When Wivestad and Ulfsnes [-@wivestad2025, p. 46] asked what had changed, 30 % reported a better flow in their work; in GitHub's own survey, which asked for agreement, it was 73 %. *Precision needs recall*: Of the projects that the model of Darby and Lane [-@darby2024, p. 5] flagged, 82 % did fail, but it flagged only half of those that failed. The data came from 73 projects of one university, and the size of the test set is not reported. *The wording moves the estimate*: So do not paste a number from a language model into section 4.
+Handle @tbl-11-ai-evidence with care. *The question shapes the answer*: When Wivestad and Ulfsnes [-@wivestad2025b, p. 46] asked what had changed, 30 % reported a better flow in their work; in GitHub's own survey, which asked for agreement, it was 73 %. *Precision needs recall*: Of the projects that the model of Darby and Lane [-@darby2024, p. 5] flagged, 82 % did fail, but it flagged only half of those that failed. The data came from 73 projects of one university, and the size of the test set is not reported. *The wording moves the estimate*: So do not paste a number from a language model into section 4.
 
 None of the five studies measures the effect of AI on schedule, cost, quality or benefits of real projects. Even the time saving of about 23 minutes per day in one of them is an estimate by the developers themselves [@stray2025, pp. 7383, 7389]. AI may well make projects more successful; these studies do not show it.
 
@@ -430,5 +430,4 @@ Contribution table, measured result, perceived result, portfolio exam, precision
 
 ## References {#sec-11-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>

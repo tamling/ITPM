@@ -568,5 +568,4 @@ Before the next chapter, on quality and risk, read Chapters 14 and 15 of Cadle a
 
 ## References {#sec-07-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>

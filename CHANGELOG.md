@@ -8,3 +8,13 @@ by name or handle.
 - Set up the book; Chapter 1 drafted from Lecture 1 (v1.10).
 - Chapter 2 drafted from Lecture 2 (v1.8).
 - Chapter 3 drafted from Lecture 3 (v1.9).
+- Chapter 4 drafted from Lecture 4 (v1.8).
+- Chapter 5 drafted from Lecture 5 (v1.8).
+- Chapter 6 drafted from Lecture 6 (v1.8).
+- Chapter 7 drafted from Lecture 7 (v1.9).
+- Chapter 8 drafted from Lecture 8 (v1.8).
+- Chapter 9 drafted from Lecture 9 (v1.8).
+- Chapter 10 drafted from Lecture 10 (v1.9).
+- Chapter 11 drafted from Lecture 11 (v1.9).
+- All citations and reference lists in APA 7, generated from
+  `references.yaml`; every chapter prints its own list.

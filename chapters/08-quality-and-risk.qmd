@@ -78,7 +78,7 @@ Security and privacy were handled more reactively than quality, and such issues 
 
 ### Built right, right product, accepted
 
-@sec-03-predictive introduced *verification*, the check against the specification, and *validation*, the check against the users' need. @boehm1984 put them as two questions: "Am I building the product right?" and "Am I building the right product?" Together they give four cases (@fig-08-vv-grid).
+@sec-03-predictive introduced *verification*, the check against the specification, and *validation*, the check against the users' need. @boehm1984b put them as two questions: "Am I building the product right?" and "Am I building the right product?" Together they give four cases (@fig-08-vv-grid).
 
 ![Verification and validation combined (illustrative). Only the shaded field is ready for acceptance.](figures/fig-08-vv-grid.svg){#fig-08-vv-grid width=90%}
 
@@ -147,7 +147,7 @@ jobs:
       - run: npm test            # run the tests
 ```
 
-The result of each test appears in the pull request, and rules for the main branch can block a merge until the required checks have passed [@github-protected-branches]. The check script of your course project can run in such a workflow; groups without a repository run it on their own computer.
+The result of each test appears in the pull request, and rules for the main branch can block a merge until the required checks have passed [@github-nd-c]. The check script of your course project can run in such a workflow; groups without a repository run it on their own computer.
 
 ### Reviews and inspections
 
@@ -662,5 +662,4 @@ Before the next chapter, read Chapters 18 and 21 of Cadle and Yeates [-@cadle200
 
 ## References {#sec-08-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>

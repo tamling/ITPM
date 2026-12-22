@@ -19,8 +19,7 @@ annotations: true
 
 book:
   title: "BU5300 — Course Script"
-  # One chapter per lecture (Spring 2027, eleven lectures). Chapters are
-  # added one at a time after review; so far: Chapters 1-3.
+  # One chapter per lecture (Spring 2027, eleven lectures).
   chapters:
     - index.qmd
     - how-to-use.qmd
@@ -39,16 +38,9 @@ book:
     - appendix/how-to-annotate.qmd
 # Citations: Every source is one entry in references.yaml; Quarto prints
 # in-text citations and the reference list of each chapter in APA 7.
-bibliography:
-  - references.yaml
-  - refs/04.yaml
-  - refs/05.yaml
-  - refs/06.yaml
-  - refs/07.yaml
-  - refs/08.yaml
-  - refs/09.yaml
-  - refs/10.yaml
-  - refs/11.yaml
+# In a chapter, write the list as <div id="refs"></div>: With ::: {#refs}
+# a Quarto book shows only the list of the first chapter.
+bibliography: references.yaml
 csl: apa.csl
 link-citations: true
 

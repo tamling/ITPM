@@ -583,5 +583,4 @@ Before the next chapter, read Chapters 7, 8 and 10 of Cadle and Yeates [-@cadle2
 
 ## References {#sec-04-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>
