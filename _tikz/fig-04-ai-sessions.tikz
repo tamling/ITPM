@@ -1,0 +1,12 @@
+% BU5300_Lecture4_v1.8.tex: Generative AI in the team: The evidence
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,anchor=east] at (0,0.36) {solo sessions};
+    \foreach \i in {1,...,16}{\node[kdot=6pt] at (\i*0.28,0.36) {};}
+    \node[ktiny,anchor=west] at (4.75,0.36) {16 of 16};
+    \node[klab,anchor=east] at (0,0) {pair sessions};
+    \foreach \i in {1,...,30}{\node[kdot=6pt] at (\i*0.28,0) {};}
+    \foreach \i in {31,32,33}{\node[kring=6pt] at (\i*0.28,0) {};}
+    \node[ktiny,anchor=west] at (9.47,0) {30 of 33};
+    \node[kdot=6pt] at (6.6,0.36) {}; \node[ktiny,anchor=west] at (6.72,0.36) {generative AI used};
+    \node[kring=6pt] at (8.9,0.36) {}; \node[ktiny,anchor=west] at (9.02,0.36) {not used};
+  \end{tikzpicture}

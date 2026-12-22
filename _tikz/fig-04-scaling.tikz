@@ -1,0 +1,11 @@
+% BU5300_Lecture4_v1.8.tex: Scaling agile
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kristiania!45,dashed,thick] (-3.2,0.55) -- (3.2,0.55) -- (3.2,-0.55) -- (-3.2,-0.55) -- cycle;
+    \node[ktiny,fill=white,inner sep=1pt] at (0,0.55) {coordination between teams};
+    \foreach \x/\y in {-3.2/0.55,3.2/0.55,-3.2/-0.55,3.2/-0.55}{\draw[kgrey,thick] (0,0) -- (\x,\y);}
+    \node[ellipse,fill=kristiania,text=white,minimum width=2.5cm,minimum height=0.75cm,font=\tiny\bfseries,align=center,inner sep=0pt] at (0,0) {joint planning, integration,\\shared architecture};
+    \foreach \x/\y/\t/\anc/\dx in {-3.2/0.55/team 1/east/-0.5,3.2/0.55/team 2/west/0.5,-3.2/-0.55/team 3/east/-0.5,3.2/-0.55/team 4/west/0.5}{
+      \fill[white] (\x-0.45,\y-0.2) rectangle (\x+0.45,\y+0.24);
+      \kperson{\x-0.26,\y-0.15}{kgrey}{0.7} \kperson{\x,\y-0.15}{kgrey}{0.7} \kperson{\x+0.26,\y-0.15}{kgrey}{0.7}
+      \node[klab,anchor=\anc] at (\x+\dx,\y) {\t};}
+  \end{tikzpicture}

@@ -1,0 +1,8 @@
+% BU5300_Lecture4_v1.8.tex: Empirical process control
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\footnotesize\bfseries,text=kristiania] at (0,0) {Scrum\\events};
+    \foreach \a/\t/\anc [count=\i] in {90/transparency/south,-30/inspection/west,210/adaptation/east}{
+      \node[kdot=8pt] (p\i) at (\a:0.8) {};
+      \node[klab,anchor=\anc] at (\a:0.97) {\t};}
+    \foreach \i/\j in {1/2,2/3,3/1}{\draw[carr=30,shorten >=3pt,shorten <=3pt] (p\i) to (p\j);}
+  \end{tikzpicture}

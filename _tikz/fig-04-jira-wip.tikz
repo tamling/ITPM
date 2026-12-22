@@ -1,0 +1,9 @@
+% BU5300_Lecture4_v1.8.tex: In the tool: Work-in-progress limits in Jira
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \x/\c/\lim/\st in {0/Backlog//0,2.9/Selected for Development/min 2/2,5.8/In Progress/max 3/1,8.7/Done//0}{
+      \draw[kgrey!60,fill=gray!6] (\x,-1.25) rectangle (\x+2.8,0);
+      \ifnum\st=1 \fill[kristiania] (\x,0) rectangle (\x+2.8,0.5); \node[font=\tiny\bfseries,text=white] at (\x+1.4,0.36) {\c}; \node[font=\tiny,text=white] at (\x+1.4,0.13) {4 work items, \lim};
+      \else\ifnum\st=2 \draw[kristiania,dashed,fill=white] (\x,0) rectangle (\x+2.8,0.5); \node[font=\tiny\bfseries] at (\x+1.4,0.36) {\c}; \node[ktiny] at (\x+1.4,0.13) {1 work item, \lim};
+      \else \draw[kgrey!60,fill=white] (\x,0) rectangle (\x+2.8,0.5); \node[font=\tiny\bfseries] at (\x+1.4,0.25) {\c};\fi\fi}
+    \foreach \x/\y in {0.1/-0.22,0.1/-0.48,0.1/-0.74,3.0/-0.22,5.9/-0.22,5.9/-0.48,5.9/-0.74,5.9/-1.0,8.8/-0.22,8.8/-0.48}{\node[chip,minimum width=2.6cm,minimum height=0.2cm,inner sep=0pt,anchor=west] at (\x,\y) {};}
+  \end{tikzpicture}

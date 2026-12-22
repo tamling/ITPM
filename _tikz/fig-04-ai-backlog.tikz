@@ -1,0 +1,9 @@
+% BU5300_Lecture4_v1.8.tex: Generative AI and the product backlog
+\begin{tikzpicture}[font=\scriptsize,node distance=0.4cm]
+    \node[flowfill,minimum width=1.9cm,minimum height=0.5cm,align=center] (i) {feedback,\\vision};
+    \node[flowfill,minimum width=1.4cm,minimum height=0.5cm,right=of i] (m) {LLM};
+    \node[flowfill,minimum width=2.1cm,minimum height=0.5cm,align=center,right=of m] (d) {draft epics\\and stories};
+    \node[flowfill,minimum width=2.1cm,minimum height=0.5cm,align=center,right=of d] (r) {review with\\stakeholders};
+    \node[flowdark,minimum width=1.9cm,minimum height=0.5cm,right=of r] (b) {backlog};
+    \foreach \u/\v in {i/m,m/d,d/r,r/b}{\draw[arr] (\u)--(\v);}
+  \end{tikzpicture}

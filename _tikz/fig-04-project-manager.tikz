@@ -1,0 +1,6 @@
+% BU5300_Lecture4_v1.8.tex: The project manager in agile projects
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \r/\c/\t in {2.0/kristiania!6/{organisation, suppliers},1.5/kristiania!14/{steering committee},1.0/kristiania!30/{project manager}}{
+      \fill[\c] (0,0) ellipse ({\r*2.4} and \r*0.54); \node[ktiny,anchor=north,inner sep=1pt] at (0,{\r*0.54-0.03}) {\t};}
+    \fill[kristiania] (0,0) ellipse (1.1 and 0.27); \node[text=white,font=\tiny\bfseries] at (0,0) {Scrum team};
+  \end{tikzpicture}

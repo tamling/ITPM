@@ -1,0 +1,8 @@
+% BU5300_Lecture4_v1.8.tex: The Kanban method
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \x/\t in {0/to do,2.6/doing (WIP 3),5.2/test (WIP 2),7.8/done}{
+      \node[flow,fill=gray!6,minimum width=2.4cm,minimum height=1.6cm,anchor=north] at (\x,0) {};
+      \node[font=\scriptsize\bfseries,anchor=north] at (\x,-0.05) {\t};}
+    \foreach \x/\y in {0/-0.62,0/-0.99,0/-1.36,2.6/-0.62,2.6/-0.99,2.6/-1.36,5.2/-0.62,5.2/-0.99,7.8/-0.62}{
+      \node[chip,minimum width=1.8cm,minimum height=0.28cm,inner sep=1pt] at (\x,\y) {};}
+  \end{tikzpicture}

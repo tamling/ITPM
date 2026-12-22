@@ -1,0 +1,9 @@
+% BU5300_Lecture4_v1.8.tex: Where agile comes from
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,thick] (-0.2,0) -- (0.55,0); \draw[kgrey,thick] (0.85,0) -- (11.6,0);
+    \draw[kgrey] (0.5,-0.13) -- (0.62,0.13); \draw[kgrey] (0.78,-0.13) -- (0.9,0.13);
+    \foreach \x/\t/\d [count=\i] in {0.15/{Kanban\\at Toyota}/late 1940s,1.48/{rugby\\approach}/1986,2.6/{Lean\\in the West}/1990,4.0/{Scrum\\presented}/1995,5.68/{\textbf{Agile}\\\textbf{Manifesto}}/2001,8.2/{Anderson's\\Kanban book}/2010,11.0/{Scrum Guide\\revised}/2020}{
+      \ifnum\i=5 \node[kdot=10pt] at (\x,0) {};\else\node[kdot=7pt] at (\x,0) {};\fi
+      \ifodd\i \node[klab,above=4pt] at (\x,0.05) {\t}; \node[ktiny,below=4pt] at (\x,-0.05) {\d};
+      \else \node[klab,below=4pt] at (\x,-0.05) {\t}; \node[ktiny,above=4pt] at (\x,0.05) {\d};\fi}
+  \end{tikzpicture}

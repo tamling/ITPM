@@ -1,0 +1,9 @@
+% BU5300_Lecture4_v1.8.tex: Sprint review and retrospective
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania,opacity=0.18] (0,0) ellipse (1.8 and 0.7); \fill[kgrey,opacity=0.15] (2.3,0) ellipse (1.8 and 0.7);
+    \node[klab] at (-0.65,0.2) {\textbf{sprint review}}; \node[ktiny] at (-0.65,-0.18) {product, stakeholders};
+    \node[klab] at (2.95,0.2) {\textbf{retrospective}}; \node[ktiny] at (2.95,-0.18) {process, Scrum team};
+    \node[font=\scriptsize\bfseries,align=center] at (1.15,0) {inspect\\\& adapt};
+    \node[ktiny,anchor=north] at (-0.65,-0.74) {Output: Updated product backlog};
+    \node[ktiny,anchor=north] at (2.95,-0.74) {Output: Improvements};
+  \end{tikzpicture}

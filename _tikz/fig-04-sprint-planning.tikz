@@ -1,0 +1,9 @@
+% BU5300_Lecture4_v1.8.tex: Sprint planning
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \i/\w/\t/\who in {0/3.3/{product backlog, ordered}/{product owner orders},1/2.85/{Why: Sprint goal}/{product owner proposes, team defines},2/2.4/{What: Selected items}/{developers select},3/1.95/{How: Plan of the work}/{developers plan}}{
+      \fill[kristiania!\the\numexpr 12+26*\i\relax] (-\w,-\i*0.5) -- (\w,-\i*0.5) -- (\w-0.28,-\i*0.5-0.45) -- (-\w+0.28,-\i*0.5-0.45) -- cycle;
+      \ifnum\i>1 \node[text=white] at (0,-\i*0.5-0.22) {\t};\else\node at (0,-\i*0.5-0.22) {\t};\fi
+      \node[ktiny,anchor=east] at (-3.5,-\i*0.5-0.22) {\who};}
+    \draw[kgrey,decorate,decoration={brace,amplitude=4pt}] (3.05,-0.52) -- (3.05,-1.93);
+    \node[klab,anchor=west,font=\scriptsize\bfseries,text=kristiania] at (3.25,-1.22) {sprint backlog};
+  \end{tikzpicture}

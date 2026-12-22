@@ -1,0 +1,12 @@
+% BU5300_Lecture4_v1.8.tex: The Scrum team
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey!40,fill=gray!5,rounded corners=4pt] (-0.4,-0.62) rectangle (9.9,1.2);
+    \node[klab,anchor=north west,font=\scriptsize\bfseries] at (-0.3,1.17) {Scrum team};
+    \node[ktiny,anchor=north east] at (9.8,1.15) {typically 10 or fewer people, no sub-teams};
+    \kperson{0.9,0}{kristiania}{1.35}
+    \node[klab,anchor=north] at (0.9,-0.08) {product owner};
+    \kperson{3.0,0}{kristiania!55}{1.35}
+    \node[klab,anchor=north] at (3.0,-0.08) {scrum master};
+    \foreach \x in {5.1,5.85,6.6,7.35,8.1,8.85}{\kperson{\x,0}{kgrey}{1.35}}
+    \node[klab,anchor=north] at (6.975,-0.08) {developers};
+  \end{tikzpicture}

@@ -1,0 +1,11 @@
+% BU5300_Lecture4_v1.8.tex: Story points and velocity
+\begin{tikzpicture}[font=\scriptsize,yscale=0.032,xscale=1]
+    \draw[kgrey,->] (0,0) -- (6.2,0) node[below left,yshift=-2pt]{sprint};
+    \draw[kgrey,->] (0,0) -- (0,30) node[left]{points};
+    \foreach \x/\v in {1/18,2/23,3/20,4/25,5/22}{
+      \fill[kristiania!35] (\x-0.3,0) rectangle (\x+0.3,\v);
+      \node[font=\tiny] at (\x,\v/2) {\v};
+      \node[font=\tiny,text=kgrey] at (\x,-4.5) {\x};}
+    \draw[kristiania,thick,dashed] (0.5,21.6) -- (5.6,21.6) node[right,font=\tiny,text=kristiania]{average 21.6};
+    \node[ktiny,anchor=west,align=left,text width=5.4cm] at (7.3,14) {Illustrative velocities of one team, n = 5 sprints. At an average velocity of 21.6 points, the 78 points of must, should and could have need about four sprints.};
+  \end{tikzpicture}
