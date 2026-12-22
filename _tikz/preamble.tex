@@ -80,4 +80,10 @@
 % \kcheck / \kcross small symbols
 \newcommand{\kcheck}{\textcolor{riskLow}{\ensuremath{\checkmark}}}
 \newcommand{\kcross}{\textcolor{kristiania}{\ensuremath{\times}}}
+% \kpie{x,y}{score 0-10}: Harvey ball filled in proportion to a score out of 10
+\newcommand{\kpie}[2]{%
+  \begin{scope}[shift={(#1)}]
+    \draw[kgrey,fill=white] (0,0) circle (0.12);
+    \ifnum#2>0 \fill[kristiania] (0,0) -- (0,0.12) arc (90:90-36*#2:0.12) -- cycle;\fi
+  \end{scope}}
 \begin{document}

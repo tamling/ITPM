@@ -1,0 +1,8 @@
+% BU5300_Lecture2_v1.8.tex: The project board
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,thick] (0,0) -- (11.4,0);
+    \foreach \x/\t [count=\i] in {0.7/authorise initiation,3.2/authorise the project,5.7/authorise a stage,8.2/authorise a stage,10.7/authorise closure}{
+      \node[diamond,fill=kristiania,inner sep=2pt] at (\x,0) {};
+      \ifodd\i \node[klab,above=1pt] at (\x,0.05) {\t}; \else \node[klab,below=1pt] at (\x,-0.05) {\t};\fi}
+    \foreach \x in {4.45,6.95,9.45}{\node[isosceles triangle,isosceles triangle apex angle=60,shape border rotate=90,fill=kgrey,inner sep=1.3pt] at (\x,0) {};}
+  \end{tikzpicture}

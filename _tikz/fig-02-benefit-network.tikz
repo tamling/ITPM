@@ -1,0 +1,9 @@
+% BU5300_Lecture2_v1.8.tex: Benefits realisation
+\begin{tikzpicture}[font=\scriptsize,node distance=0.45cm]
+    \node[flowfill,minimum width=1.95cm,minimum height=0.95cm] (e) {\textbf{IT enabler}\\STN app};
+    \node[flowfill,minimum width=1.95cm,minimum height=0.95cm,right=of e] (ec) {\textbf{Enabling}\\\textbf{change}\\venues share data};
+    \node[flowfill,minimum width=1.95cm,minimum height=0.95cm,right=of ec] (bc) {\textbf{Business}\\\textbf{change}\\tailored tours};
+    \node[flowfill,minimum width=1.95cm,minimum height=0.95cm,right=of bc] (b) {\textbf{Benefit}\\more visits\\outside centre};
+    \node[flowdark,minimum width=1.95cm,minimum height=0.95cm,right=of b] (o) {\textbf{Objective}\\spread tourism\\in the city};
+    \draw[arr] (e)--(ec); \draw[arr] (ec)--(bc); \draw[arr] (bc)--(b); \draw[arr] (b)--(o);
+  \end{tikzpicture}

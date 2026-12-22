@@ -1,0 +1,12 @@
+% BU5300_Lecture2_v1.8.tex: Case: The Norwegian state project model
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \x/\w/\t/\c in {0/1.8/idea/kristiania!10,1.9/3.4/concept phase/kristiania!25,5.4/3.4/pre-project/kristiania!45,8.9/2.4/execution/kristiania!80}{
+      \fill[\c] (\x,0) rectangle (\x+\w,0.38);
+      \node[klab,inner sep=1pt] at (\x+0.5*\w,0.19) {\t};}
+    \foreach \x/\q/\d in {5.3/QA1/{Government chooses concept},8.8/QA2/{Storting decides on investment}}{
+      \node[diamond,fill=ink,draw=white,thick,inner sep=2.4pt] at (\x,0.19) {};
+      \node[font=\tiny\bfseries,text=kristiania,anchor=south,inner sep=1pt] at (\x,0.4) {\q};
+      \node[ktiny,anchor=south,inner sep=1pt] at (\x,0.58) {\d};}
+    \node[ktiny,text=ink,anchor=north,inner sep=1pt] at (3.6,-0.04) {do-nothing alternative + two or more concepts};
+    \node[ktiny,text=ink,anchor=north,inner sep=1pt] at (7.1,-0.04) {target P50, total P85};
+  \end{tikzpicture}

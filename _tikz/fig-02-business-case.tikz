@@ -1,0 +1,9 @@
+% BU5300_Lecture2_v1.8.tex: What a business case is
+\begin{tikzpicture}[font=\scriptsize,node distance=0.45cm]
+  \node[flowfill,minimum width=1.5cm,minimum height=0.55cm] (a) {problem};
+  \node[flowfill,minimum width=1.5cm,minimum height=0.55cm,right=of a] (b) {options};
+  \node[flowfill,minimum width=1.9cm,minimum height=0.55cm,right=of b] (c) {costs, benefits};
+  \node[flowfill,minimum width=1.9cm,minimum height=0.55cm,right=of c] (d) {recommendation};
+  \node[flowdark,minimum width=1.5cm,minimum height=0.55cm,right=of d] (e) {go/no-go};
+  \draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d); \draw[arr] (d)--(e);
+\end{tikzpicture}

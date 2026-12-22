@@ -1,0 +1,13 @@
+% BU5300_Lecture2_v1.8.tex: Costs over time
+\begin{tikzpicture}[font=\scriptsize,yscale=0.62]
+    \draw[kgrey,->] (0,0) -- (11.2,0);
+    \node[kgrey,anchor=west] at (11.0,-1.7) {year};
+    \foreach \x/\l in {1/0,3.5/1,6/2,8.5/3,10.5/4}{\draw[kgrey] (\x,0.08)--(\x,-0.08); \node[kgrey] at (\x,-1.7) {\l};}
+    \fill[kristiania] (0.5,0) rectangle (1.5,-1.4);
+    \foreach \x in {3.5,6,8.5,10.5}{\fill[kristiania!45] (\x-0.4,0) rectangle (\x+0.4,-0.45);}
+    \foreach \x/\h in {3.5/0.8,6/1.1,8.5/1.2,10.5/1.2}{\fill[kteal] (\x-0.4,0) rectangle (\x+0.4,\h);}
+    \draw[dashed,kgrey] (2.2,-1.5) -- (2.2,1.4) node[above]{go-live};
+    \node[anchor=east,font=\tiny] at (0.4,-0.7) {one-time costs};
+    \node[anchor=west,font=\tiny] at (3.0,-0.7) {recurring costs};
+    \node[anchor=west,font=\tiny] at (3.0,1.05) {benefits};
+  \end{tikzpicture}

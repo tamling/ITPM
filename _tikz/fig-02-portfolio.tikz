@@ -1,0 +1,9 @@
+% BU5300_Lecture2_v1.8.tex: Programmes, portfolios and IT governance
+\begin{tikzpicture}[font=\tiny]
+  \draw[kristiania,thick,rounded corners=3pt] (0,0) rectangle (7.2,1.25);
+  \node[anchor=north east,font=\tiny\bfseries,text=kristiania] at (7.15,1.22) {portfolio};
+  \draw[kblue,thick,rounded corners=3pt,fill=kblue!8] (0.25,0.12) rectangle (4.3,0.95);
+  \node[anchor=north west,text=kblue,font=\tiny\bfseries] at (0.3,0.95) {programme};
+  \foreach \x in {0.5,1.8,3.1}{\node[stage,minimum width=1.05cm,minimum height=0.35cm,font=\tiny,anchor=south west,inner sep=1pt] at (\x,0.2) {project};}
+  \foreach \x in {4.6,5.9}{\node[stage,minimum width=1.05cm,minimum height=0.35cm,font=\tiny,anchor=south west,inner sep=1pt] at (\x,0.2) {project};}
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+% BU5300_Lecture2_v1.8.tex: Options, including doing nothing
+\begin{tikzpicture}[font=\scriptsize]
+  \foreach \t/\w/\c [count=\i] in {do nothing/0.03/kgrey,do minimum/1.6/kristiania!45,do something/3.2/kristiania}{
+    \node[anchor=east] at (0,-\i*0.42) {\t};
+    \fill[\c] (0.15,-\i*0.42-0.13) rectangle (0.15+\w,-\i*0.42+0.13);}
+  \node[font=\tiny,text=kgrey,anchor=west] at (0.25,-0.42) {none};
+  \node[font=\tiny,text=kgrey,anchor=west] at (3.5,-0.84) {investment (schematic)};
+\end{tikzpicture}

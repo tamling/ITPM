@@ -1,0 +1,7 @@
+% BU5300_Lecture2_v1.8.tex: The business case across the project
+\begin{tikzpicture}[font=\scriptsize]
+  \draw[kgrey,thick,->] (0,0) -- (8.6,0) node[right,font=\tiny]{time};
+  \foreach \x/\t in {0.6/approval,2.8/stage gate,5.0/stage gate,7.6/evaluation}{
+    \node[pill] at (\x,0.35) {\t}; \fill[kristiania] (\x,0) circle (2pt);}
+  \node[font=\tiny,text=kgrey] at (4.1,-0.28) {business case reviewed and updated};
+\end{tikzpicture}

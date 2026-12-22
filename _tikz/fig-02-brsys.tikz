@@ -1,0 +1,20 @@
+% BU5300_Lecture2_v1.8.tex: Case: BRsys at the Br{\o}nn{\o}ysund Register Centre
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t/\v/\d/\c [count=\i] in {pre-study 2010/425/425/kgrey!45,target budget 2017/1072/{1\,072}/kristiania!45,total budget 2017/1213/{1\,213}/kristiania!70,forecast 2020/1408/{1\,408}/kristiania}{
+      \node[klab,anchor=east] at (0,-\i*0.3) {\t};
+      \fill[\c] (0.1,-\i*0.3-0.1) rectangle (0.1+0.003*\v,-\i*0.3+0.1);
+      \node[ktiny,text=ink,anchor=west] at (0.14+0.003*\v,-\i*0.3) {\d};}
+    \draw[kgrey] (0.1,-0.12) -- (0.1,-1.32);
+    \node[ktiny,anchor=north west] at (0.1,-1.34) {million NOK, 2017 prices; 2010 figure as stated};
+    \begin{scope}[shift={(6.0,-0.75)},x=0.38cm]
+      \draw[kgrey,->] (0,0) -- (11.6,0) node[right,ktiny]{year};
+      \foreach \y in {0,5,10}{\node[ktiny,below,inner sep=1pt] at (\y,-0.05) {\the\numexpr 2017+\y\relax};}
+      \fill[kristiania!45] (0,-0.06) rectangle (5,0.06);
+      \fill[kristiania] (5,-0.06) rectangle (11,0.06);
+      \node[circle,draw=kgrey,fill=white,thick,inner sep=0pt,minimum size=6pt] at (5,0) {};
+      \node[kdot=7pt] at (11,0) {};
+      \node[ktiny,above=3pt,inner sep=1pt] at (5,0) {planned 2022};
+      \node[ktiny,above=3pt,inner sep=1pt,text=kristiania] at (11,0) {expected 2028};
+      \node[ktiny,anchor=south] at (5.5,0.55) {completion};
+    \end{scope}
+  \end{tikzpicture}

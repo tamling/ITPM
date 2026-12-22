@@ -20,11 +20,12 @@ annotations: true
 book:
   title: "BU5300 — Course Script"
   # One chapter per lecture (Spring 2027, eleven lectures). Chapters are
-  # added one at a time after review; so far: Chapter 1.
+  # added one at a time after review; so far: Chapters 1-2.
   chapters:
     - index.qmd
     - how-to-use.qmd
     - chapters/01-projects-and-business-strategy.qmd
+    - chapters/02-business-case-and-organisation.qmd
   appendices:
     - appendix/how-to-annotate.qmd
 format:
@@ -35,6 +36,8 @@ format:
       dark: [darkly, theme-dark.scss]
     toc: true
     number-sections: true
+    # Native MathML: formulas need no external script
+    html-math-method: mathml
     lightbox: true
     include-in-header:
       - includes/hypothesis.html

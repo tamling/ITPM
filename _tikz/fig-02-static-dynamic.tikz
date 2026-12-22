@@ -1,0 +1,15 @@
+% BU5300_Lecture2_v1.8.tex: Static and dynamic appraisal methods
+\begin{tikzpicture}[font=\tiny,x=1cm,y=0.00165cm]
+    \draw[kgrey] (-0.2,0) -- (7.6,0) node[right]{year};
+    \draw[kgrey,->] (-0.2,-640) -- (-0.2,330) node[above]{thousand Norwegian kroner (NOK)};
+    \foreach \v in {-600,-300,200}{\draw[kgrey] (-0.25,\v) -- (-0.15,\v) node[left,xshift=-2pt]{\v};}
+    \foreach \t/\n/\p in {0/-600/-600,1/200/185.2,2/200/171.5,3/200/158.8,4/200/147.0,5/200/136.1}{
+      \pgfmathsetmacro{\x}{0.5+1.25*\t}
+      \fill[kristiania!30] (\x-0.28,0) rectangle (\x,\n);
+      \fill[kristiania] (\x,0) rectangle (\x+0.28,\p);
+      \ifnum\t=0 \node[ktiny] at (\x+0.4,-60) {\t};\else\node[ktiny] at (\x,-60) {\t};\fi}
+    \draw[kgrey,decorate,decoration={brace,amplitude=3pt}] (0.2,225) -- (4.3,225) node[midway,above=2pt,text=ink,xshift=1.1cm]{payback: Years 0-3 (static)};
+    \fill[kristiania!30] (2.2,-290) rectangle (2.4,-230); \node[anchor=west,text=ink] at (2.45,-260) {undiscounted: Sum $+400$};
+    \fill[kristiania] (2.2,-480) rectangle (2.4,-420); \node[anchor=west,text=ink] at (2.45,-450) {present value at 8\,\%: NPV $+199$ (dynamic)};
+    \node[ktiny,anchor=east] at (7.6,-600) {illustrative STN figures};
+  \end{tikzpicture}

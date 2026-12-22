@@ -1,0 +1,11 @@
+% BU5300_Lecture2_v1.8.tex: Generative AI in business cases and project selection
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania!8] (-3.6,-0.88) rectangle (3.6,0);
+    \draw[kgrey,dashed] (-3.6,0) -- (3.6,0);
+    \fill[white,draw=kgrey] (-0.75,0) -- (0,0.42) -- (0.7,0) -- cycle;
+    \fill[kgrey!12,draw=kgrey] (-0.75,0) -- (0.7,0) -- (2.6,-0.42) -- (0.8,-0.82) -- (-3.1,-0.62) -- cycle;
+    \node[klab,anchor=south] at (0,0.42) {fluent draft};
+    \node[klab] at (0,-0.38) {invented figures and sources};
+    \node[ktiny,anchor=west] at (0.9,0.2) {visible in the draft};
+    \node[ktiny,anchor=west] at (2.75,-0.42) {found only by a human check};
+  \end{tikzpicture}

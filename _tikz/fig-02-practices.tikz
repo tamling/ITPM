@@ -1,0 +1,8 @@
+% BU5300_Lecture2_v1.8.tex: Using the business case: The evidence
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t/\v/\c [count=\i] in {business case/76/kgrey!45,benefits realisation plan/75/kristiania!70,evaluation of realised benefits/71/kristiania!70,clarified responsibility for benefits/62/kristiania!70,re-estimation of benefits during the project/44/kristiania!70}{
+      \node[klab,anchor=east] at (0,-\i*0.28) {\t};
+      \fill[\c] (0.1,-\i*0.28-0.09) rectangle (0.1+0.05*\v,-\i*0.28+0.09);
+      \node[ktiny,text=ink,anchor=west] at (0.12+0.05*\v,-\i*0.28) {\v\,\%};}
+    \draw[kgrey] (0.1,-0.12) -- (0.1,-1.52);
+  \end{tikzpicture}

@@ -1,0 +1,221 @@
+::: {#exr-02-costs-interactive}
+## One-time or recurring, interactive
+
+Sort each cost of an IT investment. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "o",
+   "label": "One-time"
+  },
+  {
+   "id": "r",
+   "label": "Recurring"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Hardware and set-up",
+   "b": "o"
+  },
+  {
+   "t": "Consultants during development",
+   "b": "o"
+  },
+  {
+   "t": "Disruption during roll-out",
+   "b": "o"
+  },
+  {
+   "t": "Cloud and licences",
+   "b": "r"
+  },
+  {
+   "t": "Support",
+   "b": "r"
+  },
+  {
+   "t": "Maintenance",
+   "b": "r"
+  }
+ ],
+ "explain": "One-time costs occur during acquisition and development, recurring costs continue during operation.",
+ "ref": "sec-02-costs-and-benefits",
+ "reflabel": "Costs and benefits"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-02-network-interactive}
+## From the app to the objective, interactive
+
+Put the benefit dependency network of the STN app in order, from left to right. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "The STN app is available",
+  "Venues share their data",
+  "VisitOslo offers tailored tours",
+  "More visits outside the centre",
+  "Tourism is spread across the city"
+ ],
+ "explain": "IT enabler, enabling change, business change, benefit, objective. The app alone produces no benefit; the changes in between do.",
+ "ref": "sec-02-costs-and-benefits",
+ "reflabel": "Costs and benefits",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-02-methods-interactive}
+## Payback or net present value, interactive
+
+Sort each statement to the method it describes. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "p",
+   "label": "Payback"
+  },
+  {
+   "id": "n",
+   "label": "Net present value"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Asks when the investment is recovered",
+   "b": "p"
+  },
+  {
+   "t": "Ignores what is earned after that point",
+   "b": "p"
+  },
+  {
+   "t": "Is a static method",
+   "b": "p"
+  },
+  {
+   "t": "Discounts every future cash flow",
+   "b": "n"
+  },
+  {
+   "t": "Needs a discount rate",
+   "b": "n"
+  },
+  {
+   "t": "Is a dynamic method",
+   "b": "n"
+  }
+ ],
+ "explain": "Payback is static: It counts the time until the investment is recovered. The NPV is dynamic: It takes into account when each amount is paid.",
+ "ref": "sec-02-investment-appraisal",
+ "reflabel": "Investment appraisal"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-02-scoring-interactive}
+## The order of a weighted scoring, interactive
+
+Click the steps of a weighted scoring in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Drop the options that miss a must criterion",
+  "Fix the criteria and their weights",
+  "Rate each option on every criterion",
+  "Multiply the ratings by the weights and add them up",
+  "Change the weights a little and see whether the winner changes"
+ ],
+ "explain": "The weights are fixed before the options are rated, so that nobody can choose the weights to suit a favourite. The sensitivity check comes last.",
+ "ref": "sec-02-beyond-money",
+ "reflabel": "Beyond money",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-02-roles-interactive}
+## Who does what, interactive
+
+Sort each task to the role that carries it. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "s",
+   "label": "Sponsor"
+  },
+  {
+   "id": "m",
+   "label": "Project manager"
+  },
+  {
+   "id": "o",
+   "label": "Product owner"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Owns the business case",
+   "b": "s"
+  },
+  {
+   "t": "Secures the funding",
+   "b": "s"
+  },
+  {
+   "t": "Decides at the gate",
+   "b": "s"
+  },
+  {
+   "t": "Plans, monitors and controls the work",
+   "b": "m"
+  },
+  {
+   "t": "Recommends termination if the case fails",
+   "b": "m"
+  },
+  {
+   "t": "Orders the backlog",
+   "b": "o"
+  },
+  {
+   "t": "Maximises the value of the product",
+   "b": "o"
+  }
+ ],
+ "explain": "The project manager recommends, the sponsor decides. The product owner is one of the three accountabilities in Scrum, which has no project manager.",
+ "ref": "sec-02-roles",
+ "reflabel": "Roles: Who decides and who delivers"
+}
+</script>
+</div>
+```
+:::

@@ -6,3 +6,4 @@ by name or handle.
 ## Spring 2027
 
 - Set up the book; Chapter 1 drafted from Lecture 1 (v1.10).
+- Chapter 2 drafted from Lecture 2 (v1.8).

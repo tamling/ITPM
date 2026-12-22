@@ -1,0 +1,19 @@
+<!-- Answer key - source-only. answers/ is excluded from every render (see _quarto.yml), so this never appears on the site. DRAFT for review by the lecturer. -->
+
+# Chapter 2 - answer key {.unnumbered}
+
+1. **Why "do nothing"? - a.** It is the reference the other options are compared with. (b) is wrong because doing nothing is not free: The problem and its costs remain; (c) the state project model requires it, but so does any business case; (d) the option is part of the cost-benefit analysis, not a substitute for it. (*The business case*)
+
+2. **The right formula - d.** The function assumes that every value falls at the end of a period, so the investment in year 0 is added outside it. (a) discounts the investment too and returns 183,835; (b) counts the investment twice; (c) does not discount at all. (*Investment appraisal*)
+
+3. **A cautious board - b.** Maximin chooses the best worst case. (a) needs probabilities, which the board does not have; (c) is the optimistic rule; (d) looks at missed opportunities, not at the worst outcome. (*Beyond money*)
+
+4. **Who stops the project? - c.** The sponsor owns the business case and decides at each gate whether the project continues. (a) recommends termination but does not decide; (b) sits on the board for the supplier; (d) has no such authority in Scrum. (*Roles*)
+
+5. **The blind spot of payback.** Payback ignores everything after the third year and the time value of money. The sponsor does not know how long each project keeps earning, nor when within the three years the money comes in. An NPV over the whole life of both projects would show it.
+
+6. **A sensitivity analysis.** Payback: 600,000 / 160,000 = 3.75 years, so during year 4 (with yearly totals, year 4 is the first year above zero: −600,000, −440,000, −280,000, −120,000, +40,000, +200,000). NPV: 148,148 + 137,174 + 127,013 + 117,605 + 108,893 − 600,000 = 38,834 NOK. The NPV is still above zero, so on financial grounds the app can be recommended, but the margin has shrunk from about 199,000 to about 39,000 NOK. A good answer tells the board that the case depends on the benefits, says how sure the estimate is, and names what would have to go right. Small rounding differences are fine; an answer of about 35,957 means that year 0 was discounted as well.
+
+7. **A benefit without a change.** Example: Booking system (IT enabler) → patients' mobile numbers are recorded and kept up to date (enabling change) → reminders are sent, and cancelled slots are offered to other patients (business change) → fewer missed appointments (benefit) → more patients treated with the same staff (objective). Owner: Somebody who stays and can change the daily work, for example the head of the clinic or of the front desk. The project manager leaves when the project ends, and the benefit appears only afterwards.
+
+8. **A verdict on BRsys.** A fair reply contains both sides: The cost did triple compared with the pre-study, completion moved from 2022 to an expected 2028, and about 30 % of the scope was cut. But the evaluation puts the gain to society at more than 2 billion NOK over 15 years, almost twice the pre-study estimate, and still finds the project profitable for society. Whether it "failed" depends on the yardstick. Strong answers add that the pre-study figure was a poor yardstick (too low, and doubled after QA1), or that the evaluators see execution capacity and owner governance, not the estimate, as the main problem.

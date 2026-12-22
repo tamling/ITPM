@@ -1,0 +1,7 @@
+% BU5300_Lecture2_v1.8.tex: Net present value
+\begin{tikzpicture}[font=\tiny]
+  \draw[kgrey,->] (0,0) -- (7.4,0) node[right]{year};
+  \foreach \x in {0,...,5}{\draw[kgrey] (\x*1.3,0.06)--(\x*1.3,-0.06) node[below]{\x};}
+  \foreach \x in {1,...,5}{\draw[kteal,thick,-{Stealth[length=1.6mm]}] (\x*1.3,0.1) to[bend right=12] (0.08,0.15);}
+  \node[anchor=east,text=kristiania] at (-0.1,0.3) {present value};
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+% BU5300_Lecture2_v1.8.tex: Weighted scoring: A worked example
+\begin{tikzpicture}[font=\tiny]
+    \foreach \x/\t in {3.0/{strategic fit\\30\,\%},4.45/{accessibility\\beyond\\WCAG AA 25\,\%},5.9/{privacy\\beyond\\the law 20\,\%},7.35/{time to first\\release 15\,\%},8.8/{environmental\\footprint 10\,\%}}{\node[ktiny,text=ink,anchor=south] at (\x,0.12) {\t};}
+    \node[ktiny,text=ink,anchor=west] at (9.75,0.42) {weighted score};
+    \foreach \o/\y/\s/\l in {native app/0/{9,7,7,3,5}/6.8,licensed platform/-0.38/{5,6,4,8,6}/5.6,vibe-coded web app/-0.76/{7,5,8,9,8}/7.1}{
+      \node[klab,anchor=east] at (2.3,\y) {\o};
+      \foreach \v [count=\j] in \s {\pgfmathsetmacro{\x}{3.0+1.45*(\j-1)}\kpie{\x-0.17,\y}{\v} \node at (\x+0.15,\y) {\v};}
+      \fill[kristiania!70] (9.8,\y-0.1) rectangle (9.8+0.3*\l,\y+0.1);
+      \node[anchor=west] at (9.85+0.3*\l,\y) {\textbf{\l}};}
+  \end{tikzpicture}

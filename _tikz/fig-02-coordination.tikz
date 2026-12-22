@@ -1,0 +1,8 @@
+% BU5300_Lecture2_v1.8.tex: Five ways to coordinate work
+\begin{tikzpicture}[font=\scriptsize]
+    \node[circle,fill=kristiania,text=white,minimum size=0.75cm,font=\scriptsize\bfseries] (c) at (0,0) {team};
+    \foreach \x/\y/\t/\c/\an/\d in {-1.3/0.4/mutual adjustment/kristiania/east/-0.12,-1.4/0/direct supervision/kgrey/east/-0.12,-1.3/-0.4/standardised work processes/kgrey/east/-0.12,1.3/0.22/standardised outputs/kristiania/west/0.12,1.3/-0.22/standardised skills/kgrey/west/0.12}{
+      \draw[kguide] (c) -- (\x,\y);
+      \node[kdot=6pt,fill=\c] at (\x,\y) {};
+      \node[klab,anchor=\an] at (\x+\d,\y) {\t};}
+  \end{tikzpicture}

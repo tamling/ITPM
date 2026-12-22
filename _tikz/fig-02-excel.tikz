@@ -1,0 +1,26 @@
+% BU5300_Lecture2_v1.8.tex: In the tool: Net present value and payback in Excel
+\begin{tikzpicture}[font=\tiny,y=0.235cm]
+    \foreach \c/\x/\w in {A/0.35/0.7,B/1.05/1.35,C/2.4/1.35}{
+      \fill[kgrey!15] (\x,0) rectangle (\x+\w,-1); \node at (\x+0.5*\w,-0.5) {\c};}
+    \foreach \r in {1,...,7}{\fill[kgrey!15] (0,-\r) rectangle (0.35,-\r-1); \node at (0.175,-\r-0.5) {\r};}
+    \foreach \x in {0,0.35,1.05,2.4,3.75}{\draw[kgrey!50] (\x,0) -- (\x,-8);}
+    \foreach \y in {0,...,8}{\draw[kgrey!50] (0,-\y) -- (3.75,-\y);}
+    \node[font=\tiny\bfseries] at (0.7,-1.5) {Year};
+    \node[font=\tiny\bfseries] at (1.725,-1.5) {Cash flow};
+    \node[font=\tiny\bfseries] at (3.075,-1.5) {Cumulative};
+    \foreach \t/\v/\k [count=\r from 2] in {0/$-600\,000$/$-600\,000$,1/$200\,000$/$-400\,000$,2/$200\,000$/$-200\,000$,3/$200\,000$/$0$,4/$200\,000$/$200\,000$,5/$200\,000$/$400\,000$}{
+      \node at (0.7,-\r-0.5) {\t};
+      \node[anchor=east] at (2.35,-\r-0.5) {\v};
+      \node[anchor=east] at (3.7,-\r-0.5) {\k};}
+    \draw[kristiania,thick] (2.4,-5) rectangle (3.75,-6);
+    \node[ktiny,anchor=west] at (3.85,-5.5) {payback: Year 3};
+    \node[ktiny,anchor=west] at (3.85,-2.5) {C2: \texttt{=SUM(\$B\$2:B2)}, copied down};
+    \begin{scope}[shift={(7.4,-3.5)}]
+      \node[anchor=west,text=ink] at (0,0) {\texttt{=NPV(0.08,B3:B7)+B2}};
+      \node[anchor=east,text=ink,font=\tiny\bfseries] at (4.3,0) {198\,542 \kcheck};
+      \node[ktiny,anchor=west] at (4.4,0) {year 0 at full value};
+      \node[anchor=west,text=ink] at (0,-2) {\texttt{=NPV(0.08,B2:B7)}};
+      \node[anchor=east,text=ink,font=\tiny\bfseries] at (4.3,-2) {183\,835 \kcross};
+      \node[ktiny,anchor=west] at (4.4,-2) {year 0 discounted};
+    \end{scope}
+  \end{tikzpicture}
