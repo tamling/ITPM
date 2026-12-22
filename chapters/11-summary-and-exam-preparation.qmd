@@ -1,3 +1,434 @@
+{{< include ../includes/ai-note.qmd >}}
+
 # Summary and exam preparation {#sec-11-summary-and-exam-preparation}
 
-This chapter is being written.
+::: {.callout-note}
+## Learning outcomes
+
+After this chapter you can:
+
+- **place** the methods of the course on the lifecycle of one project, and name the question each of them answers
+- **explain** how the business case, the plan, the estimate and the baseline depend on each other
+- **apply** the lessons of the documented cases to your own project
+- **describe** the components of the portfolio exam and who is responsible for each
+- **check** your proposal section by section and plan the steps to the submission
+- **judge** whether a claim about generative AI in projects rests on a perceived or a measured result
+:::
+
+Chapter 10 ended with a project that was formally closed: The change plan was written, the final demo was given, and version 1.0 of the product existed. No new method follows. This chapter looks back at the whole and then forward to the exam.
+
+Ten chapters can feel like ten topics, but your proposal has to show one project. How do the methods fit together, what does the portfolio contain, and how do you find its weak points before somebody else does?
+
+## The course as one project {#sec-11-course-as-one-project}
+
+### From idea to hand-over
+
+Chapter 1 divided a project into phases that are separated by decision gates (@def-01-lifecycle). The chapters follow this lifecycle roughly, from the idea to the hand-over (@fig-11-lifecycle).
+
+![The ten chapters on the lifecycle of one project. The diamonds are decision gates; the numbers stand for the chapters. The placement follows the order of the course.](figures/fig-11-lifecycle.svg){#fig-11-lifecycle}
+
+- **Initiation (Chapters 1 and 2)**: Purpose, business case, and the decision to go or not to go, which is the first gate.
+- **Planning (Chapters 3 to 6)**: Lifecycle, backlog, schedule and estimate. The initiation document of Chapter 5 formally closes the initiation.
+- **Execution (Chapters 7 to 9)**: Control, quality, and the monitoring of risks and stakeholders.
+- **Closeout (Chapter 10)**: Acceptance, hand-over, closure reports and lessons learned.
+
+The phases come from Kodukula and Vinueza [-@kodukula2025, pp. 106-108]. The word "roughly" matters. A chapter has one place in a book, but its topic is not limited to one phase: Work on risks and stakeholders starts in planning and continues to the end, and change activities belong in the project plan from the start.
+
+### Three threads
+
+Three threads run through all chapters and meet in the course project (@fig-11-threads).
+
+![The three threads of the course. The course project lies where they overlap.](figures/fig-11-threads.svg){#fig-11-threads width=75%}
+
+- **Methods**: From the business case to the change plan, applied to your own product.
+- **Generative artificial intelligence (AI)**: It helps to build the product; the group verifies the output and documents it. A person has to inspect the result, because models invent content [@kodukula2025, p. 42].
+- **Sustainability**: The environmental, social and economic dimension [@un2015]. The social dimension includes universal design, equality, diversity and inclusion. The product is checked against five success criteria of the Web Content Accessibility Guidelines (WCAG) [@w3c2018].
+
+## Recap: Initiating and planning {#sec-11-initiating-and-planning}
+
+The next two sections are short on purpose. Each heading is a question that your project has to answer, and the text names the tools for it. If you cannot explain a term in your own words, go back to its chapter.
+
+### Is the project worth doing? (Chapters 1 and 2)
+
+A project is temporary, and its result is unique (@def-01-project). Scope, time and cost are tied together: Whoever changes one has to deal with the consequences for the others [@cadle2008{}, Chapter 1]. Of the nine types of information systems project (@tbl-01-types), a real project can combine several.
+
+The *business case* justifies starting the project (@def-02-business-case). It names the problem, the options including doing nothing, the benefits, the costs and the risks. Payback, net present value (NPV) and internal rate of return judge the money. The NPV discounts the net cash flow $CF_t$ of each year $t$ with the rate $r$; year 0 is the investment:
+
+$$NPV = \sum_{t=0}^{n} \frac{CF_t}{(1+r)^t}$$
+
+What cannot be expressed in money goes into a weighted scoring [@wieczorrek2011, pp. 285-288]. Who decides, and who delivers, is a matter of roles and structure (@sec-02-roles, @sec-02-organisational-framework).
+
+### In which way will it be built? (Chapters 3 and 4)
+
+Three questions guide the choice of a development lifecycle: How much change do you expect, how frequently do you deliver, and how complex is the project [@kodukula2025, pp. 110-111]? The four families in @fig-03-dimensions are the answers in their pure form.
+
+Chapter 4 looked inside the agile family. Scrum has three accountabilities, five events and three artefacts, and the sprint contains the other four events [@schwaber2020]. The product backlog holds the work as user stories with acceptance criteria. Kanban limits the work in progress.
+
+### What is the work, and how much is it? (Chapters 5 and 6)
+
+The *Project Initiation Document* of Chapter 5 fixes objectives, scope, success criteria and roles. Then the *work breakdown structure* (WBS) divides the total scope of work into manageable parts [@kodukula2025, pp. 140-142]. Network, critical path and Gantt chart put these parts into an order in time.
+
+A *requirement* describes what the system must do or a property it must have. Requirements are business, user, functional or non-functional [@wiegers2013], and acceptance criteria make them testable.
+
+Then comes the estimate: Bottom-up, with function points, with three points, or in a group with Delphi. Whatever the method, an honest estimate is a range with a probability, and it is not the same thing as a target or a commitment [@mcconnell2006].
+
+![The cone of uncertainty: The 80 % range of an estimate as the project progresses. The limits are subjective [after @boehm1981].](figures/fig-11-cone.svg){#fig-11-cone width=85%}
+
+How wide is the range? In @fig-11-cone it goes from a quarter to four times at the initial concept. An estimate of 1,000 hours at that point means: With a probability of 80 %, something between 250 and 4,000 hours.
+
+### One chain of documents
+
+The planning documents are not separate exercises: Each one uses the one before it (@fig-11-baseline).
+
+![From the business case to the baseline. The dashed arrow leads back: A changed estimate also changes the business case.](figures/fig-11-baseline.svg){#fig-11-baseline}
+
+At the end stands the *integrated baseline*. It combines scope, schedule and cost into one curve of planned cumulative cost, against which progress is measured [@kodukula2025, pp. 158-160]. Two checks follow for your proposal:
+
+- **Consistency**: The effort and cost figures in sections 2, 4 and 8 are the same.
+- **Traceability**: Every work package belongs to a deliverable, and every deliverable to an objective.
+
+Your business case of Milestone 2 was written before the estimate of Milestone 6 existed. Does it still hold?
+
+## Recap: Executing and closing {#sec-11-executing-and-closing}
+
+### Are we still on plan? (Chapter 7)
+
+*Monitoring* collects data on the actual state; *control* compares them with the baseline and acts on deviations. Earned value does this in money.
+
+::: {#exm-11-earned-value}
+## Week 5 in four numbers
+
+A project has a budget at completion (BAC) of 400,000 NOK. In week 5, work worth 160,000 NOK is done (earned value, EV). It has cost 210,000 NOK (actual cost, AC), and 200,000 NOK of work was planned by now (planned value, PV).
+
+- The *cost performance index* (CPI) is EV / AC = 160 / 210 = 0.76.
+- The *schedule performance index* (SPI) is EV / PV = 160 / 200 = 0.80.
+- If the rest of the work continues at the same cost efficiency, the *estimate at completion* (EAC) is BAC / CPI = 525,000 NOK, an overrun of 31 %.
+- If the rest runs at planned cost, it is AC + (BAC - EV) = 450,000 NOK, an overrun of 12.5 %.
+:::
+
+The same data give two forecasts, so a forecast is only complete with its assumption. The status colour needs a rule, too: @fig-11-cpi shows the example rule of Kodukula and Vinueza [-@kodukula2025, p. 195]. Each project sets its own.
+
+![Week 5 of the example: The CPI on a scale from 0.5 to 1.0, and the status colour for the first forecast.](figures/fig-11-cpi.svg){#fig-11-cpi width=90%}
+
+Agile teams use a burn-down chart for the remaining work, and a burn-up chart and the velocity for the completed work [@kodukula2025, pp. 271-275]. But no chart helps if the bad news does not arrive. The *mum effect* keeps people from reporting it [@smith2001]; the *deaf effect* is the failure of the receiver to heed it [@nuijten2025, p. 193].
+
+### Is it good enough, and what could go wrong? (Chapter 8)
+
+*Quality* is the degree to which inherent characteristics fulfil requirements [@iso2015, sec. 3.6.2]. Quality control works on fulfilling the requirements; quality assurance gives confidence that they will be fulfilled. In your project, the Definition of Done says when an increment is good enough (@fig-11-risk-dod, right).
+
+*Risk* is the effect of uncertainty on objectives [@iso2018b, sec. 3.1]. You identify a risk, score it as probability times impact, respond, name an owner and review. Three examples from Chapter 8: The map service changes its terms (R1: 3 × 4 = 12), the generated code stores locations (R2: 2 × 5 = 10), a member leaves the team (R3: 2 × 3 = 6).
+
+![Left: The heat map with the three example risks; the colour bands are a convention of this course. Right: An example of a Definition of Done.](figures/fig-11-risk-dod.svg){#fig-11-risk-dod}
+
+The scales are ordinal: The scores sort the risks, but they do not say that R1 is twice as bad as R3.
+
+### Who is affected, and who leads? (Chapter 9)
+
+The *stakeholders* of a project are all those whose interests are touched by its course or its result [@cadle2008{}, Chapter 18]. The onion model asks how close they are to the product (@fig-11-onion).
+
+![The onion model with the product at its centre [after @alexander2005].](figures/fig-11-onion.svg){#fig-11-onion}
+
+The register, the power-interest grid, the engagement matrix and the communication plan turn a list of names into a plan [@kodukula2025, pp. 125-137]. Users have a second role, as testers: In the model of Nielsen and Landauer [-@nielsen1993], five test users per round find most of the problems.
+
+@kotter1990 describes *management* as coping with complexity and *leadership* as coping with change. @adair1973 points a leader to the task, the team and the individual. Hersey and Blanchard [-@hersey1969] add that the suitable style follows the situation.
+
+### Will anybody use it, and when is it over? (Chapter 10)
+
+*Change management* works on the people side of a change, so that the people affected adopt it [@hiatt2006]. Three models structure the work: Unfreezing, moving and freezing [@lewin1947], Kotter's eight steps [@kotter1995], and ADKAR (@fig-11-adkar).
+
+![ADKAR: Awareness, desire, knowledge, ability and reinforcement build on each other in this order [after @hiatt2006].](figures/fig-11-adkar.svg){#fig-11-adkar width=85%}
+
+Why do people take up a new system? In a study with 152 users, @davis1989 found perceived usefulness more closely related to usage than ease of use, which seems to act through usefulness.
+
+The *closing phase* comprises all activities that end a project formally [@din2009, sec. 3.4]: Acceptance, the closing report and the lessons learned.
+
+## In practice: Ten cases, ten lessons {#sec-11-in-practice}
+
+Each chapter examined a documented case. @tbl-11-cases names one per chapter, with the lesson that the course draws from it.
+
+::: {#tbl-11-cases}
+| Ch. | Case | Lesson | Source |
+|:---|:--------------------|:-----------------------------------|:-------------------------|
+| 1 | Berlin Brandenburg airport | Dates were named before the state of the site was known | [@abgeordnetenhaus2021, pp. 453-462] |
+| 2 | BRsys, Brønnøysund | Weak execution and owner governance, yet high benefit | [@finne2024, pp. 5, 9, 21, 36-39] |
+| 3 | HealthCare.gov, 2013 | Built in iterations, but integrated, tested and released in one go | [@gao2014, p. 16; @oig2016, pp. 27-29] |
+| 4 | Product teams at NAV | Product teams need developers, skilled product owners and few dependencies | [@bernhardt2022, pp. 122-128; @mohagheghi2020, p. 250] |
+| 5 | Follobanen | The time for tests was squeezed by the opening date | [@implement2023, pp. 5-6, 85] |
+| 6 | Fornebubanen | Cost limits set before the detailed design proved too low | [@kommunerevisjonen2024, pp. 5-9, 39-40] |
+| 7 | Universal Credit | A "good news" culture in reporting | [@nao2013, pp. 8-10, 33-41] |
+| 8 | CrowdStrike update, 2024 | The tests never exercised the field that failed | [@crowdstrike2024b, pp. 1-8] |
+| 9 | Google's Project Aristotle | How the members worked together mattered more than who was on the team | [@google2015] |
+| 10 | Helseplattformen | Usability and the risk of the go-live were assessed too little | [@riksrevisjonen2024{}, Chapters 3 and 4] |
+
+One case per chapter. NAV = Norwegian Labour and Welfare Administration.
+:::
+
+Read the third column from top to bottom, and some lessons repeat. Dates or cost limits were fixed too early in Berlin and at Fornebubanen. Testing came too late for HealthCare.gov, was squeezed at Follobanen, and missed the decisive field at CrowdStrike. At Universal Credit, the reports favoured the good news.
+
+A case can support a section of the proposal or your reflection note, as an example of a risk or a lesson. Name the mechanism, transfer it to your project, and cite the source of the case, not this script. For example: "Our user tests lie directly before the final demo, so every delay shortens them, as at Follobanen. We therefore plan the tests one week earlier."
+
+## The portfolio exam {#sec-11-portfolio-exam}
+
+::: {.callout-important}
+## What decides
+
+This section and the next one summarise the exam documents for spring 2027. They do not replace them. The course description, the exam description, the guidance for students and the assessment rubric on Canvas decide. If they differ from this text, follow them.
+:::
+
+BU5300 is assessed by an individual portfolio exam with elements that are completed in groups.
+
+### Components
+
+Your group merges its revised milestones into one *project proposal* and records its final demo as a video. Each student adds a *reflection note* (@fig-11-components).
+
+![The parts of the portfolio: On the left the work of the group, on the right the note of each student. The figure shows the main appendices only.](figures/fig-11-components.svg){#fig-11-components}
+
+The work of the group consists of the proposal with its appendices, the product, and the final demo recorded as a video. The individual part has three elements: The reflection note, your own contribution, and your own part of the demo and video [@bu5300-2027b].
+
+The proposal has eight sections on 8-10 pages, not counting the appendices, and is written for a reader without a technical background. The appendices hold the product (screenshots), the prompt and decision log, the results of the user tests, the slides of the final demo and the contribution table. The video lasts at most 10 minutes, and every member presents a part, by voice or in an equivalent form [@bu5300-2027b].
+
+### From milestones to sections
+
+Each milestone feeds a section of the proposal (@fig-11-mapping).
+
+![Which milestone (M) feeds which section of the proposal. Section 4 receives the most lines.](figures/fig-11-mapping.svg){#fig-11-mapping}
+
+Section 3 grows out of Milestones 2 and 5, section 4 out of Milestones 3, 4, 6 and 7. Here texts from different weeks have to become one. Ten good milestones, one after the other, are not yet a proposal: The document needs one voice, consistent figures and references from one section to another.
+
+### The reflection note
+
+::: {#def-11-reflection-note}
+## Reflection note
+
+The reflection note is each student's own analysis of what they learned in the project, on at most one page. It shows critical thinking and is not a summary of the course or of the group's work [@bu5300-2027b; @bu5300-2027c].
+:::
+
+![The four points that the reflection note covers.](figures/fig-11-reflection.svg){#fig-11-reflection width=85%}
+
+One page is little space for the four points in @fig-11-reflection. Choose one or two concrete decisions instead of telling the whole story, and connect them to concepts of the course.
+
+::: {#exm-11-reflection}
+## Descriptive and analytical
+
+*Descriptive*: "I was responsible for the estimate. We used the bottom-up method and learned a lot about planning."
+
+*Analytical*: "I estimated the login at six hours; it took twelve. My bottom-up list contained the programming but no testing. After the feedback on Milestone 6 we added tests to every work package. Next time I would ask a second person to estimate before I show my own number."
+:::
+
+The second text names a decision, a cause, the influence of the feedback and a consequence.
+
+Generative AI may help you with the language of the note, not with its content. The note ends with one sentence that says whether and how you used it [@bu5300-2027b; @bu5300-2027c].
+
+### How the parts are graded
+
+Which criteria count, and how the parts are combined into one grade, is laid down in the assessment rubric on Canvas. Read it before you merge the milestones, not after: It says which components are required and what separates a complete proposal from a good one.
+
+### Generative AI in the portfolio
+
+Kristiania's guidelines for artificial intelligence apply to the portfolio [@kristiania2026, secs. 2.2-3.3]. The rules of the course are those of @sec-01-course-project. For the submission they mean:
+
+- **Disclosure**: Say which tool you used, for what, and what you changed. The log becomes an appendix.
+- **Verification**: The group checks facts, sources and figures before the submission and is accountable for all code and all figures.
+- **Citation**: AI tools are not a source of facts. AI-generated content that you use directly is cited.
+- **Never in a prompt**: Personal data, confidential material, or copyrighted material without permission. The people who tested your product are not named in any prompt or document.
+
+Improper use can be treated as cheating.
+
+### Submission
+
+Each student submits one file in the Portable Document Format (PDF) in *Wiseflow*, the system for the exam. It contains the group proposal with its appendices and the student's own reflection note. The product file and the group's video are uploaded in addition, in the same submission (@fig-11-submission).
+
+![Four submissions of one group. The upper block, the proposal, is the same in every PDF; the lower block, the reflection note, is each student's own.](figures/fig-11-submission.svg){#fig-11-submission}
+
+Hosting the product online is optional. If you do it, use a neutral account and put no names on the page. The deadline is the one set in Wiseflow. Check Canvas and Wiseflow for how the groups are formed.
+
+## Preparing your submission {#sec-11-preparing-your-submission}
+
+### Self-check per section
+
+Before you merge the sections, let somebody who did not write them check each one against @tbl-11-self-check.
+
+::: {#tbl-11-self-check}
+| Section | Content |
+|:----------------------|:-------------------------------------------------------------|
+| 1 Executive summary | Problem, solution, target users, value, Sustainable Development Goal |
+| 2 Business case | Problem, viable solution, benefits, cost estimate, options, effects on sustainability |
+| 3 Project charter | Objectives, scope, success criteria with a sustainability target, roles, assumptions |
+| 4 Project plan | Approach; WBS with 6-10 work packages; Gantt chart with dependencies and critical path; effort, cost and owner; status with one measure of progress; at most 2 pages, not counting images |
+| 5 Risk analysis | 5-7 risks, one of them on bias, privacy or AI, each with cause, likelihood, impact and mitigation |
+| 6 Stakeholder analysis | Interests, influence, communication; affected groups and diverse test users |
+| 7 Change plan | One change for the users: Cause, groups, actions after ADKAR or Kotter, communication, effects |
+| 8 Funding and budget | Total cost, allocation, source of the funding and its status, who decides |
+| Appendices | Screenshots of the product, log, results of the user tests, demo slides, contribution table |
+| Demo and video | Six parts, at most 10 minutes; every member presents a part |
+
+Self-check of the proposal [@bu5300-2027b; @bu5300-2027c].
+:::
+
+Three recommendations come from the chapters and are not requirements of the exam: Include the option of doing nothing (Chapter 2), make the objectives measurable (Chapter 5), and use the same figures in sections 2, 4 and 8. Write the executive summary last, when you know what it has to summarise. Section 7 is about the people side of the change; how you handled changed requirements belongs in the status in section 4.
+
+### Complete is not the same as good
+
+A checklist finds what is missing, not what is thin. A test for thin text: Replace the name of your product by another one. If the paragraph is still true, it says nothing about your project. The same goes for the reflection note, which has to analyse and not only describe (@exm-11-reflection).
+
+### Steps to the deadline
+
+The last weeks are a small project of their own (@fig-11-steps).
+
+![Six steps to the deadline, without dates. The reflection notes are written in parallel.](figures/fig-11-steps.svg){#fig-11-steps}
+
+- **Owners**: One owner per section, as in the chart of responsibilities of Chapter 5 [@kodukula2025, pp. 155-156], and one person for consistent figures and references. All of them appear in the contribution table, which every member confirms.
+- **Dates**: Plan backwards from the deadline.
+- **Buffer**: Keep a reserve of time for the final check and the conversion to PDF.
+
+### Generative AI in the final edit
+
+A *large language model* generates the most plausible continuation of its input. It does not check facts. Kodukula and Vinueza [-@kodukula2025, p. 64] observed errors even in simple calculations and advise checking the result in another way, for example in a spreadsheet. @fig-11-final-edit shows a safer way to use it.
+
+![The cycle of an AI-supported edit. Two of the four steps are checks.](figures/fig-11-final-edit.svg){#fig-11-final-edit width=80%}
+
+A summary is only as good as the prompt and the text it is made from [@kodukula2025, p. 62]. Recalculate sums, the NPV and the earned value yourself, and compare the edited version with your own.
+
+## Outlook: Research on AI in projects {#sec-11-research-outlook}
+
+Does generative AI make projects better? Before you accept an answer, ask what kind of evidence it rests on.
+
+::: {#def-11-perceived-measured}
+## Perceived and measured results
+
+A perceived result rests on self-reports: People say what they think or feel. A measured result rests on observation, project data or experiments.
+:::
+
+::: {#tbl-11-ai-evidence}
+| Evidence | Result | n | Source |
+|:----------|:---------------------------------------|:-------|:-----------------------|
+| Perceived | 44 % of the respondents use AI for status reports, 44 % for minutes | 34 | [@muszynska2025, p. 6 of the PDF] |
+| Perceived | 67 % of the respondents feel more productive with GitHub Copilot | 120 | [@wivestad2025, p. 46] |
+| Measured | Generative AI was used in 46 of 49 observed programming sessions | 49 | [@stray2025, p. 7381] |
+| Measured | A model that flags failing projects from status data: Precision 82 %, recall 50 % | not reported | [@darby2024, p. 5] |
+| Measured | Effort estimates by GPT-4: Median 4,000 or 150 hours, depending on the wording of the request | 2 × 88 prompts | [@calikli2025{}, FSE051:9-11] |
+
+Five studies of AI in projects; n counts respondents, sessions or prompts. The studies are small, and two of the five rest on self-reports.
+:::
+
+Handle @tbl-11-ai-evidence with care. *The question shapes the answer*: When Wivestad and Ulfsnes [-@wivestad2025, p. 46] asked what had changed, 30 % reported a better flow in their work; in GitHub's own survey, which asked for agreement, it was 73 %. *Precision needs recall*: Of the projects that the model of Darby and Lane [-@darby2024, p. 5] flagged, 82 % did fail, but it flagged only half of those that failed. The data came from 73 projects of one university, and the size of the test set is not reported. *The wording moves the estimate*: So do not paste a number from a language model into section 4.
+
+None of the five studies measures the effect of AI on schedule, cost, quality or benefits of real projects. Even the time saving of about 23 minutes per day in one of them is an estimate by the developers themselves [@stray2025, pp. 7383, 7389]. AI may well make projects more successful; these studies do not show it.
+
+## What to remember {#sec-11-what-to-remember}
+
+- The chapters follow one lifecycle with gates. Methods, generative AI and sustainability run through all of it.
+- The planning documents form a chain from the business case to the baseline. A changed estimate leads back to the business case.
+- Execution compares the project with its plan, checks quality, watches risks and stakeholders and prepares the change. The project ends formally.
+- The cases repeat a few patterns: Dates and cost limits fixed too early, and tests that came too late or missed the point.
+- The portfolio has a group part (proposal, product, demo video) and an individual part (reflection note, contribution, own part of the video).
+- A complete proposal is not yet a good one: Look for depth, consistent figures and justified choices. The rubric on Canvas decides.
+- In the studies read here, gains from AI are self-reported, and the effects on project outcomes are not measured.
+
+## Self-check {#sec-11-self-check .unnumbered}
+
+These exercises cover the whole course. All of them can be answered from this chapter.
+
+::: {#exr-11-changed-estimate}
+## A changed estimate
+
+While you revise section 4, you find that the effort was estimated too low by a third. What follows for the proposal?
+
+a. Only the Gantt chart changes, because the business case was already decided
+b. The cost figures in sections 2, 4 and 8 change, and the business case has to be appraised again
+c. Nothing changes, because an estimate is a range anyway
+d. The scope has to be cut until the old figure is right again
+
+*Basic · @sec-11-initiating-and-planning*
+:::
+
+::: {#exr-11-forecast}
+## A forecast
+
+A project has a budget at completion of 600,000 NOK. So far, the earned value is 240,000 NOK and the actual cost is 300,000 NOK. What is the estimate at completion if the rest of the work continues at the same cost efficiency?
+
+a. 480,000 NOK
+b. 660,000 NOK
+c. 900,000 NOK
+d. 750,000 NOK
+
+*Basic · @sec-11-executing-and-closing*
+:::
+
+::: {#exr-11-measured}
+## Perceived or measured?
+
+Which of these is a *measured* result?
+
+a. Researchers observed 49 programming sessions and counted those in which generative AI was used
+b. 67 % of the respondents in a survey feel more productive with an AI assistant
+c. Developers estimate that they save about 23 minutes per day
+d. Project managers state that they use AI for status reports
+
+*Basic · @sec-11-research-outlook*
+:::
+
+::: {#exr-11-reflection-note}
+## A good reflection note
+
+Which plan for the reflection note fits its purpose best?
+
+a. Summarise what each chapter of the course was about
+b. List everything the group did, week by week
+c. Analyse one or two decisions of your own and connect them to concepts of the course
+d. Let a language model write the content and correct the language yourself
+
+*Basic · @sec-11-portfolio-exam*
+:::
+
+::: {#exr-11-honest-estimate}
+## An honest estimate
+
+At the first idea for your app, a member of the group writes in the plan: "The app takes 200 hours." Rewrite the sentence with the help of @fig-11-cone, and explain when you would update the figure.
+
+*Applied · @sec-11-initiating-and-planning*
+:::
+
+::: {#exr-11-unused-product}
+## Easy to use, but not used
+
+Your product is launched. In the tests, users found it easy to use. A month later, hardly anybody uses it. Name two possible explanations, one with the study by Davis and one with ADKAR, and say what you would do in each case.
+
+*Applied · @sec-11-executing-and-closing*
+:::
+
+::: {#exr-11-case-to-risk}
+## From a case to your risk register
+
+Choose one case from @tbl-11-cases whose mechanism could also occur in your project. Write the entry for section 5 of the proposal: The risk with its cause, likelihood, impact, mitigation and owner. Add one sentence that connects it to the case.
+
+*Applied · @sec-11-in-practice*
+:::
+
+::: {#exr-11-rewrite-reflection}
+## From descriptive to analytical
+
+A student writes in the reflection note: "In Milestone 9 we tested the app with five users and got useful feedback. The teamwork was good." Name what is missing, and rewrite the passage so that it is analytical. Invent the details you need.
+
+*Applied · @sec-11-portfolio-exam*
+:::
+
+{{< include _11-interactive.qmd >}}
+
+## Related milestone {#sec-11-related-milestone .unnumbered}
+
+**The final submission.** There is no Milestone 11. The portfolio takes its place.
+
+- **Read**: The exam description, the guidance for students and the assessment rubric on Canvas. The course description for spring 2027 is binding.
+- **Revisit**: The section "What to remember" of each chapter, and the reading that belongs to it. This chapter adds no new required reading.
+- **Check**: Your proposal against @tbl-11-self-check and against the criteria of the rubric.
+- **Submit**: One PDF per student, the product file and the video, in the same Wiseflow submission and by the deadline set there.
+
+## Glossary terms introduced {#sec-11-glossary .unnumbered}
+
+Contribution table, measured result, perceived result, portfolio exam, precision, project proposal, recall, reflection note, traceability, Wiseflow.
+
+## References {#sec-11-references .unnumbered}
+
+::: {#refs}
+:::

@@ -1,0 +1,11 @@
+% BU5300_Lecture11_v1.9.tex: Lectures 5 and 6: Plans, requirements and estimates
+\begin{tikzpicture}[font=\scriptsize,x=1.5cm,y=0.25cm]
+    \draw[kgrey,->] (0,0) -- (5.4,0) node[right,ktiny]{project progress};
+    \draw[kgrey] (0,-2.2) -- (0,2.2);
+    \foreach \y/\l in {2/4x,0/1x,-2/0.25x}{\node[ktiny,anchor=east] at (0,\y) {\l};}
+    \fill[kristiania!20] plot coordinates {(0,2) (1,1) (2,0.585) (3,0.322) (4,0.138) (5,0)} -- plot coordinates {(5,0) (4,-0.152) (3,-0.322) (2,-0.585) (1,-1) (0,-2)} -- cycle;
+    \draw[kristiania,thick] plot coordinates {(0,2) (1,1) (2,0.585) (3,0.322) (4,0.138) (5,0)};
+    \draw[kristiania,thick] plot coordinates {(0,-2) (1,-1) (2,-0.585) (3,-0.322) (4,-0.152) (5,0)};
+    \node[ktiny,anchor=west] at (1.6,1.6) {80\,\% range of the estimate (Boehm)};
+    \foreach \x/\l in {0.2/concept,2/requirements,5/complete}{\node[ktiny] at (\x,-3.0) {\l};}
+  \end{tikzpicture}

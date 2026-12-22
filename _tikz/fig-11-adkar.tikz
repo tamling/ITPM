@@ -1,0 +1,8 @@
+% BU5300_Lecture11_v1.9.tex: Lecture 10: Change and closure
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t [count=\i] in {awareness,desire,knowledge,ability,reinforcement}{
+      \fill[kristiania!\the\numexpr 5+15*\i\relax] ({(\i-1)*1.9},0) rectangle ({\i*1.9-0.04},{\i*0.2});
+      \node[klab,above=1pt] at ({(\i-1)*1.9+0.93},{\i*0.2}) {\t};}
+    \draw[kgrey,->] (0,-0.1) -- (9.9,-0.1) node[right,ktiny]{time};
+    \node[ktiny,anchor=north west,align=left] at (0,-0.15) {ADKAR: The five elements build on each other in this order};
+  \end{tikzpicture}

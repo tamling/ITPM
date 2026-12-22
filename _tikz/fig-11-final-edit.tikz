@@ -1,0 +1,11 @@
+% BU5300_Lecture11_v1.9.tex: Generative AI in the final edit
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\footnotesize\bfseries,text=kristiania] at (0,0) {proposal};
+    \foreach \a/\t [count=\i] in {90/Draft with a precise prompt,0/Check against sources,-90/Recalculate figures,-180/Log prompt and decision}{
+      \node[kdot=8pt] (p\i) at ({1.35*cos(\a)},{0.62*sin(\a)}) {};}
+    \node[klab,above=2pt] at (p1) {Draft with a precise prompt};
+    \node[klab,anchor=west] at ($(p2)+(0.15,0)$) {Check against sources};
+    \node[klab,below=2pt] at (p3) {Recalculate figures};
+    \node[klab,anchor=east] at ($(p4)+(-0.15,0)$) {Log prompt and decision};
+    \foreach \i/\j in {1/2,2/3,3/4,4/1}{\draw[carr=22,shorten >=3pt,shorten <=3pt] (p\i) to (p\j);}
+  \end{tikzpicture}

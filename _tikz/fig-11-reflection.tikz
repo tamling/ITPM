@@ -1,0 +1,7 @@
+% BU5300_Lecture11_v1.9.tex: The reflection note
+\begin{tikzpicture}[font=\scriptsize]
+    \kdoc{0,-0.1}{1.9}
+    \foreach \y/\n/\t in {1.05/1/{Own contribution, as in the contribution table},0.7/2/Lessons on information technology project management,0.35/3/How course content and feedback informed decisions,0.0/4/What you would do differently}{
+      \node[circle,fill=kristiania,text=white,inner sep=0pt,minimum size=9pt,font=\tiny\bfseries] at (1.35,\y) {\n};
+      \node[klab,anchor=west] at (1.55,\y) {\t};}
+  \end{tikzpicture}

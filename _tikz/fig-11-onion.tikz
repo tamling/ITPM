@@ -1,0 +1,7 @@
+% BU5300_Lecture11_v1.9.tex: Lecture 9: Stakeholders and leadership
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \r/\c in {2.0/kristiania!6,1.45/kristiania!14,0.9/kristiania!30}{\fill[\c] (0,0) ellipse ({\r*1.2} and \r*0.33);}
+    \fill[kristiania] (0,0) ellipse (0.62 and 0.17); \node[text=white,font=\tiny\bfseries] at (0,0) {product};
+    \foreach \y/\c/\t in {0.4/kristiania!30/{Our system: Users who operate and maintain the product},0.0/kristiania!14/{Containing system: Sponsor, beneficiaries, purchaser},-0.4/kristiania!6/{Wider environment: Developers, suppliers, regulator}}{
+      \fill[\c,draw=kristiania!30] (2.85,\y-0.08) rectangle (3.01,\y+0.08); \node[klab,anchor=west] at (3.1,\y) {\t};}
+  \end{tikzpicture}
