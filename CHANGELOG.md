@@ -21,3 +21,5 @@ by name or handle.
 - How to use this script: Required reading per lecture (Course overview v1.1).
 - Bibliography aligned with the reading list v1.7.
 - Further reading per chapter added from the reading list v1.7.
+- Chapters 1-5 and 7-11 rewritten in connected prose after the lecturer's
+  review; facts, figures, tables and sources unchanged. Chapter 6 kept as it is.

@@ -95,7 +95,7 @@ Select every criterion that somebody else can check with yes or no. Then press *
    "ok": false
   }
  ],
- "explain": "A criterion needs an answer that does not depend on opinion. \"User-friendly\" and \"high quality\" mean something else to everybody, and \"nearly finished\" is a progress report.",
+ "explain": "A criterion needs an answer that does not depend on opinion. \"User-friendly\" and \"high quality\" can mean something different to each person, and \"nearly finished\" describes the progress of the work.",
  "ref": "sec-08-criteria",
  "reflabel": "Quality criteria for your product"
 }
@@ -169,7 +169,7 @@ A group fears that its external map service will change its terms. Sort each act
 ::: {#exr-08-cycle-interactive}
 ## The risk process, interactive
 
-Put the way of one risk in order. Then press **Check**.
+Put the steps for handling one risk in the right order. Then press **Check**.
 
 ```{=html}
 <div class="grc-ex" data-type="order">

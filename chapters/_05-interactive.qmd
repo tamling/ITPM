@@ -163,7 +163,7 @@ Sort each example to its type of dependency. Then press **Check**.
    "b": "fs"
   }
  ],
- "explain": "The first word names the end of the predecessor that sets the condition, the last word the end of the successor that has to wait. Finish-to-start is the default.",
+ "explain": "The first word of the name says whether the start or the finish of the predecessor sets the condition. The last word says whether the start or the finish of the successor has to wait. Finish-to-start is the default.",
  "ref": "sec-05-scheduling",
  "reflabel": "Scheduling"
 }

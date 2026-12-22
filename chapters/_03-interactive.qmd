@@ -117,7 +117,7 @@ Sort each piece of evidence by the approach it favours. Then press **Check**.
 ::: {#exr-03-github-interactive}
 ## One change in GitHub, interactive
 
-Put the way of one change in order. Then press **Check**.
+Put the steps of one change in the right order. Then press **Check**.
 
 ```{=html}
 <div class="grc-ex" data-type="order">
@@ -202,7 +202,7 @@ Select everything the agency did for the second enrolment period of HealthCare.g
    "ok": false
   }
  ],
- "explain": "The date stayed fixed and the scope gave way. A code freeze, a soft launch and a contingency plan lowered the risk of the release.",
+ "explain": "The date stayed fixed and the scope was reduced. A code freeze, a soft launch and a contingency plan lowered the risk of the release.",
  "ref": "sec-03-in-practice",
  "reflabel": "In practice: HealthCare.gov"
 }

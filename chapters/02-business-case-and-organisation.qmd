@@ -14,13 +14,13 @@ After this chapter you can:
 - **compare** organisational structures and assign the roles of sponsor, project board, project manager and agile team
 :::
 
-Chapter 1 ended the initiation phase with a gate: Go or no-go. This chapter looks at the document that decision is based on, and at the organisation that takes it. The first half is about the argument for a project, in money and beyond money. The second half is about people: Who argues, who decides and who delivers.
+In Chapter 1, the initiation phase ended with a gate at which the sponsor decides whether the project goes ahead. This decision is based on the business case. The first part of this chapter explains what a business case contains, how costs and benefits are compared, and how to deal with effects that cannot be expressed in money. The second part describes the organisation around the project and the roles in it.
 
-The Smart Tourist Navigation (STN) app for VisitOslo returns as the running example. All its figures in this chapter are invented for teaching.
+We continue with the Smart Tourist Navigation (STN) app for VisitOslo from Chapter 1. All figures for the app in this chapter are invented for teaching.
 
 ## The business case {#sec-02-business-case}
 
-Every project competes with other projects for budget and staff. The business case argues that this one deserves them.
+Every project competes with other projects for budget and staff. The business case explains why the organisation should spend them on this project.
 
 ::: {#def-02-business-case}
 ## Business case
@@ -28,75 +28,67 @@ Every project competes with other projects for budget and staff. The business ca
 A business case is the document that justifies starting a project. It states the problem or opportunity, the objectives, the expected benefits, the costs and risks, and how the project supports the organisation's strategy [@kodukula2025, p. 118].
 :::
 
-Its purpose is to test whether a project is feasible and viable *before* significant resources are committed (@fig-02-business-case). It is written in the language of the business, not of the technology: The reader wants to know what the organisation gains, and whether that is worth the cost and the risk [@cadle2008{}, Chapter 3].
+The business case is written before the organisation commits significant resources, because its purpose is to test whether the project is feasible and viable. The argument starts with the problem, compares the options with their costs and benefits, and ends with a recommendation, on which the go or no-go decision is based (@fig-02-business-case). A business case is written in the language of the business, because the readers want to know what the organisation gains and whether this is worth the cost and the risk [@cadle2008{}, Chapter 3].
 
 ![The line of argument in a business case, from the problem to the decision at the first gate.](figures/fig-02-business-case.svg){#fig-02-business-case}
 
-Cadle and Yeates [-@cadle2008{}, Chapter 3] give it seven sections:
+Cadle and Yeates [-@cadle2008{}, Chapter 3] divide a business case into seven sections:
 
-1. **Introduction and background**: The context and the reason for the proposal
-2. **Management summary**: Problem, options, recommendation and expected benefits, condensed for the decision-makers
-3. **Problem or opportunity**: What the project is to solve or exploit
-4. **Options considered**: Including the option of doing nothing
-5. **Cost-benefit analysis**: Costs, benefits and their timing
-6. **Impacts and risks**: On the organisation, its people and its systems
-7. **Conclusion and recommendation**: What should be decided, and why
+1. The *introduction* gives the background and the reason for the proposal.
+2. The *management summary* gives the decision-makers the problem, the options, the recommendation and the expected benefits in short form.
+3. The *problem or opportunity* section says what the project is to solve or exploit.
+4. The *options* section compares the alternatives, including the option of doing nothing.
+5. The *cost-benefit analysis* lists the costs and benefits and shows when they occur.
+6. The *impacts and risks* section describes the effects on the organisation, its people and its systems.
+7. The *conclusion* recommends what should be decided and gives the reasons.
 
 ### Options, including doing nothing
 
-A business case that presents one option asks for a signature, not for a decision. At least three kinds of option belong in it (@fig-02-options).
+If a business case presents only one option, the decision-makers can approve or reject it, but they cannot see whether there is a better solution. A business case should therefore compare at least three kinds of option (@fig-02-options).
 
-- **Do nothing**: No investment, but the problem and its costs remain. This is the reference against which the others are compared. It is not free: Opportunities are lost, and maintenance and risk may rise.
-- **Do minimum**: The smallest change that addresses the core problem.
-- **Do something**: One or more full solutions, for example build, buy or outsource.
+The first option is to *do nothing*. It needs no investment, but the problem and its costs remain. Opportunities may also be lost, and maintenance costs and risks may rise. This option is the reference for all the others, because it shows what happens if the organisation does not act. The second option is to *do the minimum*, which is the smallest change that addresses the core of the problem. The third is to *do something*, which means one or more full solutions, for example to build, to buy or to outsource.
 
-![Three kinds of option and the investment they need (schematic). "Do nothing" needs none, but that does not make it free.](figures/fig-02-options.svg){#fig-02-options width=75%}
+![Three kinds of option and the investment they need (schematic). "Do nothing" needs no investment, but it still has costs.](figures/fig-02-options.svg){#fig-02-options width=75%}
 
 ::: {#exm-02-options}
 ## Three options for VisitOslo
 
-*Do nothing*: Visitors keep using the map apps they already have. *Do minimum*: VisitOslo adds an event feed to its website. *Do something*: VisitOslo has the STN app built.
+If VisitOslo does nothing, visitors keep using the map apps they already have. If it does the minimum, it adds an event feed to its website. If it chooses the full solution, it has the STN app built.
 :::
 
-### The Norwegian state does the same, at scale
+### The Norwegian state project model
 
-The rule about doing nothing is not a classroom exercise. Large state investments in Norway have to follow it. The *state project model* [@ministryoffinance2025] applies to state investment projects with an estimated total budget above 1 billion Norwegian kroner (NOK), or above 300 million NOK for digitalisation projects. They pass two external quality assurance gates (@fig-02-state-model).
+In Norway, large state investments have to be compared with the option of doing nothing. This rule is part of the *state project model* [@ministryoffinance2025], which applies to state investment projects with an estimated total budget above 1 billion Norwegian kroner (NOK), or above 300 million NOK for digitalisation projects. These projects have to pass two external quality assurance gates (@fig-02-state-model).
 
 ![The state project model: Two external quality assurance gates, QA1 and QA2 (in Norwegian KS1 and KS2, for *kvalitetssikring*).](figures/fig-02-state-model.svg){#fig-02-state-model}
 
-- **QA1** reviews the concept appraisal before the Government chooses a concept. The appraisal has to compare a do-nothing alternative (*nullalternativet*) and at least two other concepts in a cost-benefit analysis.
-- **QA2** reviews the management case and the cost estimate before the Storting, the Norwegian parliament, decides on the investment.
+The first gate, *QA1*, comes before the Government chooses a concept. The external reviewers examine the concept appraisal, which is a study of the possible solutions. Its cost-benefit analysis has to compare the do-nothing alternative (*nullalternativet*) and at least two other concepts. The second gate, *QA2*, comes before the Storting, the Norwegian parliament, decides on the investment. Here the reviewers examine the cost estimate and the management case, which sets out the objectives and the strategy of the project.
 
-The budgets are set as probabilities. *P50* is the amount that gives a 50 % chance of avoiding a cost overrun, *P85* the amount that gives an 85 % chance. The agency is normally expected to deliver at P50; the Storting normally adopts P85, minus a list of possible scope cuts. This is an honest way to state an estimate: Not one number, but a number and how sure you are of it. @sec-02-in-practice follows one project through both gates.
+The budgets are based on probabilities. The amount called *P50* gives a 50 % chance of avoiding a cost overrun, and the higher amount called *P85* gives an 85 % chance. The agency that carries out the project is normally expected to stay within P50, which is its target budget. The Storting normally adopts a total budget of P85, minus the value of a list of possible scope cuts. With two amounts, the reader can see how certain the estimate is. The practice example in @sec-02-in-practice follows one project through both gates.
 
-### One document, used throughout
+### The business case during the project
 
-The business case is not finished when the project is approved (@fig-02-across). It is the basis for scope, schedule and budget in planning, the reference for changes during the work, and the yardstick at the end, when actual outcomes are compared with the projected ones [@kodukula2025, p. 119].
+The business case is still used after the project has been approved (@fig-02-across). During planning, it is the basis for the scope, the schedule and the budget. During the work, proposed changes are checked against it. At the end, the actual outcomes are compared with the projected ones [@kodukula2025, p. 119].
 
 ![The business case across the project: Reviewed and updated at every gate, and used once more for the evaluation.](figures/fig-02-across.svg){#fig-02-across}
 
-The PRINCE2 method (Projects in Controlled Environments) calls this *continued business justification*. The business case is updated when costs or benefits change, and a project that is no longer justified is stopped.
+The project management method PRINCE2 (Projects in Controlled Environments) calls this principle *continued business justification*. The business case is updated when costs or benefits change, and a project that is no longer justified is stopped.
 
-### Presenting it
+### Presenting a business case
 
-A business case asks a specific audience for a specific decision. Cadle and Yeates [-@cadle2008{}, Chapter 3] name four things to plan, the four As:
-
-- **Aim**: The decision the reader is asked to take
-- **Audience**: The decision-makers and their priorities
-- **Arrangement**: A logical line that leads to the recommendation
-- **Appearance**: Accessible, attractive and easy to follow
-
-A board that reads only the first page needs the recommendation, the cost and the main risk on that page.
+When you present a business case, you ask a specific audience to take a specific decision. Cadle and Yeates [-@cadle2008{}, Chapter 3] name four points to plan, the four As. The *aim* is the decision that the audience is asked to take. The *audience* consists of the decision-makers, and you should know their priorities. The *arrangement* is the order of the arguments, which should lead logically to the recommendation. The *appearance* should be accessible, attractive and easy to follow. If the board reads only the first page, it should find the recommendation, the cost and the main risk there.
 
 ## Costs and benefits {#sec-02-costs-and-benefits}
 
-The financial argument is only as good as the lists of costs and benefits behind it.
+The financial part of a business case depends on complete and realistic lists of costs and benefits. Two distinctions help to draw up these lists.
 
 ::: {#def-02-tangible}
 ## Tangible, intangible, one-time and recurring
 
 A cost or benefit is tangible if it can plausibly be quantified, and intangible if it cannot. It is one-time if it occurs during acquisition and development, and recurring if it continues during operation.
 :::
+
+@tbl-02-costs applies the second distinction to the costs of an investment in information technology (IT). A complete business case covers all the cells of the table. Check the recurring costs with special care, because they continue after the project has ended, and do not forget the disruption of daily work during the roll-out.
 
 ::: {#tbl-02-costs}
 | Cost | One-time | Recurring |
@@ -105,18 +97,16 @@ A cost or benefit is tangible if it can plausibly be quantified, and intangible 
 | People | Development, consultants | Support, enhancement |
 | Organisation | Training, disruption during roll-out | Ongoing training, process changes |
 
-Costs of an information technology (IT) investment [after @cadle2008{}, Chapter 3].
+Costs of an IT investment [after @cadle2008{}, Chapter 3].
 :::
 
-A complete business case fills the whole of @tbl-02-costs. Check the right-hand column twice, because recurring costs continue after the project has ended, and do not forget the disruption during roll-out.
-
-Timing matters as much as the amounts. Project costs fall before go-live; operating costs and all benefits come after it [@wieczorrek2011, p. 276]. Money is spent early and earned late (@fig-02-costs-over-time), and a late go-live pushes the benefits even further away.
+A business case also has to show when the costs and benefits occur. The project costs are paid before go-live, the date on which the new system is put into use. The operating costs and all the benefits come after this date [@wieczorrek2011, p. 276]. The organisation therefore spends money first and gets it back later (@fig-02-costs-over-time). If go-live is delayed, the benefits are delayed as well.
 
 ![Costs and benefits over time (schematic, without scale).](figures/fig-02-costs-over-time.svg){#fig-02-costs-over-time}
 
-### How far can a benefit be measured?
+### Measuring benefits
 
-Wieczorrek and Mertens [-@wieczorrek2011, pp. 278-279] sort IT benefits by how well they can be expressed in money (@tbl-02-benefits). Their conclusion is sobering: A benefit can be measured reliably in money only when a new system replaces an old one, because only then are there old costs to compare with.
+Not every benefit can be expressed in money. Wieczorrek and Mertens [-@wieczorrek2011, pp. 278-279] divide IT benefits into three groups according to how well they can be measured in money (@tbl-02-benefits). They conclude that a benefit can be measured reliably in money only when a new system replaces an old one, because only then are there old costs to compare with.
 
 ::: {#tbl-02-benefits}
 | Benefit | Meaning | STN example |
@@ -128,11 +118,11 @@ Wieczorrek and Mertens [-@wieczorrek2011, pp. 278-279] sort IT benefits by how w
 Three kinds of benefit by measurability [after @wieczorrek2011, p. 278].
 :::
 
-For the third row, do not invent a price and do not leave the benefit out: Name it, and score it. @sec-02-beyond-money shows how.
+Benefits that are not monetary also belong in the business case. Do not invent a price for them, but name them and rate them in a scoring model, which is explained in @sec-02-beyond-money.
 
-### Benefits come from change, not from technology
+### Benefits and business change
 
-Installing an app changes nothing by itself. Benefits result from the changes in work that the technology makes possible.
+A new system does not produce benefits by itself. The benefits come from changes in the way people work, and the system makes these changes possible.
 
 ::: {#def-02-bdn}
 ## Benefit dependency network
@@ -142,23 +132,25 @@ A benefit dependency network traces each investment objective back to the benefi
 
 ![A benefit dependency network for the STN app. From right to left it asks why the investment is made; from left to right it shows how the benefit is produced.](figures/fig-02-benefit-network.svg){#fig-02-benefit-network}
 
-In @fig-02-benefit-network the app is only the first box. If the venues do not share their data, there are no tailored tours, and if there are no tailored tours, no visitor leaves the centre. Drawing the network shows which of these changes nobody has planned yet. Every benefit also needs a named *owner*, who stays responsible for realising it after the project has ended.
+In the network for the STN app (@fig-02-benefit-network), the objective is to spread tourism across the city. It is reached through a benefit, namely more visits outside the centre. The visits depend on a *business change*, because VisitOslo has to offer tailored tours. The tours in turn depend on an *enabling change*, which has to come first: The venues have to share their data. If they do not, there are no tailored tours, and the app alone will not bring more visitors to places outside the centre.
 
-### Does a business case help? The evidence
+When you draw such a network, you can see which of the necessary changes nobody has planned yet. Each benefit should also have a named *owner*, who remains responsible for realising it after the project has ended.
 
-*Benefits management* plans benefits, assigns owners and evaluates them; the business case is one of its practices. Holgeid and Jørgensen [-@holgeid2020] asked 71 participants of a Norwegian seminar on agile development which of these practices their projects had used, and how the client had benefited (@fig-02-practices).
+### Research on benefits management
+
+*Benefits management* means planning the benefits of a project, assigning owners to them and evaluating them. The business case is one of its practices. Holgeid and Jørgensen [-@holgeid2020] asked 71 participants of a Norwegian seminar on agile development which of these practices their projects had used and how much the client had benefited. In @fig-02-practices, the red bars mark the practices that went together with higher benefits.
 
 ![Benefits management practices used to a large or some extent, in per cent of 56 to 74 answers per practice. Red: Higher perceived benefits (p < .05); grey: No significant difference [@holgeid2020, pp. 51-53].](figures/fig-02-practices.svg){#fig-02-practices}
 
-Projects with a benefits plan, a named benefit owner and an evaluation of the realised benefits reported higher benefits. Having a business case made no significant difference (p = .64). Read that result carefully. Only 13 of 69 projects had used a business case little or not at all, so the comparison group was small, and the test could have missed a real difference. The benefits were also perceived, not measured. What the study does suggest is that the work after the approval counts: Planning the benefits, naming an owner and checking the result.
+Higher benefits were reported for projects that had a benefits plan, a named benefit owner and an evaluation of the realised benefits. For the business case, the study found no significant difference (p = .64). This result should be read with care. Only 13 of 69 projects had used a business case little or not at all, so the comparison group was small and the test could have missed a real difference. In addition, the benefits were perceived by the respondents and not measured. The study does suggest, however, that the work after the approval matters, namely planning the benefits, naming an owner and checking the results.
 
-Practice looks different. In a survey of 64 project managers of information systems projects, 60.9 % judged success by time and 60.9 % by scope, but only 4.7 % by economic impact [@pereira2022, p. 143]. The benefits that justified the project are rarely the yardstick at its end.
+Another survey suggests that benefits are rarely used to judge a project. Of 64 project managers of information systems projects, 60.9 % judged success by time and 60.9 % by scope, but only 4.7 % by economic impact [@pereira2022, p. 143].
 
-Agile settings add a difficulty: Benefits management has to cover completed, current and future work at the same time. In interviews with organisations that use the Scaled Agile Framework (SAFe), @delisle2025 [pp. 7-9] found that the benefits of completed work were measured in few cases, and that long-term benefits were neglected, partly because the people responsible for them had moved on. The authors advise setting benefit metrics from the start, reviewing them often and placing business owners with the teams.
+In agile projects, benefits management is more difficult, because it has to cover completed, current and future work at the same time. @delisle2025 [pp. 7-9] interviewed people in organisations that use the Scaled Agile Framework (SAFe), a framework for several agile teams that work together. The benefits of completed work were measured in few cases. Long-term benefits were neglected, partly because the people responsible for them had changed. The authors advise organisations to define measures for the benefits from the start, to review them often and to place the business owners with the teams.
 
 ## Investment appraisal {#sec-02-investment-appraisal}
 
-Once costs and benefits are listed over time, the investment can be appraised. There are two families of methods.
+When you know the costs and benefits of each year, you can calculate whether the investment is worthwhile. There are two groups of methods for this.
 
 ::: {#def-02-static-dynamic}
 ## Static and dynamic methods
@@ -184,14 +176,14 @@ $$NPV = \sum_{t=0}^{n} \frac{CF_t}{(1+r)^t}$$
 $CF_t$ is the net cash flow in year $t$, and year 0 is the investment. $r$ is the discount rate, set by the organisation's cost of capital and by the risk.
 :::
 
-The idea behind the formula is simple: Money received later is worth less than money received today, so each amount is shrunk according to how long you wait for it (@fig-02-npv). If the NPV is above zero, the investment earns more than the required rate.
+Money received later is worth less than the same amount received today. The formula therefore reduces each future amount, and the reduction is larger the longer the organisation has to wait for the money (@fig-02-npv). If the NPV is above zero, the investment earns more than the required rate.
 
 ![Discounting moves every future cash flow back to year 0.](figures/fig-02-npv.svg){#fig-02-npv width=80%}
 
 ::: {#exm-02-npv}
 ## Appraising the STN app
 
-The app costs 600,000 NOK in year 0 and brings a net benefit of 200,000 NOK in each of the following five years. The discount rate is 8 %.
+The app costs 600,000 NOK in year 0 and brings a net benefit of 200,000 NOK in each of the following five years. The discount rate is 8 %. The table shows the calculation for both methods.
 
 ::: {#tbl-02-npv}
 | Year | Net cash flow | Cumulative | Factor at 8 % | Present value |
@@ -207,43 +199,36 @@ The app costs 600,000 NOK in year 0 and brings a net benefit of 200,000 NOK in e
 Payback and net present value of the STN app, in NOK. The present values are computed with unrounded factors.
 :::
 
-*Payback*: The cumulative cash flow reaches zero after three years. *NPV*: The present values add up to about 199,000 NOK, which is above zero, so on financial grounds the app is worth doing.
+The payback period is three years, because the cumulative cash flow reaches zero in year 3. The NPV is the sum of the present values, which is about 199,000 NOK. This is above zero, so the app is worthwhile on financial grounds.
 :::
 
-@fig-02-static-dynamic shows both views side by side. Without discounting, the app seems to earn 400,000 NOK. Discounting halves that.
+@fig-02-static-dynamic compares the two views. Without discounting, the app seems to earn 400,000 NOK in five years. With discounting, only about half of this amount remains.
 
 ![The same cash flows seen by a static and by a dynamic method.](figures/fig-02-static-dynamic.svg){#fig-02-static-dynamic}
 
-Payback is easy to explain and shows how long the money is at risk. But it ignores the time value of money, and it ignores everything after the payback point: A project that pays back in three years and then stops earning looks the same as one that keeps earning for ten.
+The payback period is easy to explain, and it shows how long the invested money is at risk. However, it ignores the time value of money, because an amount in year 3 counts as much as the same amount in year 1. It also ignores everything that happens after the investment has been paid back. A project that pays back in three years and then stops earning therefore looks as good as a project that continues to earn for ten years.
 
-Two more tools complete the picture. The *internal rate of return* (IRR) is the rate at which the NPV is zero; for the STN app it is just under 20 %, well above the required 8 %. A *sensitivity analysis* changes one input and computes the NPV again. If all benefits of the app arrive one year later, the NPV falls from about 199,000 to about 139,000 NOK. Run it on the input you trust least.
+Two further calculations complement the NPV. The *internal rate of return* (IRR) is the discount rate at which the NPV is zero. For the STN app it is just under 20 %, which is well above the required 8 %. A *sensitivity analysis* shows how strongly the result depends on the assumptions. You change one input and calculate the NPV again. If all the benefits of the app arrive one year later, for example, the NPV falls from about 199,000 to about 139,000 NOK. Start with the input that you trust least.
 
-### In the tool: NPV in Excel
+### NPV and payback in Excel
 
-Excel has an `NPV` function, and it has a trap. The function assumes that every value falls at the *end* of a period [@microsoft-nd-f]. The investment in year 0 falls at the start, so it must stay outside the function and be added to the result (@fig-02-excel).
+Excel has an `NPV` function, but it assumes that every value falls at the *end* of a period [@microsoft-nd-f]. The investment in year 0 is paid at the start. It therefore has to stay outside the function and is added to the result (@fig-02-excel).
 
 ![NPV and payback in a spreadsheet, with the correct formula and the common mistake.](figures/fig-02-excel.svg){#fig-02-excel}
 
-- Correct: `=NPV(0.08,B3:B7)+B2` returns 198,542.
-- Wrong: `=NPV(0.08,B2:B7)` discounts the investment as well and returns 183,835, about 7 % too low.
-- For irregular dates, use `XNPV`. It does not discount the first date.
-- In a Norwegian Excel the functions are called `NNV` and `XNNV` and use semicolons: `=NNV(0,08;B3:B7)+B2`.
+The correct formula is `=NPV(0.08,B3:B7)+B2`, which returns 198,542. The formula `=NPV(0.08,B2:B7)` is wrong because it discounts the investment as well. It returns 183,835, which is about 7 % too low. For cash flows on irregular dates, use the function `XNPV`, which does not discount the amount on the first date. In a Norwegian version of Excel the two functions are called `NNV` and `XNNV`. They use semicolons between the arguments and a decimal comma, as in `=NNV(0,08;B3:B7)+B2`.
 
-The payback comes from a column of running totals: `=SUM($B$2:B2)`, copied down. The first year in which it reaches zero is the payback year.
+For the payback period, add a column of running totals. Enter `=SUM($B$2:B2)` in the row of year 0 and copy it down. The payback year is the first year in which the running total is no longer negative.
 
-### What the numbers leave out
+### Limits of financial appraisal
 
-Financial methods need every cost and benefit in money. In IT that fails in three ways.
+Financial methods need every cost and every benefit as a realistic amount of money. For IT investments, this causes three problems. The first is that benefits which cannot be expressed in money do not appear in the calculation. The second is that estimates tend to be too optimistic, and the planner's own bias is one of the biggest risks [@flyvbjerg2023]. The third is that figures may be wrong on purpose. In the Norwegian survey described above, 40 % named a deliberate overstatement of benefits to win approval as a reason why benefits were not realised [@holgeid2020, p. 51].
 
-- **Intangibles**: Benefits that cannot be expressed in money drop out of the calculation.
-- **Optimism**: Estimates err towards optimism, and the planner's own bias is one of the biggest risks [@flyvbjerg2023].
-- **Misrepresentation**: In the Norwegian survey, 40 % named a deliberate overstatement of benefits to win approval as a reason why benefits were not realised [@holgeid2020, p. 51].
-
-The remedy for the second is the *outside view*: Do not only ask how long your own plan says it will take, but look up what similar past projects needed. Chapter 6 shows how. The remedy for the third is a reader who asks where each number comes from.
+The next section deals with the first problem. Against optimism, you can use the *outside view*, which means that you also look up what similar past projects needed and do not rely only on your own plan. Chapter 6 shows how to do this. Against deliberate overstatement, the reader of the business case has to ask where each number comes from.
 
 ## Beyond money {#sec-02-beyond-money}
 
-The calculation above treated the future as known. It is not, and money is not the only thing that counts.
+The calculation for the STN app assumed that the future benefits are known, and it included only what can be expressed in money. This section first explains how to decide when the future is not known, and then how to include criteria other than money. It ends with the use of generative AI and with sustainability.
 
 ### Risk and uncertainty
 
@@ -253,7 +238,7 @@ The calculation above treated the future as known. It is not, and money is not t
 Decision theory distinguishes three conditions by what is known about the future states of the world. Under certainty the outcome of each option is known. Under risk the possible states and their probabilities are known. Under uncertainty only the states are known [@bamberg2019].
 :::
 
-VisitOslo has three ways to get its app, and demand may turn out low, medium or high. @tbl-02-payoff shows the NPV of each combination.
+For VisitOslo, the states of the world are low, medium and high demand for the app. VisitOslo can choose between three solutions: a native app, which visitors install on their phones, a platform licensed from a supplier, and a web app built with vibe coding. @tbl-02-payoff shows the NPV of each solution for each state of demand.
 
 ::: {#tbl-02-payoff}
 | NPV, thousand NOK | Low demand (0.3) | Medium demand (0.5) | High demand (0.2) |
@@ -265,16 +250,19 @@ VisitOslo has three ways to get its app, and demand may turn out low, medium or 
 An illustrative payoff matrix: NPV at 8 % per option and state of demand, with the probability of each state in brackets.
 :::
 
-Which option is best? That depends on the rule.
+No option is the best one for every state of demand, so you need a rule to decide. Under risk, when the probabilities are known, you can use the *expected value*. Multiply each outcome by its probability and add up the results. The web app has the highest expected value, with 0.3 × 19 + 0.5 × 251 + 0.2 × 399 = 211.
 
-- **Expected value** (under risk): Weight each outcome by its probability. The web app wins with 0.3 × 19 + 0.5 × 251 + 0.2 × 399 = 211.
-- **Maximin** (under uncertainty): Choose the option with the best worst case. That is the licensed platform with 50, a cautious choice.
-- **Maximax**: Choose the option with the best best case. That is the native app with 698, an optimistic choice.
-- **Minimax regret** [@savage1951]: Regret is what you miss by not having chosen the best option for the state that occurs. Keep the largest regret as small as possible. That is the web app, with a largest regret of 299.
+Under uncertainty, when the probabilities are not known, there are three other rules:
 
-Four rules, three winners. The mathematics does not remove the judgement; it moves it to the choice of the rule. So state which rule you use and why, before you see which option it favours.
+- The *maximin* rule chooses the option whose worst outcome is the best. This is the licensed platform, whose NPV is at least 50. The rule expresses a cautious attitude.
+- The *maximax* rule chooses the option with the highest possible outcome. This is the native app with 698. The rule expresses an optimistic attitude.
+- The *minimax regret* rule [@savage1951] uses the regret, which is the difference between the outcome of your option and the best outcome that was possible in the same state. The rule chooses the option whose largest regret is the smallest. This is the web app with a largest regret of 299, which occurs when demand is high, because the native app would then have brought 698 instead of 399.
+
+The four rules select three different options, so the result depends on the choice of the rule. State in the business case which rule you use and why, and choose it before you see which option it favours.
 
 ### Weighted scoring
+
+The decision rules compare only amounts of money. Other criteria can be included with a weighted scoring model.
 
 ::: {#def-02-scoring}
 ## Weighted scoring model
@@ -282,37 +270,37 @@ Four rules, three winners. The mathematics does not remove the judgement; it mov
 A weighted scoring model ranks options by several criteria, including those that money does not capture. The score of an option is the sum of its ratings, each multiplied by the weight of the criterion [after @wieczorrek2011, p. 287].
 :::
 
-The order of the steps protects the result. *First*, drop every option that misses a *must criterion*, for example a legal duty. *Then* fix the criteria and their weights. *Only then* rate the options. If you set the weights after you have seen the ratings, you can produce any winner you like.
+The steps should be carried out in a fixed order. First, remove every option that does not meet a *must criterion*, for example a legal duty. Next, choose the criteria and set their weights. Only then rate the options, multiply the ratings by the weights and add up the results. If you set the weights after you have seen the ratings, you can choose them so that your favourite option wins.
 
 ![A weighted scoring of the three options. The ratings from 1 to 10 are illustrative; cost is left out because the NPV already covers it. WCAG: Web Content Accessibility Guidelines.](figures/fig-02-scoring.svg){#fig-02-scoring}
 
-In @fig-02-scoring the native app scores 0.30 × 9 + 0.25 × 7 + 0.20 × 7 + 0.15 × 3 + 0.10 × 5 = 6.8, and the web app wins with 7.1. The lead is thin. Move ten percentage points of weight from the time to first release to strategic fit, and the native app is first with 7.4 against 6.9. If a small change in the weights changes the winner, say so in the business case. It tells the board that the options are close, which is useful to know.
+@fig-02-scoring applies the model to the three solutions for VisitOslo. The native app has a score of 0.30 × 9 + 0.25 × 7 + 0.20 × 7 + 0.15 × 3 + 0.10 × 5 = 6.8. The web app wins with 7.1, but its lead is small. If ten percentage points of weight are moved from the time to first release to strategic fit, the native app wins with 7.4 against 6.9. If a small change in the weights changes the winner, say so in the business case, because the board should know that the options are close.
 
-### Generative AI as a co-author
+### Generative AI in business cases
 
-Generative AI can structure a business case, draft sections, list risks and options and summarise the result. It cannot take responsibility for the numbers, and it can invent figures that look plausible (@fig-02-ai-iceberg).
+Generative AI can help you to structure a business case, draft sections, list risks and options and summarise the result. However, it can also invent figures and sources that look plausible. These errors are difficult to notice in a well-written draft (@fig-02-ai-iceberg). A person therefore has to check the numbers and remains responsible for them.
 
 ![A fluent draft is visible at once. Invented figures and sources are found only by a human check.](figures/fig-02-ai-iceberg.svg){#fig-02-ai-iceberg width=85%}
 
-A published example shows how easily this slips through. Kodukula and Vinueza [-@kodukula2025, pp. 97-98] let ChatGPT score 11 projects of a fictional company with a weighted scoring model. Recomputed for this course with the weights given in the prompt, 8 of the 11 weighted scores in the printed table are wrong. One project, for example, has the ratings 10, 9, 7 and 7, with weights of 50, 20, 20 and 10 %. That makes 8.9; the table says 8.5.
+A published example shows that generative AI also makes mistakes in simple calculations. Kodukula and Vinueza [-@kodukula2025, pp. 97-98] let ChatGPT score 11 projects of a fictional company with a weighted scoring model. We calculated the results again with the weights given in the prompt and found that 8 of the 11 weighted scores in the printed table are wrong. One project, for example, has the ratings 10, 9, 7 and 7, and the weights are 50, 20, 20 and 10 %. The correct score is 8.9, but the table gives 8.5.
 
-The rule for the course project follows from this: People set the criteria and the weights, recompute every score and check every figure and source.
+In the course project, the members of your group therefore set the criteria and the weights themselves, calculate every score again and check every figure and source.
 
 ### Sustainability
 
-Chapter 1 introduced the three dimensions of sustainability. A business case that counts only the organisation's own money leaves out effects on the environment and on people. So ask three more questions:
+Chapter 1 introduced the three dimensions of sustainability. A business case that counts only the organisation's own money leaves out the effects on the environment and on people. Your business case should therefore also answer three further questions:
 
-- **Environmental**: How much energy do hosting and AI use, and how long does the hardware live?
-- **Social**: Who can use the solution, who is left out, and what does it change for employees?
-- **Economic**: What are the benefits and costs for the target group over the *whole* life of the solution?
+- How much energy do hosting and AI use, and how long is the hardware used (environmental dimension)?
+- Who can use the solution, who is left out, and what does it change for employees (social dimension)?
+- What are the benefits and costs for the target group over the whole life of the solution (economic dimension)?
 
 ## The organisational framework {#sec-02-organisational-framework}
 
-A project needs a structure that gives it people and authority.
+An approved project needs people and authority. How it gets them depends on the structure of the organisation.
 
 ### Three structures
 
-The structure decides how much authority the project manager has and whom the team members report to (@tbl-02-structures).
+The structure decides how much authority the project manager has and to whom the team members report. @tbl-02-structures compares three structures.
 
 ::: {#tbl-02-structures}
 | | Functional | Matrix | Pure project |
@@ -326,23 +314,21 @@ The structure decides how much authority the project manager has and whom the te
 Three organisational structures [after @cadle2008{}, Chapter 4].
 :::
 
-Inside a functional structure, a project often takes the form of an *influence organisation*: The project manager coordinates, advises and reports, but cannot give instructions, because decisions stay in the line. The *matrix* is the form chosen most often for IT projects. Its price is that staff have two bosses. The form can also change during a project, for example from an influence organisation at the start to a matrix during implementation [@wieczorrek2011, pp. 28-34].
+In a functional structure, a project often takes the form of an *influence organisation*. The project manager coordinates, advises and reports, but cannot give instructions, because the line managers still take the decisions. In a *matrix*, the line manager and the project manager share the authority over the staff. This form is chosen most often for IT projects. Its disadvantage is that the staff have two bosses. The form can also change during a project, for example from an influence organisation at the start to a matrix during implementation [@wieczorrek2011, pp. 28-34].
 
-Your project group works like an influence organisation. Nobody in it can give orders, and everybody has other courses. That is why the working agreement below matters.
+Your project group works like an influence organisation. No member can give orders to the others, and all members have other courses as well. You therefore need rules that you have agreed on together. They are written down in a working agreement, which is explained at the end of @sec-02-roles.
 
-### Five ways to coordinate work
+### Coordinating work
 
-Authority is only one way to get work coordinated. @mintzberg1980 [p. 324] names five (@fig-02-coordination).
+Instructions from a manager are only one way to coordinate work. @mintzberg1980 [p. 324] describes five (@fig-02-coordination). The first is *mutual adjustment*, in which people coordinate their own work by talking to each other, for example in a short daily meeting. The second is *direct supervision*, in which one person gives instructions to others. The other three are forms of *standardisation*, in which the coordination is prepared before the work begins. An organisation can standardise its work processes, the outputs or the skills of its staff.
 
 ![Mintzberg's five coordinating mechanisms. Red: The mechanisms built into Scrum.](figures/fig-02-coordination.svg){#fig-02-coordination width=85%}
 
-- **Mutual adjustment**: People coordinate their own work by talking to each other, for example in a short daily meeting.
-- **Direct supervision**: One person gives instructions to others.
-- **Standardisation** of work processes, of outputs or of skills: The coordination is built in beforehand.
-
-Organisations combine them. A team that builds with generative AI should look closely at *standardised outputs*. Prompts are hard to standardise, but every generated version can be made to pass the same acceptance criteria.
+Organisations combine these mechanisms. Scrum, the agile framework of Chapters 3 and 4, uses mutual adjustment and standardised outputs. Standardised outputs are also useful for a team that builds software with generative AI. It is hard to standardise the prompts, but the team can require every generated version to meet the same acceptance criteria.
 
 ## Roles: Who decides and who delivers {#sec-02-roles}
+
+This section begins with the people who decide about a project and manage it, and then describes the roles in an agile team.
 
 ### The sponsor
 
@@ -352,9 +338,9 @@ Organisations combine them. A team that builds with generative AI should look cl
 The sponsor is the senior manager who is accountable for the investment. The sponsor owns the business case, secures the funding and decides at each gate whether the project continues.
 :::
 
-The sponsor defines the business aims, sets the priorities within the triple constraint and watches the business environment. If the environment changes and the case no longer holds, the sponsor stops the project [@cadle2008{}, Chapter 4].
+The sponsor defines the business aims and sets the priorities within the triple constraint. During the project, the sponsor also watches the business environment. If the environment changes and the business case no longer holds, the sponsor stops the project [@cadle2008{}, Chapter 4].
 
-Is it enough to pick somebody senior? @breese2020 interviewed nine sponsors in an English hospital trust and found three conceptions of the role. For some it was just part of the day job, and the benefits did not appear at all. Only one of the three conceptions included responsibility for realising the benefits. The authors conclude that seniority should not be the main criterion.
+Sponsors do not all understand their role in this way. @breese2020 interviewed nine sponsors in an English hospital trust and found three different conceptions of the role. Some saw it only as part of their daily job, and the benefits did not appear in their descriptions at all. Only one of the three conceptions included responsibility for realising the benefits. The authors conclude that seniority should not be the main criterion when a sponsor is chosen.
 
 ### The project manager
 
@@ -364,7 +350,7 @@ Is it enough to pick somebody senior? @breese2020 interviewed nine sponsors in a
 The project manager is responsible for achieving the project's objectives within the constraints set by the sponsor.
 :::
 
-The project manager plans, monitors and controls the work, builds and leads the team, manages subcontractors and makes problems visible early. If the business case fails, the project manager recommends termination. The division of labour is worth memorising: *The project manager recommends; the sponsor decides.*
+The project manager plans, monitors and controls the work, builds and leads the team and manages the subcontractors. The project manager also has to make problems visible early. If the business case no longer holds, the project manager recommends that the project be stopped. Remember this division of tasks: The project manager recommends, and the sponsor decides.
 
 ### The project board
 
@@ -374,31 +360,25 @@ The project manager plans, monitors and controls the work, builds and leads the 
 The project board, often called the steering committee, directs the project on behalf of business, users and suppliers. In PRINCE2 it consists of the executive (the sponsor), a senior user and a senior supplier.
 :::
 
-The board does not run the project. It takes the planned decisions at the stage boundaries and otherwise *manages by exception*: The project manager works within agreed limits, called tolerances, and only a forecast beyond them goes to the board (@fig-02-board). On small projects board roles may be combined, but the executive and the project manager stay separate.
+The project board does not manage the daily work. It takes planned decisions at the boundaries between the stages of the project, for example whether the next stage may begin (@fig-02-board). Between these decisions it *manages by exception*. This means that the project manager works independently within agreed limits, called *tolerances*, and involves the board only when the forecast goes beyond them. On small projects, board roles may be combined, but the executive and the project manager stay separate.
 
 ![The board's decisions over the life of a project. Red diamonds: Planned decisions. Grey triangles: Ad hoc direction, for example on an exception.](figures/fig-02-board.svg){#fig-02-board}
 
-Real boards are less tidy. In six Dutch steering committees, members also represented the organisation that would maintain the result, and some acted as quality advisers. Decisions were taken by consensus or by the most senior members [@stoppels2026, pp. 501-505].
+Real boards can differ from this model. In six Dutch steering committees, some members also represented the organisation that would maintain the result, and some acted as quality advisers. Decisions were taken by consensus or by the most senior members [@stoppels2026, pp. 501-505].
 
 ### Programmes, portfolios and IT governance
 
-One level up, projects are managed together (@fig-02-portfolio). A *programme* groups related projects for benefits that none of them would deliver alone. A *portfolio* groups projects and programmes to achieve strategic objectives; it selects, prioritises and balances them [@kodukula2025, pp. 71-72].
+An organisation can also manage several projects together (@fig-02-portfolio). A *programme* groups related projects in order to achieve benefits that none of them would deliver alone. A *portfolio* groups projects and programmes in order to achieve strategic objectives. Portfolio management selects and prioritises the projects and keeps a balance between them [@kodukula2025, pp. 71-72].
 
 ![A portfolio contains programmes and single projects.](figures/fig-02-portfolio.svg){#fig-02-portfolio width=75%}
 
-*IT governance* defines who makes which IT decisions and who is accountable for them. Weill and Ross [-@weill2005] show that well-performing firms design different arrangements for different decisions, for example one for investment priorities and another for infrastructure.
+*IT governance* defines who makes which decisions about IT and who is accountable for them. Weill and Ross [-@weill2005] show that well-performing firms design different arrangements for different decisions, for example one for investment priorities and another for infrastructure.
 
 ### Roles in an agile team
 
-Scrum, the agile framework of Chapters 3 and 4, has no project manager. It distributes the responsibilities among three *accountabilities* within one self-managing team [@schwaber2020]:
+Scrum has no project manager. It distributes the responsibilities among three *accountabilities* within one self-managing team [@schwaber2020]. The *product owner* maximises the value of the product and orders the backlog, which is the list of work still to be done. The *Scrum master* establishes Scrum and removes impediments, which are obstacles to the work. The *developers* create a usable increment, which is a new working part of the product, in every sprint. Everyone who works on the increment is called a developer, whether they write code, design screens or test. In a hybrid approach, a project manager or a steering committee can still work with the Scrum team.
 
-- The **product owner** maximises the value of the product and orders the backlog.
-- The **Scrum master** establishes Scrum and removes impediments.
-- The **developers** create a usable increment in every sprint.
-
-Everyone who works on the increment is a developer, whether they write code, design screens or test. A hybrid set-up can keep a project manager or a steering committee around the Scrum team.
-
-For the course project, one student can hold several roles. One rule is worth keeping even in a small group: *The person who verifies a part is not the person who built it.* Independent testers find other kinds of errors than developers do [@istqb2024, pp. 22-23].
+In the course project, one student can hold several roles. However, the person who verifies a part should not be the person who built it, because independent testers find other kinds of errors than developers do [@istqb2024, pp. 22-23].
 
 ### Working agreements
 
@@ -408,40 +388,37 @@ For the course project, one student can hold several roles. One rule is worth ke
 A working agreement records the rules a team sets for itself: Roles, rules of cooperation, tools and the way a conflict is escalated.
 :::
 
-In a study of 217 practitioners in 38 software teams, clear norms predicted the team's self-rated performance more strongly than psychological safety did [@lenberg2018]. A useful agreement fits on one page:
+In a study of 217 practitioners in 38 software teams, clear norms predicted the team's self-rated performance [@lenberg2018]. They did so more strongly than psychological safety, the shared belief that members can ask questions and admit mistakes without risk (Chapter 9).
 
-- **Roles**: Who does what, with a fixed or a rotating project manager. Every member can explain every result.
-- **Rules**: Information is shared, criticism is aimed at the work, and decisions are recorded in a log.
-- **Tools and escalation**: Where files, messages and the prompt and decision log live, and when a conflict goes to the lecturer.
+A useful working agreement fits on one page. It first says who does what, whether the project manager is fixed or rotates, and that every member can explain every result. It then lists the rules of cooperation, for example that information is shared, that criticism is aimed at the work, and that decisions are recorded in a log. Finally, it says where the files, the messages and the prompt and decision log are kept, and when a conflict is taken to the lecturer.
 
 ## In practice: BRsys at the Brønnøysund Register Centre {#sec-02-in-practice}
 
-The Brønnøysund Register Centre runs Norwegian public registers. BRsys, its new register platform, passed QA1 in 2012 and QA2 in 2015, was approved by the Storting in 2016 and started in 2017. In 2024 it was evaluated for the Concept research programme. The verdict: *Weak execution, high benefit* [@finne2024, p. 5].
+The Brønnøysund Register Centre runs Norwegian public registers. Its new register platform, BRsys, passed both gates of the state project model, QA1 in 2012 and QA2 in 2015. The Storting approved the project in 2016, and it started in 2017. An evaluation for the Concept research programme in 2024 summarised the result as *Weak execution, high benefit* [@finne2024, p. 5].
 
 ![BRsys: Cost figures and completion dates [@finne2024, pp. 36-39, as of December 2024].](figures/fig-02-brsys.svg){#fig-02-brsys}
 
-**The cost.** The pre-study of 2010 estimated 425 million NOK. When QA1 asked for a proper bottom-up estimate, the base cost roughly doubled. The project started in 2017 with a total budget of 1,213 million NOK, and by 2020 it was heading for 1,408 million.
+The weak execution shows in cost and time (@fig-02-brsys). The pre-study of 2010 estimated a cost of 425 million NOK. After QA1 had asked for a proper bottom-up estimate, which adds up the costs of the individual parts of the work, the base cost roughly doubled. The project started in 2017 with a total budget of 1,213 million NOK, and in 2020 the expected cost was 1,408 million. Completion moved from 2022 to an expected 2028, although about 30 % of the scope was cut.
 
-**The time.** Completion was planned for 2022 and is now expected in 2028. About 30 % of the scope was cut on the way.
+The early estimates were too low, but according to the evaluators this was far from the dominant problem. They point to persistently weak execution capacity, which is the ability of the organisation to carry out the work, and to weak governance by the owner of the project.
 
-**The causes.** The early estimates were too low, but the evaluators call that far from the dominant problem. They point to persistently weak execution capacity and weak owner governance.
+The benefits, in contrast, are high. The registration of some pledges (property given as security for a loan) used to take three to four days and now takes eight seconds. The gain to society is estimated at more than 2 billion NOK over 15 years, almost twice the estimate of the pre-study. In spite of the higher cost, the project therefore remains profitable for society.
 
-**The benefit.** Registrations of some pledges that used to take three to four days now take eight seconds. The gain to society is put at more than 2 billion NOK over 15 years, almost twice the estimate of the pre-study. Despite everything, the project remains profitable for society.
-
-Was BRsys a success? By time, cost and scope it was not. By its business case it was, or will be. That is the question of @sec-01-performance-and-failure again, now with more than a billion kroner attached. And it shows what a business case does and does not do: It can be right about whether something is worth doing, and still say little about whether the organisation is able to do it.
+Whether BRsys was a success depends on the criterion, as in the studies in @sec-01-performance-and-failure. Judged by time, cost and scope, the project was not successful. Judged by its business case, it is successful or will be. The example also shows that a business case can be right about the value of a project and still say little about whether the organisation is able to carry it out.
 
 ## What to remember {#sec-02-what-to-remember}
 
-- A business case compares options, including doing nothing, and is used until the project has been evaluated.
-- Benefits come from changes in the business that technology enables. They need a named owner.
-- Payback is static and ignores what comes later. NPV and IRR account for when money flows; sensitivity analysis tests the inputs.
-- Under risk, outcomes are weighted by probability. Under uncertainty, the decision rule shows how cautious the decision-maker is. Weighted scoring adds criteria beyond money.
-- Structures set the project manager's authority; coordinating mechanisms and working agreements organise the team.
-- The project manager recommends, the sponsor decides, and the board supports and directs.
+- A business case compares several options, including the option of doing nothing. It is used from the first gate until the project has been evaluated.
+- Benefits come from changes in the way people work, which the technology makes possible. Each benefit needs a named owner.
+- The payback period is a static method and ignores what happens after the investment has been paid back. The NPV and the IRR take the timing of the cash flows into account. A sensitivity analysis shows how strongly the result depends on the inputs.
+- Under risk, the outcomes are weighted by their probabilities. Under uncertainty, the choice of the decision rule shows how cautious the decision-maker is.
+- A weighted scoring model includes criteria that cannot be expressed in money. The weights are set before the options are rated.
+- The organisational structure determines the authority of the project manager. Coordinating mechanisms and working agreements help the team to organise its work.
+- The project manager recommends and the sponsor decides. The project board directs the project and supports the sponsor.
 
 ## Self-check {#sec-02-self-check .unnumbered}
 
-Try these before the next lecture. All of them can be answered from this chapter; you need a calculator for one.
+Try these before the next lecture. You can answer all of them from this chapter. For one of them you need a calculator.
 
 ::: {#exr-02-do-nothing}
 ## Why "do nothing"?
@@ -496,7 +473,7 @@ d. The Scrum master
 :::
 
 ::: {#exr-02-payback-blind-spot}
-## The blind spot of payback
+## What payback does not show
 
 Projects X and Y both cost 600,000 NOK and both pay back in three years. The sponsor concludes that they are equally good. What does the sponsor not know yet?
 
@@ -533,13 +510,14 @@ A newspaper writes: "BRsys cost three times the first estimate. The project has 
 
 **Milestone 2: Business case and roles.** Write a short business case for your product and define who holds which role in the group.
 
-- **Business case**: Problem, options (including doing nothing), recommendation, costs and benefits
-- **Appraisal**: Payback and NPV with stated assumptions; benefits that cannot be priced are named and scored
-- **Sustainability**: Effects of the product in the environmental, social and economic dimension
-- **Roles**: The lecturer acts as sponsor and gives feedback, but does not approve; the group names a project manager (fixed or rotating), a product owner and developers
-- **Recommended**: A working agreement, and the group's working hours as a cost, valued at a stated rate
+- The business case describes the problem, the options (including doing nothing), the recommendation, and the costs and benefits.
+- The appraisal contains the payback period and the NPV and states the assumptions behind them. Benefits that cannot be expressed in money are named and scored.
+- A section on sustainability describes the effects of the product in the environmental, social and economic dimension.
+- The section on roles names a project manager (fixed or rotating), a product owner and the developers. The lecturer acts as sponsor and gives feedback, but does not approve the milestone.
 
-If you use generative AI, state where, and check every figure it produces. Upload the result to Canvas by the deadline set there. The business case becomes section 2 of the project proposal, and the roles go into section 3.
+We also recommend two additions. The first is a working agreement. The second is to include the working hours of the group as a cost, valued at an hourly rate that you state.
+
+If you use generative AI, state where you used it and check every figure it produces. Upload the result to Canvas by the deadline set there. The business case becomes section 2 of the project proposal, and the roles go into section 3.
 
 ## Glossary terms introduced {#sec-02-glossary .unnumbered}
 

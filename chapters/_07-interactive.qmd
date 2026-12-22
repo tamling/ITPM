@@ -109,7 +109,7 @@ Sort each corrective action to its lever. Then press **Check**.
    "b": "t"
   }
  ],
- "explain": "Resources cost budget, a compressed plan raises the risk, and changed targets lower or delay the benefits. No lever is free.",
+ "explain": "Resources cost budget, a compressed plan raises the risk, and changed targets lower or delay the benefits. Every lever has a price.",
  "ref": "sec-07-control",
  "reflabel": "Exercising control"
 }
@@ -163,7 +163,7 @@ The budget is 400,000 NOK, the cost tolerance ±10 %. Sort each forecast at com
    "b": "b"
   }
  ],
- "explain": "The band runs from 360,000 to 440,000 NOK. A forecast below the band leaves the tolerance as well. The money already spent does not decide; the forecast does.",
+ "explain": "The band runs from 360,000 to 440,000 NOK. A forecast below the band leaves the tolerance as well. The tolerance is compared with the forecast and not with the money already spent.",
  "ref": "sec-07-control",
  "reflabel": "Exercising control"
 }
@@ -188,7 +188,7 @@ Put the steps of change control in order. Then press **Check**.
   "Update the baseline",
   "Implement the change"
  ],
- "explain": "The impact is known before the decision, and the baseline is updated before the work starts. Otherwise later indices compare the project with an old plan.",
+ "explain": "The impact has to be known before the decision, and the baseline is updated before the work starts. Otherwise later indices compare the project with an old plan.",
  "ref": "sec-07-control",
  "reflabel": "Exercising control",
  "hint": "click the steps, first one first"

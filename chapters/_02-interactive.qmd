@@ -68,7 +68,7 @@ Put the benefit dependency network of the STN app in order, from left to right. 
   "More visits outside the centre",
   "Tourism is spread across the city"
  ],
- "explain": "IT enabler, enabling change, business change, benefit, objective. The app alone produces no benefit; the changes in between do.",
+ "explain": "The five steps are the IT enabler, the enabling change, the business change, the benefit and the objective. The app alone does not produce the benefit, because the two changes have to happen first.",
  "ref": "sec-02-costs-and-benefits",
  "reflabel": "Costs and benefits",
  "hint": "click the steps, first one first"
@@ -161,7 +161,7 @@ Click the steps of a weighted scoring in order. Then press **Check**.
 ::: {#exr-02-roles-interactive}
 ## Who does what, interactive
 
-Sort each task to the role that carries it. Then press **Check**.
+Sort each task to the role that is responsible for it. Then press **Check**.
 
 ```{=html}
 <div class="grc-ex" data-type="sort">
@@ -199,7 +199,7 @@ Sort each task to the role that carries it. Then press **Check**.
    "b": "m"
   },
   {
-   "t": "Recommends termination if the case fails",
+   "t": "Recommends stopping the project if the business case no longer holds",
    "b": "m"
   },
   {

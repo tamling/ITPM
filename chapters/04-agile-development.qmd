@@ -10,20 +10,20 @@ After this chapter you can:
 - **explain** the principles behind agile development and the three pillars of empiricism
 - **describe** who does what in Scrum, what each event is for and which commitment belongs to each artefact
 - **write** user stories with testable acceptance criteria and arrange them in a product backlog
-- **order** a backlog with MoSCoW and turn the velocity of a team into a forecast
-- **compare** Scrum and Kanban, and use limits on work in progress
-- **judge** what scaling and generative AI change in agile work, and how far the evidence carries
+- **order** a backlog with MoSCoW and use the velocity of a team to forecast how many sprints it needs
+- **compare** Scrum and Kanban, and use limits on work in progress to control the flow of work
+- **judge** what changes when several teams or generative AI are involved in agile work, and how strong the evidence is
 :::
 
-Chapter 3 ended with a choice of lifecycle. Suppose your group has chosen an agile one. Who now decides what is built first, and how do you know after two weeks whether you are on track?
+Chapter 3 described the main lifecycles and how to choose between them. This chapter assumes that you have chosen an agile lifecycle and explains how the work is then organised with Scrum, with a product backlog and with Kanban. The last two sections deal with several teams that build one product and with generative AI.
 
-Agile teams do plan. What changes is who plans, when, and in how much detail: Planning becomes a recurring activity of the whole team.
+Agile teams also make plans. The difference from a predictive project lies in who plans, when they plan and how detailed the plan is. In an agile project, planning is a recurring activity of the whole team.
 
-The Smart Tourist Navigation (STN) app for VisitOslo returns as the running example. All its figures in this chapter are invented for teaching.
+We continue with the Smart Tourist Navigation (STN) app for VisitOslo as the running example. All figures about the app in this chapter are invented for teaching.
 
 ## Agile foundations {#sec-04-foundations}
 
-### Where agile comes from
+### Origins of agile development
 
 ::: {#def-04-agile-development}
 ## Agile development
@@ -31,15 +31,15 @@ The Smart Tourist Navigation (STN) app for VisitOslo returns as the running exam
 Agile development is an adaptive approach that delivers in short iterations and steers the work by feedback.
 :::
 
-The ideas are older than the word (@fig-04-origins). One root lies in car manufacturing: Taiichi Ohno developed Kanban at Toyota in the late 1940s, and from 1990 the ideas behind Toyota's production system became popular in the West as *Lean*. A second root lies in product development: In 1986, Takeuchi and Nonaka compared cross-functional product teams to a rugby scrum. Their article shaped Scrum, which Schwaber and Sutherland formalised in the early 1990s [@kodukula2025, pp. 214-217].
+The ideas behind agile development are older than the term itself and have two roots (@fig-04-origins). The first root is car manufacturing. Taiichi Ohno developed Kanban at Toyota in the late 1940s, and from 1990 the ideas behind Toyota's production system became popular in the West under the name *Lean*. Both are explained in @sec-04-lean-and-kanban. The second root is product development. In 1986, Takeuchi and Nonaka compared cross-functional product teams to a rugby scrum. Their article influenced Scrum, which Schwaber and Sutherland formalised in the early 1990s [@kodukula2025, pp. 214-217].
 
 ![Milestones in the history of agile development [after @kodukula2025, pp. 214-217]. The axis is to scale from 1985; the break marks the gap after the 1940s.](figures/fig-04-origins.svg){#fig-04-origins}
 
-The Agile Manifesto came later. Seventeen software developers formulated it in 2001.
+The Agile Manifesto was written after these developments. Seventeen software developers formulated it in 2001.
 
 ### The twelve principles
 
-Chapter 3 quoted the four values of the manifesto. Twelve principles underpin them (@tbl-04-principles).
+The manifesto consists of four values, which you know from Chapter 3, and twelve principles that underpin them. @tbl-04-principles summarises the principles in four groups.
 
 ::: {#tbl-04-principles}
 | Group | Principles, paraphrased |
@@ -52,18 +52,13 @@ Chapter 3 quoted the four values of the manifesto. Twelve principles underpin th
 The twelve principles of the Agile Manifesto [@beck2001; @kodukula2025, pp. 215-216]. The four groups are a teaching device and not part of the manifesto.
 :::
 
-### What agile approaches have in common
+### Common characteristics of agile approaches
 
-Agile methods differ, but some characteristics are typical [@beck2001; @schwaber2020; @cadle2008{}, Chapter 6]:
+Agile methods differ in their details, but they have some typical characteristics in common [@beck2001; @schwaber2020; @cadle2008{}, Chapter 6]. The teams are small, manage themselves and work in one place where this is possible. They are in close contact with the customer during the development. Learning and decisions stay in the team, and its members share the tasks. Agile teams also plan *just in time*. This means that they work out few details at the beginning and make a new plan in each sprint, because the requirements may change.
 
-- **Teams** are small, work in one place where possible, and manage themselves.
-- **Customers** are close and interact with the team during development.
-- **Planning** happens *just in time*, with little detail up front and a new plan in each sprint, because requirements may change.
-- **Learning and decisions** stay in the team, and its members share the tasks.
+### Empiricism
 
-### Steering by experience
-
-If the plan is allowed to change, what keeps the project from drifting? Scrum answers with a principle.
+If the plan is allowed to change, the team needs another way to keep the project on course. Scrum uses the principle of empiricism for this.
 
 ::: {#def-04-empiricism}
 ## Empiricism
@@ -71,15 +66,13 @@ If the plan is allowed to change, what keeps the project from drifting? Scrum an
 Empiricism means that knowledge comes from experience and that decisions are based on what is observed. In Scrum it rests on three pillars: Transparency, inspection and adaptation [@schwaber2020].
 :::
 
+The three pillars build on each other (@fig-04-empiricism). *Transparency* means that the process and the work are visible to the people who do the work and to those who receive it. The team can therefore look at its results and its progress frequently, which is called *inspection*. If something deviates beyond acceptable limits, the team makes an adjustment as soon as possible, which is called *adaptation*.
+
 ![The three pillars of empiricism. They recur at every Scrum event.](figures/fig-04-empiricism.svg){#fig-04-empiricism width=55%}
 
-- **Transparency**: The process and the work are visible to those who do the work and to those who receive it.
-- **Inspection**: The team looks at its results and its progress frequently.
-- **Adaptation**: If something deviates beyond acceptable limits, the team adjusts as soon as possible.
+All three pillars are needed. When everybody can see the board but nobody discusses it, there is transparency without inspection. When a meeting finds a problem but nothing changes afterwards, there is inspection without adaptation. If all three pillars work, the team notices a deviation within a sprint and not only at the end of the project.
 
-The pillars belong together (@fig-04-empiricism). A board that everybody can see but nobody discusses is transparency without inspection. A meeting that finds a problem and changes nothing is inspection without adaptation. If all three work, a deviation surfaces within a sprint and not at the end of the project.
-
-Who admits that a task is stuck, if the answer is blame? The Scrum Guide names five values: Commitment, focus, openness, respect and courage. When the team lives them, the pillars come to life [@schwaber2020].
+Empiricism also depends on how people treat each other. A team member who expects to be blamed may not admit that a task is stuck. The Scrum Guide therefore names five values that a team should live by so that the pillars work, namely commitment, focus, openness, respect and courage [@schwaber2020].
 
 ## Scrum in depth {#sec-04-scrum}
 
@@ -91,17 +84,17 @@ Who admits that a task is stuck, if the answer is blame? The Scrum Guide names f
 A Scrum team is a small, cross-functional and self-managing unit, typically of ten or fewer people. It has no sub-teams and no hierarchy [@schwaber2020].
 :::
 
-*Cross-functional* means that the team has all the skills it needs. *Self-managing* means that it decides for itself who does what, when and how.
+A team is *cross-functional* when its members together have all the skills that the work requires. It is *self-managing* when it decides for itself who does what, when and how.
+
+You know the three accountabilities in a Scrum team from Chapter 2 (@fig-04-scrum-team). The product owner orders the product backlog, the Scrum master coaches the team and removes impediments, and the developers create the product. Two details are important in daily work. First, the product owner is *one person* and not a committee, so that competing wishes are decided in one place. Second, the Scrum master does not assign work to the team members, because the team manages itself.
 
 ![A Scrum team with its three accountabilities; eight people as an example.](figures/fig-04-scrum-team.svg){#fig-04-scrum-team width=85%}
 
-You know the three accountabilities from Chapter 2 (@fig-04-scrum-team). Two details matter in daily work: The product owner is *one person* and not a committee, so that competing wishes are decided in one place. And the Scrum master coaches the team, but does not assign its work.
-
-Kodukula and Vinueza [-@kodukula2025, pp. 219-220] still use older terms ("roles", "development team"). This course follows the Scrum Guide of 2020.
+Kodukula and Vinueza [-@kodukula2025, pp. 219-220] still use the older terms "roles" and "development team". This course uses "accountabilities" and "developers", as the Scrum Guide of 2020 does.
 
 ### Events and timeboxes
 
-Each of the five Scrum events has a *timebox*, a fixed maximum duration (@tbl-04-events). When the time is over, the event ends.
+Scrum has five events (@tbl-04-events), and the sprint contains the other four. Each event has a *timebox*, which is a fixed maximum duration. When this time is over, the event ends.
 
 ::: {#tbl-04-events}
 | Event | Purpose | Timebox |
@@ -115,17 +108,15 @@ Each of the five Scrum events has a *timebox*, a fixed maximum duration (@tbl-04
 The five events of Scrum [@schwaber2020]. The maxima for planning, review and retrospective refer to a sprint of one month.
 :::
 
-For shorter sprints the events are usually shorter, too. The length of the sprint is fixed: It is not extended because an item is almost finished. Kodukula and Vinueza [-@kodukula2025, pp. 220-221] recommend starting with two weeks and not going beyond four.
+If a sprint is shorter than one month, the events within it are usually shorter, too. The length of the sprint itself is fixed. It is not extended because an item is almost finished. Kodukula and Vinueza [-@kodukula2025, pp. 220-221] recommend starting with sprints of two weeks and not going beyond four.
 
 ### Artefacts and commitments
 
-Scrum has three artefacts, and since 2020 each of them carries a *commitment* that gives it focus (@fig-04-artefacts).
+Scrum has three artefacts, and since 2020 each of them has a *commitment* that gives it focus (@fig-04-artefacts).
 
 ![The three artefacts (top) and their commitments (bottom).](figures/fig-04-artefacts.svg){#fig-04-artefacts width=85%}
 
-- **Product backlog**: The ordered list of work. Its commitment is the *product goal*, the target the team plans against.
-- **Sprint backlog**: The sprint goal, the selected items and the plan to deliver them. Its commitment is the *sprint goal*.
-- **Increment**: A usable step towards the product goal. Its commitment is the Definition of Done.
+The *product backlog* is the ordered list of the work on the product. Its commitment is the *product goal*, which is the target the team plans against. The *sprint backlog* consists of the sprint goal, the selected items and the plan to deliver them, and its commitment is the *sprint goal*. The *increment* is a usable step towards the product goal. Its commitment is the Definition of Done.
 
 ::: {#def-04-definition-of-done}
 ## Definition of Done
@@ -133,51 +124,51 @@ Scrum has three artefacts, and since 2020 each of them carries a *commitment* th
 The Definition of Done is the formal description of the quality that an increment must meet [@schwaber2020].
 :::
 
-An item that does not meet it returns to the product backlog. It is not released, and it is not even presented at the sprint review. This keeps the stakeholders from taking a nice demo for a finished function. Chapter 8 returns to the Definition of Done.
+An item that does not meet the Definition of Done returns to the product backlog. It is not released, and the team does not present it at the sprint review either. Otherwise the stakeholders might see a good demonstration and believe that the function is finished. Chapter 8 returns to the Definition of Done in connection with quality.
 
 ### Sprint planning
 
-Sprint planning answers three questions in a fixed order (@fig-04-sprint-planning). The result is the sprint backlog.
+In sprint planning, the team answers three questions in a fixed order. The result is the sprint backlog (@fig-04-sprint-planning).
 
 ![Sprint planning narrows the product backlog down to a plan. Left: Who takes the decision [after @schwaber2020].](figures/fig-04-sprint-planning.svg){#fig-04-sprint-planning width=90%}
 
-1. **Why is this sprint valuable?** The product owner proposes how the sprint can add value. The whole team then defines the sprint goal. No change during the sprint may endanger it.
-2. **What can be done?** The developers select items from the product backlog. They base the choice on their past performance and on their capacity. Holidays and other commitments count here [@kodukula2025, pp. 252-253].
-3. **How will it be done?** The developers plan the work, often by breaking items down into work items of one day or less.
+The first question is why the sprint is valuable. The product owner proposes how the sprint can add value, and the whole team then defines the sprint goal. No change during the sprint may endanger this goal.
 
-So the product owner decides the *order*, but the developers decide *how much* they take on.
+The second question is what can be done in the sprint. The developers select items from the product backlog. They base their choice on their past performance and on their capacity, which is lower when there are holidays or other commitments [@kodukula2025, pp. 252-253].
+
+The third question is how the work will be done. The developers plan the work for the selected items, often by breaking them down into work items of one day or less.
+
+Two decisions are separated in this event. The product owner decides the *order* of the items, but the developers decide *how much* they take on.
 
 ::: {#exm-04-sprint-goal}
 ## A sprint goal for the STN app
 
-*Weak*: "Finish the five stories at the top of the list." This is a list, not a goal.
+*Weak*: "Finish the five stories at the top of the list." This sentence does not say what the sprint should achieve.
 
-*Better*: "A visitor who cannot see the map can follow a route to the end." If one story turns out to be too large, the team can look for a smaller way to reach the same goal.
+*Better*: "A visitor who cannot see the map can follow a route to the end." This sentence names a result for the user. If one story turns out to be too large, the team can look for a smaller way to reach the same goal.
 :::
 
 ### Sprint review and retrospective
 
-Two events close the sprint. The *sprint review* inspects the product, the *retrospective* inspects how the team worked (@fig-04-review-retrospective).
+Two events close the sprint. The *sprint review* inspects the product, while the *sprint retrospective* inspects how the team worked (@fig-04-review-retrospective).
 
-![Review and retrospective: The same principle, applied to the product and to the way of working.](figures/fig-04-review-retrospective.svg){#fig-04-review-retrospective width=70%}
+![The sprint review inspects and adapts the product. The retrospective does the same for the way of working.](figures/fig-04-review-retrospective.svg){#fig-04-review-retrospective width=70%}
 
-The review is a working session with the stakeholders, not only a presentation. Everybody discusses the results and the progress towards the product goal, and the product backlog is adjusted.
+The sprint review is a working session with the stakeholders and more than a presentation. Everybody discusses the results and the progress towards the product goal, and the product backlog is adjusted.
 
-The retrospective belongs to the Scrum team. It looks at individuals, interactions, processes, tools and the Definition of Done. The most useful improvements are tackled as soon as possible and may go straight into the next sprint backlog [@schwaber2020; @kodukula2025, pp. 277-278].
+The retrospective is for the Scrum team only. It looks at individuals, interactions, processes, tools and the Definition of Done. The most useful improvements are made as soon as possible and may be added to the next sprint backlog [@schwaber2020; @kodukula2025, pp. 277-278].
 
-### Where is the project manager?
+### The project manager in agile projects
 
-The Scrum Guide does not mention a project manager. The tasks have moved: Decisions about scope to the product owner, the planning of tasks to the developers.
+The Scrum Guide does not mention a project manager. The work of this role is distributed within the Scrum team: The product owner takes the decisions about scope, and the developers plan the tasks. This distribution can meet resistance, because people who traditionally hold power may see the autonomy of the team as a threat. Kodukula and Vinueza describe this as "usually one of the main showstoppers" for Scrum [-@kodukula2025, p. 220].
 
-Not everybody welcomes this. Traditional power holders may see the autonomy of the team as a threat, "usually one of the main showstoppers" for Scrum [@kodukula2025, p. 220].
-
-A project manager remains where budget and governance rules do not allow purely agile work. The project manager then links the team with budget, contracts and steering committee (@fig-04-project-manager). The price of this hybrid set-up is extra documentation and communication at the interfaces [@reiff2022, pp. 55, 57-58].
+Some organisations have budget and governance rules that do not allow purely agile work. They still need a project manager, who links the Scrum team with the budget, the contracts and the steering committee (@fig-04-project-manager). The disadvantage of such a hybrid set-up is that it requires extra documentation and communication at the interfaces [@reiff2022, pp. 55, 57-58].
 
 ![A hybrid set-up: The project manager stands between the Scrum team and the organisation.](figures/fig-04-project-manager.svg){#fig-04-project-manager width=75%}
 
 ## Backlogs and user stories {#sec-04-backlog}
 
-The plan of an agile project is its product backlog.
+The product backlog is the plan of an agile project. This section explains how its items are structured, written, sized and ordered.
 
 ### The product backlog
 
@@ -187,20 +178,15 @@ The plan of an agile project is its product backlog.
 The product backlog is an emergent, ordered list of what is needed to improve the product [@schwaber2020].
 :::
 
-*Ordered* means that there is a first item, a second and a third. Ten items that are all "high priority" are not ordered. *Emergent* means that the list changes with feedback and is never complete.
+*Ordered* means that there is a first item, a second and a third. If ten items all have "high priority", the backlog is not ordered, because nobody can see which of them comes first. *Emergent* means that the list changes with the feedback the team receives and is never complete.
 
-A good backlog is uneven on purpose (@fig-04-backlog). The items at the top are small and clear, because they will be built next. Those at the bottom are coarse, which saves work on things that may still change or disappear. Adding detail, order and size to an item is called *refinement*.
+The items in a good backlog are not all described in the same detail (@fig-04-backlog). Those at the top are small and clear, because the team will build them next. Those at the bottom are described only roughly, which saves work on things that may still change or disappear. When the team adds detail, order and size to an item, this is called *refinement*.
 
-![The product backlog: Fine at the top, coarse at the bottom. Refinement adds detail as an item moves up.](figures/fig-04-backlog.svg){#fig-04-backlog width=85%}
+![The product backlog: Detailed at the top, coarse at the bottom. Refinement adds detail as an item moves up.](figures/fig-04-backlog.svg){#fig-04-backlog width=85%}
 
-The acronym *DEEP* sums this up: Detailed appropriately, estimated, emergent and prioritised [@kodukula2025, p. 229].
+The acronym *DEEP* summarises these properties. A backlog should be detailed appropriately, estimated, emergent and prioritised [@kodukula2025, p. 229].
 
-User stories are the best-known entries, but not the only ones [@kodukula2025, pp. 226-227]:
-
-- **Bug fixes** and **enhancements** of what already exists
-- **Technical debt**: Work needed to repair past shortcuts in the code or the system
-- **Spikes**: Short research tasks that explore a technical question before anything is built
-- **Non-functional requirements**: How well the system must work, for example how fast or how accessible
+The best-known items in a backlog are user stories, which are explained below. A backlog also contains other kinds of work [@kodukula2025, pp. 226-227]. Bug fixes and enhancements concern functions that already exist. *Technical debt* is work that is needed to repair past shortcuts in the code or the system. A *spike* is a short research task in which the team explores a technical question before it builds anything. *Non-functional requirements* describe how well the system must work, for example how fast or how accessible it has to be.
 
 ### From the product goal to tasks
 
@@ -210,11 +196,11 @@ User stories are the best-known entries, but not the only ones [@kodukula2025, p
 An epic is a large body of work, derived from the vision, the objectives and the requirements, that spans several sprints [@kodukula2025, pp. 227-228, 231].
 :::
 
-The product goal is broken down into epics, epics into user stories and stories into tasks (@fig-04-hierarchy). The last step happens only in sprint planning.
+Epics are one level in a hierarchy of work (@fig-04-hierarchy). The team breaks the product goal down into epics, the epics into user stories and the stories into tasks. The last step happens only in sprint planning.
 
 ![From the product goal to tasks, with the STN app as an example. Tasks are shown for one story only.](figures/fig-04-hierarchy.svg){#fig-04-hierarchy}
 
-The levels show where a request belongs. "Accessibility" is an epic, because nobody could finish and test it in one sprint. "Read the steps aloud" is a story.
+The levels help you to decide where a new request belongs. "Accessibility", for example, is an epic, because nobody could finish and test it in one sprint. "Read the steps aloud" is small enough for one sprint and is therefore a user story.
 
 ### User stories and acceptance criteria
 
@@ -224,35 +210,39 @@ The levels show where a request belongs. "Accessibility" is an epic, because nob
 A user story describes a need from the user's perspective: As a *role*, I want a *goal*, so that I get a *benefit*. It is a slice of value that is small enough to be estimated and tested within one sprint [@kodukula2025, pp. 232-234].
 :::
 
+A user story does not say when the work on it is finished. For this reason the team adds acceptance criteria.
+
 ::: {#def-04-acceptance-criteria}
 ## Acceptance criteria
 
 Acceptance criteria state the conditions under which a user story counts as complete. They make the result testable [@kodukula2025, p. 233].
 :::
 
+@fig-04-user-story shows a story from the STN app and one of its criteria. The story ends with the benefit, "so that I can follow the route without the map". This part is easy to leave out, but it tells the developers what the function is for, and they may find a better way to achieve this purpose.
+
 ![A user story of the STN app with one of its acceptance criteria.](figures/fig-04-user-story.svg){#fig-04-user-story}
 
-The last part of the story in @fig-04-user-story, "so that I can follow the route without the map", is easy to leave out. But it tells the developers what the function is *for*, and they may find a better way to get there. The criterion can be checked with yes or no by somebody who did not build the function. "The steps are easy to understand" cannot.
+The criterion in the figure says that the screen reader reads all five steps of a route in order. Somebody who did not build the function can check this with yes or no, which would not be possible for "The steps are easy to understand".
 
-How do you recognise a good story? The acronym *INVEST* gives six tests: A story is independent of other stories, negotiable in its details, valuable, estimable, small and testable [@kodukula2025, p. 233].
+You can use the acronym *INVEST* to check whether a story is well written. A good story is independent of other stories, negotiable in its details, valuable, estimable, small and testable [@kodukula2025, p. 233].
 
 ::: {#exm-04-story-repair}
 ## Repairing a story
 
-*First version*: "As a user, I want a database for places." No user wants a database. The role is empty, the benefit is missing, and the solution is already fixed.
+*First version*: "As a user, I want a database for places." This story has three problems. The role "user" does not say who needs the function, the benefit is missing, and the story prescribes a technical solution, although no user wants a database.
 
 *Second version*: "As a visitor with a wheelchair, I want to see only step-free routes, so that I do not end up in front of a staircase."
 
 *Acceptance criteria*: (1) With the filter "step-free" on, no suggested route contains stairs. (2) If no step-free route exists, the app says so. (3) The filter can be switched on with the keyboard alone.
 :::
 
-*Acceptance criteria* belong to one story and say what this story must do. The *Definition of Done* applies to every increment and says which quality all work must have. A story is finished when it meets both.
+Acceptance criteria and the Definition of Done have different purposes. Acceptance criteria belong to one story and say what this story must do. The Definition of Done applies to every increment and says which quality all work must have. A story is finished only when it meets both.
 
-A list does not show whether the stories add up to something useful. In *story mapping*, the team arranges them along the steps a user takes through the product. Gaps and redundant stories become visible [@kodukula2025, pp. 233-234].
+A list of stories does not show whether the stories together form a useful product. To check this, the team can use *story mapping*. It arranges the stories along the steps that a user takes through the product, so that gaps and redundant stories become visible [@kodukula2025, pp. 233-234].
 
 ### Story points and velocity
 
-How much fits into a sprint? Story points do not ask "how many hours does this take?", but "how big is this compared with that?".
+To decide how many stories fit into a sprint, the team has to know how large they are. Story points express this size.
 
 ::: {#def-04-story-points}
 ## Story points and velocity
@@ -260,9 +250,9 @@ How much fits into a sprint? Story points do not ask "how many hours does this t
 Story points are a relative measure of the effort, complexity and uncertainty of a backlog item. Velocity is the number of story points a team completes per sprint [@kodukula2025, pp. 258, 274].
 :::
 
-Teams often use the Fibonacci numbers 1, 2, 3, 5, 8, 13. A 5 is not five hours. It only says that the item is larger than a 3.
+The measure is relative because the team compares the items with each other and does not estimate hours. Teams often use the Fibonacci numbers 1, 2, 3, 5, 8 and 13. An item with 5 points does not take five hours. It is only larger than an item with 3 points.
 
-Velocity turns these sizes into a forecast. The team takes the average over its recent sprints and divides:
+With the velocity, the team can forecast how many sprints it needs for the work in the backlog. It calculates its average velocity over the recent sprints and divides the story points in the backlog by this average:
 
 $$\text{sprints needed} = \frac{\text{story points in the backlog}}{\text{average velocity}}$$
 
@@ -273,48 +263,50 @@ $$\text{sprints needed} = \frac{\text{story points in the backlog}}{\text{averag
 
 The team has completed 18, 23, 20, 25 and 22 points in its last five sprints (@fig-04-velocity). The average is 108 / 5 = 21.6 points. The backlog still holds 78 points.
 
-*Forecast*: 78 / 21.6 = 3.6, so about four sprints.
+*Forecast*: 78 / 21.6 = 3.6, so the team needs about four sprints.
 
-*Range*: At the speed of the best sprint the backlog needs 78 / 25 = 3.1 sprints, at that of the weakest 78 / 18 = 4.3. An honest answer is therefore "four sprints, perhaps five".
+*Range*: At the velocity of its best sprint, the team would need 78 / 25 = 3.1 sprints. At that of its weakest sprint, it would need 78 / 18 = 4.3 sprints. The team should therefore answer "four sprints, perhaps five" and not give a single number.
 :::
 
-Three warnings:
+Story points and velocity have three limitations. First, each team sizes its items on its own scale, so the points of two teams cannot simply be added or compared. In a study with 20 interviews, however, 4 of 11 large-scale agile organisations did add up the velocities of their teams [@philipp2022, p. 12].
 
-**Points belong to one team.** Each team sizes on its own scale. It follows that the points of two teams cannot simply be added or compared. Yet in a study with 20 interviews, 4 of 11 large-scale agile organisations added up the velocities of their teams [@philipp2022, p. 12].
+Second, the points of an item may change. @pasuksmit2022 studied seven open-source projects with 19,349 work items. About 10 % of the items received a different number of points *after* they had been assigned to a sprint. The authors therefore advise teams to check the scope and the points again at sprint planning (pp. 24, 41).
 
-**Points change.** In seven open-source projects with 19,349 work items, about 10 % of the items received a different number of points *after* they had been assigned to a sprint. The authors advise checking scope and points once more at sprint planning [@pasuksmit2022, pp. 24, 41].
-
-**Velocity is a tool for planning, not a target.** It is volatile in the first sprints [@kodukula2025, p. 274]. And if a team is praised for more points, the easiest way to get them is to give every story a higher number.
+Third, velocity is a tool for planning and should not be used as a target. If a team is praised for completing more points, the easiest way to get them is to give every story a higher number. Even for planning, velocity has to be used with care at the beginning, because it is volatile in the first sprints [@kodukula2025, p. 274].
 
 ### Ordering the backlog
 
-What does a user receive if the money runs out after three sprints? Whatever stood at the top of the backlog. *MoSCoW* (Chapter 3) sorts the items by urgency and impact into must have, should have, could have and won't have [@kodukula2025, pp. 229-230]. @fig-04-moscow applies it to the STN app.
+The order of the backlog is important because the money may run out before everything is built. The users then receive only the items that were at the top. *MoSCoW*, which you know from Chapter 3, is a method for finding this order. It sorts the items by urgency and impact into must have, should have, could have and won't have [@kodukula2025, pp. 229-230]. @fig-04-moscow applies it to the STN app.
 
 ![An illustrative backlog of the STN app with 18 stories and 87 story points, sorted by MoSCoW. The dashed line marks what three sprints can deliver at the average velocity.](figures/fig-04-moscow.svg){#fig-04-moscow width=90%}
 
-Three sprints at 21.6 points give a budget of 64.8 points. The must-haves (38 points) and the should-haves (24 points) need 62, so they fit. That leaves 2.8 points, enough for a very small could-have at best. If the group had put everything into "must have", the line would still be at 64.8 points, but nobody would know which stories lie behind it.
+In this example the budget pays for three sprints, in which the team can complete 64.8 points at its average velocity of 21.6. The must-haves (38 points) and the should-haves (24 points) need 62 points together, so they fit. The remaining 2.8 points are enough for a very small could-have at best. The 9 points of the won't-haves are not planned at all, which is why the forecast above used 78 points and not 87.
 
-The criteria for the order are business value, urgency, impact and dependencies. The product owner decides; the developers advise on dependencies and effort.
+If the group had put every story into "must have", the team could still complete only 64.8 points, but the backlog would no longer show which stories can be left out.
+
+The criteria for the order are business value, urgency, impact and dependencies. The developers advise the product owner on dependencies and effort, but the product owner makes the decision.
 
 ### In the tool: Backlog and sprint in Jira
 
-Jira is Atlassian's work management tool. Its backlog view shows the ordered list and the planned sprints on one page (@fig-04-jira-backlog).
+Jira is Atlassian's work management tool. Its backlog view shows the ordered list of items and the planned sprints on one page (@fig-04-jira-backlog).
 
 ![From the backlog to the active sprint in Jira; own schematic [after @atlassian-nd-a; @atlassian-nd-e; @atlassian-nd-f].](figures/fig-04-jira-backlog.svg){#fig-04-jira-backlog}
 
-1. **Rank**: Drag the work items up or down.
-2. **Estimate**: Enter the story points directly in the backlog.
-3. **Plan**: Create a sprint and drag items into it [@atlassian-nd-f].
-4. **Start**: Enter a name, the dates and a sprint goal. Jira treats the goal as optional; Scrum does not.
-5. **End**: Unfinished items move to a new sprint or back to the backlog [@atlassian-nd-e].
+You plan and run a sprint in five steps:
 
-Items that you add or remove after the start count as *scope change* and appear in the reports.
+1. Drag the work items up or down until they are in the right order.
+2. Enter the story points of the items directly in the backlog.
+3. Create a sprint and drag items into it [@atlassian-nd-f].
+4. Start the sprint and enter a name, the dates and a sprint goal. Jira treats the goal as optional, but Scrum requires it.
+5. At the end of the sprint, move unfinished items to a new sprint or back to the backlog [@atlassian-nd-e].
+
+If you add or remove items after the start of the sprint, Jira counts this as *scope change* and shows it in the reports.
 
 ## Lean and Kanban {#sec-04-lean-and-kanban}
 
-Sprints suit work that can be planned ahead. But what about a team that keeps a system running, where the next request may arrive in ten minutes? Lean and Kanban ask how work flows through the team.
+Sprints are suitable for work that can be planned ahead. A team that keeps a system running is in a different situation, because the next request may arrive in ten minutes. Lean and Kanban are helpful for such a team, because they look at how work flows through it.
 
-### Waiting is waste
+### Waste and lead time
 
 ::: {#def-04-lean}
 ## Lean
@@ -322,18 +314,18 @@ Sprints suit work that can be planned ahead. But what about a team that keeps a 
 Lean is a way of thinking from the Toyota Production System that aims at customer value without waste, in Japanese *muda*. Its principles are continuous improvement, flow, innovation and respect for people [@kodukula2025, pp. 216-217].
 :::
 
-*Waste* is everything that adds no value for the customer. In an IT project, think of waiting for an approval, of hand-overs between teams, or of features that nobody uses.
+*Waste* is everything that adds no value for the customer. Examples from IT projects are waiting for an approval, hand-overs between teams and features that nobody uses.
 
-@fig-04-lead-time makes the waiting visible for one feature request. Its *lead time*, the time from request to delivery, is 15 days. Only 4 of them are work.
+Waiting becomes visible when you look at the *lead time*, which is the time from the request to the delivery. @fig-04-lead-time shows the lead time of one feature request. It is 15 days, but the team works on the request on only 4 of them. On the other 11 days, the request waits for an approval, for the test or for the release.
 
 ![The lead time of one feature request; invented values. Red: Work. Grey: Waiting.](figures/fig-04-lead-time.svg){#fig-04-lead-time}
 
 ::: {#exm-04-lead-time}
 ## Where to save time
 
-Suppose a new tool, generative AI for example, doubles the speed of development. Three days become one and a half, and the feature arrives after 13.5 days instead of 15.
+Suppose that a new tool, for example generative AI, doubles the speed of development. The development in @fig-04-lead-time then takes one and a half days instead of three, and the feature is delivered after 13.5 days instead of 15.
 
-Suppose instead that the approval takes one day and not five. The feature arrives after 11 days, although nobody works any faster.
+Now suppose that the team has no new tool, but the approval takes one day instead of five. The feature is delivered after 11 days, although nobody works any faster. In this example, a shorter waiting time saves more than faster development.
 :::
 
 ### The Kanban method
@@ -344,23 +336,25 @@ Suppose instead that the approval takes one day and not five. The feature arrive
 The Kanban method manages knowledge work by visualising the workflow and limiting work in progress (WIP). New work is pulled into a column only when capacity is free [@kodukula2025, p. 217].
 :::
 
-*Kanban* is Japanese for a visual board or sign. David J. Anderson adapted the idea to knowledge work in the early 2000s [@kodukula2025, p. 217]. Every item is a card, and every step of the workflow is a column (@fig-04-kanban).
+The Japanese word *Kanban* means a visual board or sign. David J. Anderson adapted the idea from manufacturing to knowledge work in the early 2000s [@kodukula2025, p. 217]. On a Kanban board, every item is a card and every step of the workflow is a column (@fig-04-kanban).
 
 ![A Kanban board with limits on work in progress. "Doing" and "test" are full.](figures/fig-04-kanban.svg){#fig-04-kanban width=85%}
 
-The limits matter most. A developer in @fig-04-kanban finishes a card in "doing" and would like to move it to "test". The column has a limit of two, and it is full. So the card stays where it is, and because "doing" is full as well, the developer cannot start anything new. The sensible move is to help with testing until a card leaves the column.
+A *WIP limit* says how many cards a column may contain. In @fig-04-kanban, "doing" has a limit of three and "test" a limit of two, and both columns are full. A developer who finishes a card in "doing" cannot move it to "test", so the card has to stay where it is. The developer cannot start a new card either, because the finished card still counts towards the limit of "doing". The developer should therefore help with testing until a card leaves the column "test".
 
-That is the point of *pull*. Without the limit, the developer would start a fourth card, then a fifth, and the pile in front of the test would grow. With it, the bottleneck is visible at once.
+This way of working is called *pull*, because a column takes in new work only when it has free capacity. Without the limits, the developer would start a fourth card and then a fifth, and more and more cards would wait for the test. With the limits, the team sees at once that testing is the bottleneck, the step that holds up the work.
 
 ### In the tool: Limits in Jira
 
-In Jira, each column of a board stands for one or more statuses of the workflow. *Column constraints* set a minimum and a maximum number of work items per column (@fig-04-jira-wip).
+Each column of a Jira board stands for one or more statuses of the workflow. *Column constraints* define a minimum and a maximum number of work items for a column (@fig-04-jira-wip).
 
 ![Column constraints on a Kanban board in Jira; own schematic [after @atlassian-nd-a]. Red header: Above the maximum. Dashed header: Below the minimum (yellow in Jira).](figures/fig-04-jira-wip.svg){#fig-04-jira-wip}
 
-The header of a column turns red when the maximum is exceeded, and yellow when the minimum is not met. Only items in the right-most column count as complete [@atlassian-nd-a]. The documentation describes a warning, not a lock: The pull rule stays an agreement within the team.
+The header of a column turns red when the maximum is exceeded and yellow when the minimum is not met. Only items in the right-most column count as complete [@atlassian-nd-a]. The documentation describes the colours as a warning and does not say that Jira blocks a card from entering a full column. The team therefore has to agree to follow the pull rule.
 
-### Scrum or Kanban?
+### Choosing between Scrum and Kanban
+
+Scrum introduces a defined framework, while Kanban starts with the existing process and evolves it (@tbl-04-scrum-kanban).
 
 ::: {#tbl-04-scrum-kanban}
 | Aspect | Scrum | Kanban |
@@ -374,111 +368,107 @@ The header of a column turns red when the maximum is exceeded, and yellow when t
 Scrum and Kanban compared [@schwaber2020; @kodukula2025, p. 217].
 :::
 
-Scrum introduces a defined framework, while Kanban starts with the existing process and evolves it. The choice depends on the work (@tbl-04-scrum-kanban): If you can plan ahead, sprints give you a rhythm. If work arrives continuously, choose flow. You can also combine the two and set limits on a sprint board.
+The choice depends on the work. If you can plan ahead, Scrum is suitable, because the sprints give the team a regular rhythm. If work arrives continuously, Kanban is the better choice. The two can also be combined. A Scrum team can, for example, set WIP limits on its sprint board.
 
 ## Agile with several teams {#sec-04-scaling}
 
-### When one team is not enough
+### Coordination between teams
 
-When several teams build one product, coordination *between* the teams becomes a main challenge (@fig-04-scaling). Who changes the shared database, and who integrates the parts?
+When several teams build one product, coordination *between* the teams becomes a main challenge (@fig-04-scaling). The teams have to agree, for example, who changes the shared database and who integrates the parts of the product.
 
 ![Several teams on one product need joint planning, integration and a shared architecture.](figures/fig-04-scaling.svg){#fig-04-scaling width=80%}
 
-Two frameworks add joint planning and integration:
+Two frameworks add joint planning and integration. The *Scaled Agile Framework (SAFe)* groups the teams into *agile release trains*. An agile release train is a long-lived team of agile teams, generally with 50 to 125 people, and all its teams plan together in each planning interval [@scaledagile-nd]. *Large-Scale Scrum (LeSS)* is Scrum applied to several teams that work together on one product. These teams share one product owner and one product backlog [@larman2017, pp. 6, 25].
 
-- The **Scaled Agile Framework (SAFe)** groups the teams. An *agile release train* is a long-lived team of agile teams, generally 50 to 125 people, that plans together in each planning interval [@scaledagile-nd].
-- **Large-Scale Scrum (LeSS)** is Scrum applied to several teams that work together on one product, with one product owner and one product backlog [@larman2017, pp. 6, 25].
+### Evidence from large projects
 
-### Does agile work in large projects?
+Commercial agile methods were long seen as suited mainly to small teams in one place [view reported by @conboy2009, p. 331]. Two Norwegian studies have looked at larger projects.
 
-Commercial agile methods were long seen as suited mainly to small teams in one place [view reported by @conboy2009, p. 331]. Two Norwegian studies look at larger projects.
+The first is a survey by Jørgensen, published in 2019, that covers 196 Norwegian IT projects. The projects with agile methods did better than the others, and this was also the case in the larger size categories [as summarised in @dingsoyr2019]. However, this is only an association and does not prove that the agile method *caused* the better result. The summary on which we rely does not say how success was measured.
 
-**A survey.** A study by Jørgensen, published in 2019, covers 196 Norwegian IT projects. Projects with agile methods did better than the others, also in the larger size categories [as summarised in @dingsoyr2019]. This is an association and no proof that the method *caused* the better result. The summary does not say how success was measured.
+The second is a case study of Perform, one of the largest software development programmes in Norway [@dingsoyr2018]. The programme ran for four years and had 12 co-located teams with 175 people. It adapted agile methods and complemented them with traditional practices. The researchers held group interviews with 24 participants. The practitioners described the programme as particularly successful and as completed on time and within budget. Three areas remained difficult, namely customer involvement, software architecture and the coordination between the teams.
 
-**A case.** Perform was one of the largest software development programmes in Norway: 12 co-located teams, 175 people, four years. It adapted agile methods and complemented them with traditional practices. The study rests on group interviews with 24 participants. Practitioners described the programme as particularly successful, completed on time and within budget. Three areas remained difficult: Customer involvement, software architecture and coordination between the teams [@dingsoyr2018].
-
-Both speak against the rule "agile is only for small projects". But the case describes a mixture, like the hybrids of Chapter 3.
+Both studies speak against the view that agile methods are only suitable for small projects. Perform, however, combined agile and traditional practices, like the hybrid approaches in Chapter 3, and is therefore not an example of purely agile work.
 
 ## Generative AI in agile work {#sec-04-generative-ai}
 
 ### Drafting the backlog
 
-Backlog items are text, and text is what large language models (LLMs) produce. An LLM can turn feedback, interviews and lists of requirements into epics, user stories and acceptance criteria, and it can propose an order (@fig-04-ai-backlog).
+Large language models (LLMs) produce text, and the items in a backlog consist of text. An LLM can therefore turn feedback, interviews and lists of requirements into drafts of epics, user stories and acceptance criteria. It can also propose an order for them (@fig-04-ai-backlog).
 
-![From raw input to backlog items: The model drafts, people review.](figures/fig-04-ai-backlog.svg){#fig-04-ai-backlog width=90%}
+![From raw input to backlog items: The model writes a draft, and people review it.](figures/fig-04-ai-backlog.svg){#fig-04-ai-backlog width=90%}
 
-The review is the step that counts. In an example of Kodukula and Vinueza [-@kodukula2025, pp. 231-232], a deliberately simple prompt for at most five epics returned incomplete epics. The authors recommend follow-up prompts with more context and a review together with the stakeholders.
+People have to review these drafts, because they can be incomplete. In an example by Kodukula and Vinueza [-@kodukula2025, pp. 231-232], a deliberately simple prompt asked for at most five epics, and the epics in the answer were incomplete. The authors recommend follow-up prompts with more context and a review together with the stakeholders.
 
-Can the model at least check stories that people have written? @ronanki2024 let ChatGPT rate 11 user stories against quality criteria. It agreed with human raters in about 75 % of the cases. But when the same question was asked three times, only 61 % of the ratings were identical in all three runs [-@ronanki2024, pp. 177-178]. Eleven stories and a model of March 2023 allow no general verdict, but one rule is worth keeping: Do not take a single answer for a measurement.
+An LLM can also be asked to check stories that people have written. @ronanki2024 let ChatGPT rate 11 user stories against quality criteria. The ratings agreed with those of human raters in about 75 % of the cases. However, when the same question was asked three times, only 61 % of the ratings were identical in all three runs [-@ronanki2024, pp. 177-178]. The study covers only eleven stories and a model of March 2023, so it does not allow a general verdict. It does show, however, that you should not rely on a single answer when you let a model rate your stories.
 
 ### Supporting the events
 
-AI can support every event of a sprint (@fig-04-ai-sprint). At planning, it can break stories into tasks and draft a sprint goal. For the review, it can summarise completed work and deviations from the plan. For the retrospective, it can group feedback into themes and suggest improvement actions [@kodukula2025, pp. 247-254, 272-273, 279].
+AI can support every event of a sprint (@fig-04-ai-sprint). At sprint planning, it can break stories down into tasks and draft a sprint goal. During the sprint and for the review, it can summarise the completed work and the deviations from the plan. For the retrospective, it can group the feedback into themes and suggest improvement actions [@kodukula2025, pp. 247-254, 272-273, 279].
 
 ![Possible uses of AI in a two-week sprint of ten working days.](figures/fig-04-ai-sprint.svg){#fig-04-ai-sprint}
 
-A summary is only as good as the data in the tool: If nobody has moved the cards, it shows no progress.
+The quality of these summaries depends on the data in the tool. If nobody has moved the cards on the board, for example, a summary shows no progress.
 
-A literature review of 48 studies finds generative AI mainly in the refinement of the backlog and in user stories, and other kinds of AI in planning, monitoring and cost estimation [@canlas2026, pp. 10-12]. The review collects reported uses and does not measure whether they helped.
+According to a literature review of 48 studies, generative AI is mainly used for refining the backlog and for user stories, while other kinds of AI are used in planning, monitoring and cost estimation [@canlas2026, pp. 10-12]. The review collects reported uses and does not measure whether they helped.
 
-### What happens to the team?
+### Cooperation in the team
 
-The study at SpareBank 1 Utvikling, a Norwegian fintech known from Chapter 3, also shows how developers cooperate when the tools are there. Generative AI was used in 46 of 49 observed programming sessions (@fig-04-ai-sessions).
+Generative AI may also influence how developers work together. In the study at SpareBank 1 Utvikling, the Norwegian fintech company you know from Chapter 3, the researchers observed 49 programming sessions. Generative AI was used in 46 of them (@fig-04-ai-sessions).
 
 ![Observed programming sessions in two agile teams, n = 49 [@stray2025, pp. 7381, 7383].](figures/fig-04-ai-sessions.svg){#fig-04-ai-sessions}
 
-When two developers worked together, they asked their partner first and ChatGPT last. They paid less attention to GitHub Copilot, and the *driver*, the person at the keyboard, decided whether to accept a suggestion [@stray2025, pp. 7384-7385].
+When two developers worked as a pair, they asked their partner first and ChatGPT last. They also paid less attention to GitHub Copilot, a tool that suggests code. The *driver*, who is the person at the keyboard, decided whether to accept a suggestion [@stray2025, pp. 7384-7385].
 
-In a survey at the Norwegian Labour and Welfare Administration (NAV), developers who used GitHub Copilot reported that they depended less on their colleagues than those who did not use it (67 users, 47 to 48 non-users). Is that good news? It could also mean that less knowledge is shared. The authors did not measure this, but they advise Scrum masters to balance tool use and collaboration [@wivestad2025, pp. 125-128]. The two groups were not formed at random and may have differed from the start.
+A survey at the Norwegian Labour and Welfare Administration (NAV) compared 67 developers who used GitHub Copilot with 47 to 48 who did not. The users reported that they depended less on their colleagues than the non-users did. This may be an advantage, but it could also mean that less knowledge is shared. The authors did not measure this, but they advise Scrum masters to balance the use of tools and collaboration [@wivestad2025, pp. 125-128]. The two groups were not formed at random, so they may have differed from the start.
 
 ### Vibe coding in a sprint
 
-In your course project, a sprint turns user stories into prompts and prompts into code (@fig-04-vibe-sprint).
+If your group builds its product with vibe coding, you turn the user stories of a sprint into prompts, and the model turns the prompts into code (@fig-04-vibe-sprint). The acceptance criteria are part of the prompt and tell the model what to build. Afterwards you test the generated code against the same criteria. If the test fails, you refine the prompt and generate the code again.
 
-![One story on its way through vibe coding. The test against the criteria decides, not the look of the code.](figures/fig-04-vibe-sprint.svg){#fig-04-vibe-sprint width=75%}
+![One user story in vibe coding. The code is accepted only when it passes the test against the criteria.](figures/fig-04-vibe-sprint.svg){#fig-04-vibe-sprint width=75%}
 
-The acceptance criteria are part of the prompt. They tell the model what to build, and they tell you afterwards whether it did.
+Three rules apply to this work in the course project:
 
-- **Check** every criterion, accessibility included, and then the Definition of Done. Generated code can be plausible and wrong [@kodukula2025, p. 42]. At SpareBank 1 Utvikling, less experienced developers sometimes accepted code that did not even compile [@stray2025, p. 7385].
-- **Log** each round. The prompt and decision log records the tool, the prompt, the result and your decision.
-- **Protect** personal data. It does not belong in a prompt.
+- Check every acceptance criterion, including those for accessibility, and then the Definition of Done. Generated code can be plausible and still be wrong [@kodukula2025, p. 42]. At SpareBank 1 Utvikling, less experienced developers sometimes accepted code that did not even compile [@stray2025, p. 7385].
+- Record each round in the prompt and decision log, with the tool, the prompt, the result and your decision.
+- Do not enter personal data into a prompt.
 
-If a test keeps failing, look at the story: Perhaps it is too large, or a criterion is unclear.
+If a test keeps failing, the reason may be the story and not the prompt. Check whether the story is too large or whether one of the criteria is unclear.
 
 ## In practice: Product teams at NAV {#sec-04-in-practice}
 
-The Norwegian Labour and Welfare Administration (NAV) administers a third of the national budget. Its earlier IT solutions came from large waterfall projects, funded over the state budget and built mostly by suppliers. In 2017, NAV decided to develop most of its IT itself and to work in an agile way [@bernhardt2022, pp. 124, 128; @mohagheghi2020, p. 246]. *Product teams* replace projects: Permanent, cross-functional teams that own a product and do not end with a release.
+The Norwegian Labour and Welfare Administration (NAV) administers a third of the national budget. Its earlier IT solutions came from large waterfall projects, which were funded over the state budget and built mostly by suppliers. In 2017, NAV decided to develop most of its IT itself and to work in an agile way [@bernhardt2022, pp. 124, 128; @mohagheghi2020, p. 246]. Since then, *product teams* have replaced projects. A product team is a permanent, cross-functional team that owns a product and does not end with a release.
 
 ![NAV in figures. Bars are scaled per panel. Teams: Delivery teams in NAV IT (2019); all teams in NAV's team directory (2020 and 2021), among them 58 product teams in December 2020. Data: NAV records, ten interviews [@bernhardt2022] and four interviews on one team [@mohagheghi2020].](figures/fig-04-nav.svg){#fig-04-nav}
 
-**The organisation.** Teams are grouped into product areas such as Health and Work (2019) and Employer and Pension (2020). Between 2016 and 2020, the number of in-house developers rose from 64 to 298. In 2016 NAV deployed new versions fewer than 50 times a week, in 2020 between 750 and 1,000 times [@bernhardt2022, pp. 122-127].
+The teams were grouped into product areas such as Health and Work (2019) and Employer and Pension (2020). Between 2016 and 2020, the number of in-house developers rose from 64 to 298 (@fig-04-nav). NAV also deployed new versions of its software much more often, namely fewer than 50 times a week in 2016 and between 750 and 1,000 times a week in 2020 [@bernhardt2022, pp. 122-127].
 
-**One team up close.** @mohagheghi2020 [pp. 247-250] studied a single team that builds user interfaces on NAV's website. Before the change, an IT office stood between the business side and the supplier, and changes arrived in a few large deliveries a year. The team switched to Kanban in September 2017, "almost overnight". It took over full responsibility for development by June 2018. From January 2020 it had its own yearly budget. In its experience, seven to nine people are the right size.
+A second study describes how the change took place in a single team that builds user interfaces for NAV's website [@mohagheghi2020, pp. 247-250]. Before the change, an IT office stood between the business side and the supplier, and changes were delivered in a few large deliveries a year. In September 2017 the team switched to Kanban "almost overnight". By June 2018 it had taken over full responsibility for the development, and from January 2020 it had its own yearly budget. In the team's experience, seven to nine people are the right size.
 
-**What got better.** The people interviewed reported higher satisfaction, no hand-overs and less technical debt, and that an internal employee costs less than half as much as an external one. These are reports, not measurements.
+The people interviewed for this study reported higher satisfaction, no hand-overs and less technical debt. They also said that an internal employee costs less than half as much as an external one. These benefits were reported and not measured. Some difficulties remained: It was hard to recruit developers, skilled product owners had to be developed, and the teams still depended on each other [@mohagheghi2020, p. 250].
 
-**What stayed difficult.** Developers were hard to recruit, skilled product owners had to be developed, and the teams still depended on each other [@mohagheghi2020, p. 250].
+You should interpret these figures with care, for three reasons. First, the bars for the teams in @fig-04-nav count only the delivery teams in 2019 but all teams in the later years, so they cannot be compared directly. Second, the study of the single team rests on four interviews. Third, two of its authors were employed at NAV [@mohagheghi2020, p. 251], and so was the author of the other study. @bernhardt2022 [p. 130] also sees the change as part of a larger digitalisation and not as a completed transformation.
 
-Read the figures with care. The bars for teams in @fig-04-nav count different things in 2019 and later. The close-up rests on one team and four interviews. Two of its authors were employed at NAV [@mohagheghi2020, p. 251], and so was the author of the other study. @bernhardt2022 [p. 130] sees the change as part of a larger digitalisation and not as a completed transformation.
-
-What can other organisations take from this? Our own reading is that the Kanban board was the smallest part. The team introduced it "almost overnight". In-house developers, full responsibility and a yearly budget took until January 2020, more than two years.
+In our own reading, the Kanban board was the smallest part of the change, because the team could introduce it almost at once. It took until January 2020, more than two years longer, before the team also had in-house developers, full responsibility and its own yearly budget. Other organisations should therefore not expect the same results from a Kanban board alone.
 
 ## What to remember {#sec-04-what-to-remember}
 
-- The principles of the manifesto concern delivery, collaboration, quality and reflection. Scrum rests on transparency, inspection and adaptation.
-- In Scrum, the product owner decides the order, and the developers decide how much they take on. Each artefact has a commitment.
-- The product backlog is an ordered list that is never complete: Fine at the top, coarse at the bottom.
-- Acceptance criteria make a user story testable; the Definition of Done applies to every increment.
-- The average velocity turns a sized backlog into a forecast. Give a range, and do not compare the points of two teams.
-- Lean removes waste, above all waiting. Kanban visualises the workflow and limits work in progress.
-- Several teams need joint planning and integration. Generative AI drafts; the team checks and decides.
+- The principles of the Agile Manifesto concern delivery, collaboration, quality and reflection. Scrum is based on transparency, inspection and adaptation.
+- In Scrum, the product owner decides the order of the work, and the developers decide how much they take on in a sprint. Each artefact has a commitment.
+- The product backlog is an ordered list that is never complete. Its items are detailed at the top and coarse at the bottom.
+- Acceptance criteria make a single user story testable, whereas the Definition of Done applies to every increment.
+- The average velocity and the size of the backlog give a forecast of the sprints needed. The forecast should include a range, and the points of two teams should not be compared.
+- Lean aims to remove waste, for example waiting. Kanban visualises the workflow and limits the work in progress.
+- Several teams that build one product need joint planning and integration.
+- Generative AI can draft backlog items and code, but the team has to check them and make the decisions.
 
 ## Self-check {#sec-04-self-check .unnumbered}
 
 Try these before the next lecture. All of them can be answered from this chapter.
 
 ::: {#exr-04-who-orders}
-## Two wishes, one place
+## Who decides the order
 
 Marketing wants a new map, the tourist offices want opening hours. Both want their function first. Who decides the order in Scrum?
 
@@ -517,7 +507,7 @@ d. Move the card straight to "done"
 :::
 
 ::: {#exr-04-two-velocities}
-## Thirty against twenty
+## Comparing the velocity of two teams
 
 Team A completes 30 story points per sprint, team B completes 20. What follows from this?
 
@@ -530,7 +520,7 @@ d. Team B should estimate more generously
 :::
 
 ::: {#exr-04-criteria-or-dod}
-## Two kinds of finished
+## Acceptance criteria and the Definition of Done
 
 Explain the difference between acceptance criteria and the Definition of Done. Give one example of each for the STN app.
 
@@ -554,7 +544,7 @@ A group has written: "As a user, I want a good search." Name two problems of thi
 :::
 
 ::: {#exr-04-nav-claim}
-## The power of Kanban
+## A claim about Kanban
 
 A consultant writes: "NAV introduced Kanban. As a result, it went from 45 to 173 teams and from fewer than 50 to as many as 1,000 deployments a week. This proves that Kanban makes organisations more productive." Use the case to name three problems with this statement.
 
@@ -565,13 +555,14 @@ A consultant writes: "NAV introduced Kanban. As a result, it went from 45 to 173
 
 ## Related milestone {#sec-04-related-milestone .unnumbered}
 
-**Milestone 4: Product backlog.** Turn your problem, your business case and your prototype into a product backlog. It is the plan for building your product from v0.1 onwards.
+**Milestone 4: Product backlog.** Turn your problem, your business case and your prototype into a product backlog. The backlog is the plan for building your product, starting from prototype v0.1. It has to contain:
 
-- **Product backlog**: Ordered user stories for your product, detailed for sprint 1 and coarser for later sprints
-- **Acceptance criteria**: For the stories of sprint 1, including criteria for accessibility
-- **Recommended**: A product goal in one sentence, 12 to 20 stories, MoSCoW categories with a justification for the top five stories, and a sprint goal for sprint 1
+- the ordered user stories for your product, described in detail for sprint 1 and more coarsely for later sprints
+- acceptance criteria for the stories of sprint 1, including criteria for accessibility
 
-Generative AI may draft stories. The group reviews them and records this in the prompt and decision log. Upload the backlog to Canvas by the deadline set there. It becomes part of section 4 (project plan) of the project proposal.
+We also recommend that you write the product goal in one sentence, collect 12 to 20 stories and sort them into the MoSCoW categories. Justify the category of the top five stories, and formulate a sprint goal for sprint 1.
+
+Generative AI may draft stories. If you use it, the group has to review the drafts and record this in the prompt and decision log. Upload the backlog to Canvas by the deadline set there. It becomes part of section 4 (project plan) of the project proposal.
 
 ## Glossary terms introduced {#sec-04-glossary .unnumbered}
 

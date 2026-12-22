@@ -21,7 +21,7 @@ questions:
     type: mcq
     section: sec-07-earned-value
     difficulty: applied
-    text: "At the status date a project has a planned value of 120, an earned value of 100 and an actual cost of 80. How does it stand?"
+    text: "At the status date a project has a planned value of 120, an earned value of 100 and an actual cost of 80. What is its status?"
     options:
       - "Over budget and behind schedule"
       - "Over budget and ahead of schedule"

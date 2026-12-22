@@ -7,33 +7,33 @@
 
 After this chapter you can:
 
-- **explain** why a new information system needs change management besides project management
+- **explain** why the introduction of a new information system needs change management in addition to project management
 - **apply** a force-field analysis and Kotter's eight steps to a planned change
-- **diagnose** with ADKAR and the acceptance models why people do not use a system
-- **write** a change plan with groups, actions, messages, training and an introduction strategy
+- **diagnose** why people do not use a system, with the ADKAR model and the acceptance models
+- **write** a change plan with the groups affected, actions, messages, training and an introduction strategy
 - **close** a project with acceptance, hand-over, a closing report and lessons learned without blame
 - **judge** separately whether a project was managed well and whether its product succeeded
 :::
 
-Chapter 9 looked at the people around the project and in the team. This chapter follows the product out of the project and into use.
+Chapter 9 dealt with the people around the project and in the team. This chapter deals with the people who have to work with the result, and with the end of the project.
 
-Imagine that your app is finished. The tests pass, the budget was kept, and nobody uses it, because nobody told the staff why the old way should end. Was the project a success?
+Imagine that your app is finished. It passes all tests, and the project has stayed within its budget. Nevertheless nobody uses the app, because the staff were never told why they should give up their old way of working. The project has kept to its plan, but it has not achieved its purpose.
 
-How do organisations change, and what makes people adopt a new system? And how does a project end so that something remains of it?
+To avoid this result, a project also has to prepare the people affected. The first half of this chapter explains how organisations change, why people resist or accept a new system, and how a change is led until the system is live. The second half covers the closure of the project, learning and benefits, and generative AI.
 
 ## Organisational change {#sec-10-organisational-change}
 
-### A system changes more than the screens
+### The effects of a new system on the organisation
 
-A new information system changes how work is done. It touches processes and equipment first, then roles and skills, and sometimes the structure of the organisation (@fig-10-layers).
+A new information system changes the way people work. It affects processes and equipment first, then roles and skills, and sometimes the structure of the organisation (@fig-10-layers).
 
 ![A new system and the layers of the organisation it can change [after @cadle2008{}, Chapter 20].](figures/fig-10-layers.svg){#fig-10-layers width=80%}
 
-All of these involve people, so people decide whether the introduction succeeds [@cadle2008{}, Chapter 20]. The system only *enables* the change; the organisation has to carry it out. Some of the people affected will resist. That is to be expected [@wieczorrek2011, p. 316].
+All these layers involve people, so the success of the introduction depends on them [@cadle2008{}, Chapter 20]. The system only makes the change possible, while the organisation has to carry it out. You should expect that some of the people affected will resist [@wieczorrek2011, p. 316].
 
 ### Project management and change management
 
-Project management delivers the solution. Who makes sure that it is used?
+Project management delivers the solution. A second kind of work, change management, makes sure that the solution is also used.
 
 ::: {#def-10-change-management}
 ## Change management
@@ -41,27 +41,27 @@ Project management delivers the solution. Who makes sure that it is used?
 Change management is the work on the people side of a change. Its aim is that the people affected adopt the new way of working.
 :::
 
-The term has a second meaning. In the German standard DIN 69901-5, change management is the control of changes to the *plan* [@din2009, sec. 3.6]. Chapter 7 calls this change control. Here, and in section 7 of your project proposal, the people side is meant.
+The same term is also used in a different sense. In the German standard DIN 69901-5, change management means controlling changes to the *plan* of a project [@din2009, sec. 3.6]. Chapter 7 calls this change control. In this chapter, and in section 7 of your project proposal, change management always refers to the people side.
 
-Ngereja et al. [-@ngereja2024, p. 72] give the two sides names. *Implementation* is the project: The organisation turns its digital strategy into plans and actions. *Adoption* begins when end users integrate the technology into their daily work. Their review of 35 studies found four organisational enablers that both sides need (@fig-10-two-sides).
+Ngereja et al. [-@ngereja2024, p. 72] describe the two kinds of work as two phases. During *implementation*, the organisation carries out the project and turns its digital strategy into plans and actions. During *adoption*, the end users integrate the technology into their daily work. The authors reviewed 35 studies and found four organisational enablers that both phases need: Leadership, culture, support and learning. @fig-10-two-sides therefore shows them where project management and change management overlap.
 
 ![Project management and change management overlap. The four enablers come from a review of 35 studies [@ngereja2024, p. 78]; placing them between the two kinds of management is our interpretation.](figures/fig-10-two-sides.svg){#fig-10-two-sides width=80%}
 
-The practical consequence: Change activities belong in the project plan from the start, not in the week before go-live.
+Because the two kinds of work overlap, the change activities belong in the project plan from the start and should not begin only in the week before go-live.
 
-### Lewin: Unfreezing, moving, freezing
+### Lewin's three phases of change
 
-@lewin1947 saw the behaviour of a group as a balance between opposing forces, a *quasi-stationary equilibrium*. It looks still only because the forces cancel each other out. A successful change has three aspects [-@lewin1947, p. 35], shown in @fig-10-lewin:
+The models in the rest of this section describe how a change takes place. @lewin1947 explained the behaviour of a group as a balance between opposing forces, which he called a *quasi-stationary equilibrium*. The behaviour seems to stand still, but only because the forces cancel each other out.
 
-- **Unfreezing**, if necessary: Loosen the forces that hold the present level.
-- **Moving**: Go to the new level.
-- **Freezing**: Stabilise the new level.
+According to Lewin, a successful change has three aspects [-@lewin1947, p. 35]. *Unfreezing* loosens the forces that hold the present level, if this is necessary. *Moving* leads the group to the new level. *Freezing* then stabilises the new level (@fig-10-lewin).
 
 ![Change as a move from one level of behaviour to another [after @lewin1947, p. 35].](figures/fig-10-lewin.svg){#fig-10-lewin width=90%}
 
-You will also read "refreezing", but Lewin himself wrote "freezing". Whether the three-step model is his at all is disputed: @cummings2016 argue that he never developed such a model and that it took form after his death in 1947. @burnes2020 disagrees and traces it back to Lewin's field theory.
+Other texts use the word "refreezing", but Lewin himself wrote "freezing". Researchers disagree on whether the three-step model is really his. @cummings2016 argue that Lewin never developed such a model and that it took form only after his death in 1947. @burnes2020 disagrees and traces the model back to Lewin's field theory.
 
 ### Force-field analysis
+
+Lewin's idea of opposing forces can be used as a practical method.
 
 ::: {#def-10-force-field}
 ## Force-field analysis
@@ -69,55 +69,51 @@ You will also read "refreezing", but Lewin himself wrote "freezing". Whether the
 A force-field analysis lists the forces that drive a change and the forces that restrain it. Change occurs when the drivers are strengthened or the restrainers are weakened [after @lewin1947].
 :::
 
-One example runs through this chapter: A visitor information centre introduces a route-planner app and stops handing out paper maps. All its ratings, hours and dates are illustrative.
+We use one example throughout this chapter. A visitor information centre introduces a route-planner app and stops handing out paper maps. All ratings, hours and dates in this example are illustrative. @fig-10-force-field shows the driving forces of this change on the left and the restraining forces on the right.
 
 ![Force-field analysis for the route-planner app. The numbers are illustrative ratings from 1 (weak) to 5 (strong).](figures/fig-10-force-field.svg){#fig-10-force-field width=90%}
 
 ::: {#exm-10-force-field}
-## Paper maps or app?
+## Force-field analysis for the route-planner app
 
-In @fig-10-force-field the drivers add up to 4 + 3 + 2 = 9 and the restrainers to 3 + 2 + 2 = 7. The balance leans towards the change, but only just. What can the project do? It can weaken "fear of extra work" by letting the front-desk staff help to design the new routine. It can weaken "weak mobile network" by letting visitors save a route on the phone.
+In @fig-10-force-field the ratings of the drivers add up to 4 + 3 + 2 = 9 and those of the restrainers to 3 + 2 + 2 = 7. The balance is therefore only slightly in favour of the change. To improve it, the project can weaken two of the restrainers. The staff will have less fear of extra work if they help to design the new routine at the front desk. The weak mobile network will matter less if visitors can save a route on their phones.
 :::
 
-Scores and totals are a convention of practitioners and not part of Lewin's work. The value lies in the list, and in making it *together with the people affected*. Involving users is a success factor of IT projects, and what was decided together with them is not called into question later [@wieczorrek2011, pp. 21-22].
+The scores and totals are a convention of practitioners and not part of Lewin's work, so they are not a measurement. The useful result is the list of forces, and you should make it *together with the people affected*. Involving users is a success factor of IT projects, and decisions that were made together with the users are not called into question later [@wieczorrek2011, pp. 21-22].
 
 ### Kotter's eight steps
 
-@kotter1995 observed more than 100 companies and noted the errors they made when they tried to change. His eight steps are these errors turned into the positive (@fig-10-kotter).
+A force-field analysis does not say in which order to proceed. The eight steps of @kotter1995 give such an order. Kotter observed more than 100 companies and noted the errors they made when they tried to change. Each of his steps corrects one of these errors (@fig-10-kotter).
 
 ![Kotter's eight steps. Each one corrects an error, from missing urgency to a culture left unchanged [@kotter1995].](figures/fig-10-kotter.svg){#fig-10-kotter}
 
-Three of the errors are easy to make in an IT project:
+The leaders of a change first create a sense of urgency (step 1), form a guiding coalition (step 2), develop a vision (step 3) and communicate it (step 4). They then empower others to act (step 5) and create short-term wins (step 6). Finally, they consolidate the results to produce more change (step 7) and anchor the change in the culture (step 8).
 
-- **A weak coalition** (step 2): The group that leads the change has too little power.
-- **A vision that nobody hears** (step 4): Kotter writes that companies under-communicate it "by a factor of ten". This is his estimate, not a measurement.
-- **Victory declared too soon** (step 7): The old practices return.
+Three of the errors are easy to make in an IT project. In step 2, the guiding coalition, which is the group that leads the change, may have too little power. In step 4, the people affected may hardly hear about the vision. Kotter writes that companies under-communicate it "by a factor of ten", which is his own estimate and not a measurement. In step 7, the leaders may declare victory too soon, and then the old practices return.
 
-The model rests on what one observer saw, so use it as a checklist.
+The model is based on the observations of one author, so use it as a checklist.
 
 ## Resistance and adoption {#sec-10-adoption}
 
+The models above describe the change of a group or an organisation. This section looks at the individual people in it.
+
 ### The performance dip
 
-Suppose the new system goes live on Monday. On Tuesday everything takes longer than before. Has the project failed?
-
-Not necessarily. Elrod and Tippett [-@elrod2002] reviewed models of change from unrelated disciplines. Most of them follow Lewin's three phases, and most describe a loss of capability in the middle, which the authors call the "death valley" of change. @fig-10-dip shows the idea.
+In the first days after go-live, people may need more time for their work than before. This does not necessarily mean that the project has failed. Elrod and Tippett [-@elrod2002] reviewed models of change from unrelated disciplines. Most of these models follow Lewin's three phases, and most describe a loss of capability in the middle phase, which the authors call the "death valley" of change. @fig-10-dip shows how performance falls during the transition and then rises again.
 
 ![The performance dip during a transition. The curve is schematic and shows no data [after @elrod2002].](figures/fig-10-dip.svg){#fig-10-dip width=90%}
 
-So plan for the dip: Do not go live in the busiest week of the year, have support ready on the first day, and do not promise the full benefit for the first month.
+Your plan should allow for this performance dip. Do not go live in the busiest week of the year, have support ready on the first day, and do not promise the full benefit for the first month.
 
-### Why people resist
+### Reasons for resistance
 
-"They just do not want to change" is rarely a useful diagnosis. Valtonen and Holopainen [-@valtonen2025, pp. 48-50] interviewed one manager in each of ten Finnish industrial companies about new technology, from data analytics to robotics. They found twelve factors behind resistance, in three groups:
+When people resist a new system, it is rarely useful to say that they simply do not want to change, because this does not explain their reasons. Valtonen and Holopainen [-@valtonen2025, pp. 48-50] interviewed one manager in each of ten Finnish industrial companies about new technology, from data analytics to robotics, and found twelve factors behind resistance. They sort these factors into three groups. *Individual* factors lie in the person, for example a lack of awareness or understanding, unwillingness to learn, or a preference for the way things are. *Organisational* factors include a flawed implementation, a lack of skilled people and technology that is imposed from above. *Technological* factors include poor usability, malfunctions and an inflexible system.
 
-- **Individual**, such as lack of awareness or understanding, unwillingness to learn, or a preference for the way things are
-- **Organisational**, such as a flawed implementation, a lack of skilled people, or technology imposed from above
-- **Technological**, such as poor usability, malfunctions or an inflexible system
-
-Two of the three groups are not about the resisting person at all. If the system is hard to use, resistance is feedback. One limitation matters here: The study asked managers only, so the employees who resisted were not heard themselves [-@valtonen2025, p. 64].
+Only the first group concerns the person who resists. If a system is hard to use, for example, resistance is feedback on the system. A limitation of the study is that only managers were interviewed, so the employees who resisted were not heard themselves [-@valtonen2025, p. 64].
 
 ### ADKAR: Change in the individual
+
+To find out why a particular person or group does not change, you can use the ADKAR model.
 
 ::: {#def-10-adkar}
 ## ADKAR
@@ -125,23 +121,25 @@ Two of the three groups are not about the resisting person at all. If the system
 ADKAR describes individual change in five elements that build on each other: Awareness, desire, knowledge, ability and reinforcement [@hiatt2006].
 :::
 
-- **Awareness**: I know why the change is needed.
-- **Desire**: I have decided to take part in it and to support it.
-- **Knowledge**: I know how to change.
-- **Ability**: I can do it in my daily work.
-- **Reinforcement**: Recognition and other measures keep the change alive.
+The five elements have the following meaning:
 
-Because the elements build on each other, a change stalls where one is missing. Rate each element from 1 to 5 and look for the first one that scores 3 or lower. This is the *barrier point* (@fig-10-adkar).
+- *Awareness* means that a person knows why the change is needed.
+- *Desire* means that the person has decided to take part in it and to support it.
+- *Knowledge* means that the person knows how to change.
+- *Ability* means that the person can work in the new way every day.
+- *Reinforcement* means that recognition and other measures keep the change alive.
+
+Knowledge and ability are two different things. After a film about swimming you know how swimming works, but you are not yet able to swim.
+
+Because the elements build on each other, a change stalls where one of them is missing. To find this element, rate each of the five from 1 to 5 and look for the first one that scores 3 or lower. This element is called the *barrier point* (@fig-10-adkar).
 
 ![An illustrative ADKAR profile. The barrier point is the first element with a score of 3 or lower, here desire.](figures/fig-10-adkar.svg){#fig-10-adkar width=90%}
 
-Knowledge and ability are low as well in this profile, so it is tempting to book a training course. But people who do not want to use the system will not start because of a course. First find out what speaks against it from their point of view.
+In the figure, the barrier point is desire. Knowledge and ability are low as well, so you might be tempted to book a training course. However, people who do not want to use the system will not start because of a course. You should first find out what speaks against the system from their point of view.
 
-Knowledge and ability are two different things. After a film about swimming you know how it works, but you cannot swim yet.
+### The technology acceptance model
 
-### Will people use it? The technology acceptance model
-
-ADKAR shows where one person stands. Acceptance models explain in general what makes people use a system.
+ADKAR describes where one person or group stands in a specific change. Acceptance models explain in general which factors lead people to use a system.
 
 ::: {#def-10-tam}
 ## Technology acceptance model (TAM)
@@ -151,13 +149,13 @@ The technology acceptance model explains the use of a system by two beliefs. *Pe
 
 ![The technology acceptance model. Thick arrow: The stronger link; dashed arrow: The weaker direct link [after @davis1989].](figures/fig-10-tam.svg){#fig-10-tam width=90%}
 
-@fig-10-tam shows how the two beliefs work together. Davis tested the model in two studies with 152 users in total. In both of them, usefulness was more closely related to usage than ease of use. Ease of use seems to work through usefulness: A system that is easier to handle also appears more useful. Usage was self-reported in the first study and predicted by the users themselves in the second, so nobody measured what people really did.
+@fig-10-tam shows how the two beliefs are connected. Davis tested the model in two studies with 152 users in total, and in both studies usefulness was more closely related to usage than ease of use. Ease of use seems to act through usefulness, because a system that is easier to handle also appears more useful. However, the users reported their own usage in the first study and predicted it in the second, so their actual behaviour was not measured.
 
-For your project this suggests an order: First ask "What does this do for you?", then "Is it easy?"
+For your project, the results suggest an order. First find out what the product does for its users, and then whether it is easy to use.
 
-### UTAUT: Eight models in one
+### The UTAUT model
 
-A later theory combines TAM with seven other models of acceptance.
+TAM was followed by a theory that combines it with seven other models of acceptance.
 
 ::: {#def-10-utaut}
 ## Unified theory of acceptance and use of technology (UTAUT)
@@ -165,27 +163,29 @@ A later theory combines TAM with seven other models of acceptance.
 After Venkatesh et al. [-@venkatesh2003], UTAUT explains the *intention* to use a system by performance expectancy, effort expectancy and social influence. Intention and *facilitating conditions*, such as support and equipment, then determine the use itself.
 :::
 
+The first two factors are close to the two beliefs in TAM, because *performance expectancy* resembles perceived usefulness and *effort expectancy* resembles perceived ease of use. The other two are new. *Social influence* refers to what people who are important to the user think about using the system. *Facilitating conditions* are the practical circumstances, for example whether there is a help desk. @fig-10-utaut shows how the four factors lead to intention and use.
+
 ![UTAUT. Gender, age, experience and voluntariness strengthen or weaken some of the links, after Venkatesh et al. [-@venkatesh2003].](figures/fig-10-utaut.svg){#fig-10-utaut}
 
-The first two factors in @fig-10-utaut are close relatives of usefulness and ease of use. *Social influence* is new: What do the people think who matter to me? *Facilitating conditions* are the practical side: Is there a help desk?
+In the original study, UTAUT explained the intention to use a system better than each of the eight models did (n = 215), and data from two further organisations confirmed this (n = 133). Later evidence is less positive. @blut2022 combined 1,935 samples with 737,112 users. The two factors that correlated most strongly with intention are not part of the original model. They are *habit* and whether the technology *fits with existing practice*. The authors conclude that UTAUT is less robust than is often assumed. They could not test the role of voluntariness, because 65 % of the studies did not say whether the use was voluntary.
 
-UTAUT explained the intention to use a system better than each of the eight models did (n = 215), and data from two further organisations confirmed this (n = 133). Later evidence is more sober. @blut2022 combined 1,935 samples with 737,112 users. Two factors that the original model does not contain correlated most strongly with intention: *Habit*, and whether the technology *fits with existing practice*. The authors conclude that UTAUT is less robust than is often assumed. They could not test the role of voluntariness, because 65 % of the studies did not say whether the use was voluntary.
+### Adopter categories
 
-### Who adopts first?
-
-Rogers [-@rogers2003, pp. 279-285] sorts the members of a social system by how early they adopt an innovation (@fig-10-adopters).
+People also differ in how early they start to use something new. Rogers [-@rogers2003, pp. 279-285] divides the members of a social system into five categories according to the time at which they adopt an innovation (@fig-10-adopters).
 
 ![Adopter categories. The shares are set by definition and are not sample data [@rogers2003, pp. 279-285].](figures/fig-10-adopters.svg){#fig-10-adopters width=80%}
 
-The percentages divide a normal distribution, so do not quote them as a finding. *Early adopters* have the highest opinion leadership in most systems: Others look to them before they decide. *Laggards* come last and orient themselves by the past.
+The percentages in the figure come from dividing a normal distribution into sections, so you should not quote them as an empirical result. *Early adopters* have the highest opinion leadership in most systems, which means that other people look to them before they decide. *Laggards* are the last to adopt and orient themselves by the past.
 
-For your project: Look for your pilot users among the early adopters, and plan most of the support for the two majorities. They make up 68 % and come later.
+For your project, this means that you should look for your first users among the early adopters, because their opinion influences the others. Plan most of the support for the early and the late majority, who make up 68 % and come later.
 
 ## Leading change {#sec-10-leading-change}
 
-### Who does what?
+The previous section explained what people need before they adopt a new system. This section explains who provides it and how.
 
-A change needs a sponsor, like any project, and three further roles (@tbl-10-roles).
+### Roles in a change
+
+Like a project, a change needs a sponsor. @tbl-10-roles shows the sponsor and three further roles.
 
 ::: {#tbl-10-roles}
 | Role | Task in the change |
@@ -198,9 +198,11 @@ A change needs a sponsor, like any project, and three further roles (@tbl-10-rol
 Roles in leading change [after @hiatt2006; @kotter1995].
 :::
 
-You know the *sponsor* from @sec-02-roles. In a change, the sponsor also has to be *seen*. Leaders whose behaviour contradicts the vision undermine it [@kotter1995]. A centre manager who announces the end of the paper maps and keeps a stack of them on the desk has sent two messages.
+You already know the *sponsor* from @sec-02-roles. In a change, the sponsor also has to support the change visibly, because leaders whose behaviour contradicts the vision undermine it [@kotter1995]. If the manager of the visitor centre announces the end of the paper maps but keeps a stack of them on the desk, the staff receive two contradictory messages.
 
-### Who is affected, and how strongly?
+### Change impact analysis
+
+Before you plan any actions, find out who is affected by the change and how strongly.
 
 ::: {#def-10-impact-analysis}
 ## Change impact analysis
@@ -210,11 +212,11 @@ A change impact analysis rates how strongly a change affects the processes, equi
 
 ![Change impact per group, illustrative ratings. Empty circle: No impact; full circle: Highest impact.](figures/fig-10-impact.svg){#fig-10-impact width=75%}
 
-Read @fig-10-impact by row. The front-desk staff are affected most, in their processes, equipment and skills. They should therefore get the most communication, training and support. If the change included a reorganisation, *structure* would be added as a fifth column.
+Each row of @fig-10-impact shows one group. The front-desk staff are affected most, in their processes, equipment and skills. They should therefore receive the most communication, training and support. If the change included a reorganisation, you would add *structure* as a fifth column.
 
 ### Communicating the change
 
-Chapter 9 introduced the communication plan: Who gets which message, when, how often and from whom. The messages about the change are added to it (@tbl-10-communication).
+Once you know the groups, you can plan what to tell them. Chapter 9 introduced the communication plan, which states who receives which message, when, how often and from whom. The messages about the change are added to this plan (@tbl-10-communication).
 
 ::: {#tbl-10-communication}
 | Audience | Message | Channel | Timing and frequency | Sender |
@@ -227,24 +229,21 @@ Chapter 9 introduced the communication plan: Who gets which message, when, how o
 Communication plan for the route-planner app (illustrative). Weeks are counted from go-live, which is week 0.
 :::
 
-Look at the first row. The staff hear the reason for the change from their own manager, and the message starts with *why*, not with *how*. In ADKAR terms, awareness comes before knowledge.
+In the first row, the staff hear about the change from their own manager. The message explains *why* the paper maps end, and *how* the app works comes later. This order follows ADKAR, in which awareness comes before knowledge.
 
 ### Training and support
 
-Training builds *knowledge*. Practice, coaching and help on the job turn it into *ability* [@hiatt2006]. A plan that ends with the training course therefore stops halfway.
+Training gives people *knowledge*. They gain *ability* only through practice, coaching and help on the job [@hiatt2006]. A plan that ends with the training course is therefore incomplete.
 
-Start from the gap. For each group, compare the skill level people have with the level they need. In our example, the front-desk staff stand at 1 and need 4, while the operations team stands at 3 and needs 4.
+To plan the training, compare the skill level that each group has with the level it needs. In our example, the front-desk staff are at level 1 on a scale from 1 to 5 and need level 4. The operations team is at level 3 and also needs level 4, so its gap is much smaller. For each group, the training plan states the content, the format, the timing and the time set aside for learning before go-live. Support can consist of training in small groups of colleagues, help on the job and a help desk after go-live.
 
-- **Training plan**: Content, format, timing and learning time per group, before go-live
-- **Support**: Training in small groups of colleagues, help on the job, and a help desk after go-live
-
-What helps against resistance? In the ten Finnish companies, managers named learning (with time set aside for it, among peers), communication and participation. The authors propose that the three work best in combination [@valtonen2025, pp. 51-54, 61]. This is a proposition from interviews, not a tested effect.
+Training is also one of the measures that help against resistance. The managers in the ten Finnish companies named learning, communication and participation, and they said that learning should have its own time and take place among colleagues. The authors propose that the three measures work best in combination [@valtonen2025, pp. 51-54, 61]. This proposition is based on interviews, and its effect has not been tested.
 
 ## Going live {#sec-10-going-live}
 
-### Four ways to introduce a system
+### Introduction strategies
 
-One day the new system has to replace the old one. Does it have to be *one* day? @fig-10-introduction shows four answers.
+The new system can replace the old one on a single day or step by step. The project has to choose one of these ways.
 
 ::: {#def-10-introduction-strategy}
 ## Introduction strategy
@@ -254,15 +253,15 @@ An introduction strategy sets how a system goes live: On one date for everybody 
 
 ![Four introduction strategies. The durations are schematic [after @wieczorrek2011, pp. 317-318].](figures/fig-10-introduction.svg){#fig-10-introduction}
 
-A big bang is short but carries a high risk of failure. A parallel introduction keeps the old system as a safety net, at the price of running two systems. *Staged* and *pilot* are easy to confuse: In a staged introduction, everybody gets a *part of the system*; in a pilot, a *part of the users* gets the whole system.
+@fig-10-introduction compares the four strategies. A *big bang* takes little time but carries a high risk of failure. In a *parallel* introduction, the old system is still available if the new one fails, but operating two systems at the same time requires a lot of effort. *Staged* and *pilot* introductions are often confused. In a staged introduction, all users receive one *part of the system* after the other, which is possible only if the system can be divided into parts. In a pilot, one *part of the users* receives the whole system first, and the other users follow later.
 
-Wieczorrek and Mertens [-@wieczorrek2011, pp. 317-318] give a rule from their experience: Pilots have proved themselves, and a big bang should be used only where no alternative exists. The pilot also creates a feedback loop. The pilot users check the results and report defects, and the project reports back what it has fixed.
+Based on their experience, Wieczorrek and Mertens [-@wieczorrek2011, pp. 317-318] recommend the pilot and advise using a big bang only where there is no alternative. A pilot also creates a feedback loop, because the pilot users check the results and report defects, and the project tells them what it has fixed. At the visitor centre, for example, one group of visitors could try the app while all others continue to receive paper maps until the pilot ends.
 
-If the release fails, a *roll-back plan* helps. It settles beforehand which components are saved before the release, whether the whole release or only parts of it are reset after a failure, and by which date the release must be complete [@wieczorrek2011, p. 320].
-
-At the visitor centre, a pilot could look like this: One group of visitors tries the app, and all others keep getting paper maps until the pilot ends.
+Because a release can fail, the project should also have a *roll-back plan*. It settles in advance which components are saved before the release, whether the whole release or only parts of it are reset after a failure, and by which date the release must be complete [@wieczorrek2011, p. 320].
 
 ### The change plan
+
+The change plan brings the actions from this section and the previous one together.
 
 ::: {#def-10-change-plan}
 ## Change plan
@@ -272,26 +271,32 @@ A change plan sets out the actions that move the people affected to the new way 
 
 ![A change plan on a timeline, with the ADKAR element each action serves. Dates are illustrative, the spacing is schematic.](figures/fig-10-change-plan.svg){#fig-10-change-plan}
 
-A change plan like the one in @fig-10-change-plan needs four things:
+@fig-10-change-plan shows the change plan for the route-planner app. Before go-live, the change is announced, users test an early version and the groups affected are trained. These actions serve awareness, desire and knowledge. After go-live, coaching serves ability, and an adoption review serves reinforcement.
 
-- **Contents**: The groups, the actions per ADKAR element, the introduction strategy, an owner and a date for each action
-- **Measures**: Indicators of adoption, for example the share of active users after six weeks
-- **Integration**: The change actions appear in the project plan, and the risks of the change in the risk register
-- **Adoption review**: A date after go-live on which you look at the measures and make short-term wins visible
+A complete change plan contains:
 
-The review in week 6 can show Kotter's step 6, the short-term wins. Step 8, the anchoring in the culture, needs later reviews.
+- the groups affected, and the actions for each ADKAR element with an owner and a date
+- the introduction strategy
+- measures of adoption, for example the share of active users after six weeks
+- the date of the *adoption review* after go-live, in which you look at these measures.
+
+The change plan has to fit the other plans of the project. Its actions therefore also appear in the project plan, and the risks of the change appear in the risk register.
+
+In our example the adoption review takes place in week 6. It can make the first successes visible, which are the short-term wins of Kotter's step 6. Later reviews are needed to see whether the change is anchored in the culture (step 8).
 
 ## Closing the project {#sec-10-closing}
 
-### How a project ends
+### The closing phase
 
-A project is temporary, so it has to end. It should not just fade out while people move to other work. @tbl-10-closing lists what has to be done.
+A project is temporary, so it has to end. This end should be formal, so that the project does not simply fade out while people move to other work.
 
 ::: {#def-10-closing-phase}
 ## Closing phase
 
 The closing phase comprises all activities that end a project formally, among them the closing report, the final costing, securing experience and ending contracts [@din2009, sec. 3.4].
 :::
+
+@tbl-10-closing divides these activities into four groups and shows what they correspond to in your course project.
 
 ::: {#tbl-10-closing}
 | Task | Content | In the course project |
@@ -304,11 +309,13 @@ The closing phase comprises all activities that end a project formally, among th
 The tasks of the closing phase [after @wieczorrek2011, pp. 97-101].
 :::
 
-Who decides that a project is over? The division of labour from @sec-02-roles applies here too: The project manager recommends closure, and the project board decides [@peoplecert2023].
+The decision to close the project follows the division of responsibility from @sec-02-roles. The project manager recommends closure, and the project board decides [@peoplecert2023].
 
-Some projects end early, for example because the business case no longer holds. A *premature closure* is still a closure. It secures the work that is finished and records the reasons for stopping. In both cases, thank the team: A closing meeting marks the last stage of teamwork, which Chapter 9 calls adjourning.
+Some projects end earlier than planned, for example because the business case no longer holds. Even in such a *premature closure*, the project secures the work that is finished and records the reasons for stopping. Whether a project ends early or as planned, you should thank the team. A closing meeting is a suitable occasion for this, and it marks the last stage of teamwork, which Chapter 9 calls adjourning.
 
 ### Acceptance and hand-over
+
+Before a project can hand over its results, the client has to accept them.
 
 ::: {#def-10-acceptance}
 ## Acceptance
@@ -316,17 +323,15 @@ Some projects end early, for example because the business case no longer holds. 
 Acceptance is the client's decision, after an acceptance test, that a result meets the agreements and can be used. It is recorded and may include reservations [@din2009, sec. 3.3].
 :::
 
-The test checks whether the result is complete and correct, whether quality and documentation are in order, and whether the introduction is assured [@wieczorrek2011, p. 98]. It does not have to end in a plain yes or no. Think of a traffic light:
+The acceptance test checks whether the result is complete and correct, whether its quality and documentation are in order, and whether the introduction is assured [@wieczorrek2011, p. 98]. The outcome can be described with the colours of a traffic light. *Green* means that the result is accepted and the products are handed over. *Yellow* means that the client accepts the result with reservations, and a list of defects with deadlines is attached to the record. *Red* means that the result has too many defects and is not accepted, and a new date for acceptance is set.
 
-- **Green, accepted**: The products are handed over.
-- **Yellow, accepted with reservations**: The client accepts, and a list of defects with deadlines is attached.
-- **Red, not accepted**: There are too many defects, and a new date for acceptance is set.
+If the client has new wishes at this point, written acceptance criteria help to separate them from defects. A *defect* breaks an agreement, so the project has to fix it. A *new requirement* was never agreed, so it becomes part of follow-up work [@wieczorrek2011, p. 99].
 
-What about new wishes at this point? Written acceptance criteria settle the question. A *defect* breaks an agreement and is fixed. A *new requirement* was never agreed and goes into follow-up work [@wieczorrek2011, p. 99].
-
-At *hand-over*, operations take ownership of the product. They need documentation, guides and an agreement about who supports the users. Generative AI can draft the guides [@kodukula2025, p. 200], but somebody who knows the system has to check them.
+At the *hand-over*, operations take ownership of the product. They need documentation, guides and an agreement about who supports the users. Generative AI can draft the guides [@kodukula2025, p. 200], but somebody who knows the system has to check them.
 
 ### The closing report
+
+The evaluation of the project is recorded in the closing report.
 
 ::: {#def-10-closing-report}
 ## Closing report
@@ -334,33 +339,29 @@ At *hand-over*, operations take ownership of the product. They need documentatio
 A closing report is the final summary of a project: Tasks and results, time, cost and staff effort and, where applicable, recommendations for follow-up projects [@din2009, sec. 3.45].
 :::
 
-Other names for it are *project summary report* and, in PRINCE2, *end project report*. Kodukula and Vinueza [-@kodukula2025, pp. 206-207] list ten components. They fall into three blocks:
+The report is also called *project summary report* or, in PRINCE2, *end project report*. Kodukula and Vinueza [-@kodukula2025, pp. 206-207] list ten components, which we group into three blocks. The first block compares the plan with the actual course of the project and contains the overview, objectives, scope, timeline and budget. The second block presents the results, which are the main accomplishments, the challenges and how they were handled, and the lessons learned. The third block looks ahead and contains stakeholder feedback and next steps. A good report also names the goals that were *not* achieved and gives the reasons [@wieczorrek2011, pp. 99-100].
 
-- **Plan versus actual**: Overview, objectives, scope, timeline, budget
-- **Results**: Key accomplishments, challenges and how they were handled, lessons learned
-- **Outlook**: Stakeholder feedback, next steps
+### Closure data for later estimates
 
-A good report also names the goals that were *not* achieved, with the reasons [@wieczorrek2011, pp. 99-100].
+The figures of a finished project also help with later estimates. Chapter 6 recommended the *outside view*, in which you ask how long similar projects took instead of only adding up your own tasks [@flyvbjerg2023]. This is possible only if somebody recorded the figures at the end of those projects.
 
-### Closure data for the next estimate
-
-Chapter 6 recommended the *outside view*: Do not only add up your own tasks, but ask how long similar projects took [@flyvbjerg2023]. Such numbers exist only if somebody wrote them down at the end of a project.
-
-At closure, compare planned and actual effort for each work package, and note why they differ, what you did about it and whether it worked. Stored together with the type of project, its duration and its budget, the data help to estimate later projects [@wieczorrek2011, p. 100].
+At closure, the team should therefore compare the planned and the actual effort for each work package. It should also note why they differ, what was done about it and whether this helped. The data should be stored together with the type of project, its duration and its budget, so that later projects can be estimated from them [@wieczorrek2011, p. 100].
 
 ![Planned and actual hours per work package. The actual hours are illustrative.](figures/fig-10-closure-data.svg){#fig-10-closure-data width=90%}
 
 ::: {#exm-10-closure-data}
-## Where did the hours go?
+## Planned and actual hours of the route-planner project
 
-The route-planner project was estimated at 230 hours and took 290 (@fig-10-closure-data). That is 60 hours or 26 % more. By work package: Management +15 %, product +35 %, testing +16 %, hand-over +20 %. The product alone accounts for 42 of the 60 extra hours. So the question for the next estimate is: What did we overlook in building the product?
+The route-planner project was estimated at 230 hours and took 290 hours, which is 60 hours or 26 % more (@fig-10-closure-data). The deviation was +15 % for management, +35 % for the product, +16 % for testing and +20 % for the hand-over. The product alone accounts for 42 of the 60 extra hours. Before the next estimate, the team should therefore find out what it overlooked in building the product.
 :::
 
-One finished project is not yet a reference class. But it is a start.
+One finished project is not yet a reference class, but the organisation can add the data of later projects to it.
 
 ## Learning and benefits {#sec-10-learning-and-benefits}
 
 ### Lessons learned
+
+Besides its figures, a project should also pass on what the team has learned.
 
 ::: {#def-10-lessons-learned}
 ## Lessons learned
@@ -370,13 +371,13 @@ Lessons learned document the successes and failures of a project, for its remain
 
 ![The cycle of lessons learned. The dashed arrow marks the weak step: Applying what was stored [after @kodukula2025, pp. 200-202].](figures/fig-10-lessons.svg){#fig-10-lessons width=80%}
 
-The weak point in @fig-10-lessons is the way from the archive back into the next plan [@kodukula2025, p. 201]. One remedy is a rule: Whoever plans a new project must name the past lessons that were used.
+@fig-10-lessons shows how lessons are captured, documented, stored and applied in the planning of the next project. The last step is the difficult one, because lessons that have been stored are not automatically used [@kodukula2025, p. 201]. One remedy is a rule that everybody who plans a new project has to name the past lessons that were used.
 
-The archive is not the only way. In 40 interviews with project managers about lean projects, most of them in construction, informal ways of learning such as short discussions were judged best [@dowson2024]. So do both, and do it in each phase, not only at the end.
+People also learn without written records. In 40 interviews with project managers about lean projects, most of them in construction, informal ways of learning such as short discussions were judged best [@dowson2024]. You should therefore use both ways, in each phase of the project and not only at the end.
 
-### Learning without blame: Postmortems at Google
+### Blameless postmortems at Google
 
-People share their mistakes only if it does not hurt them. Google's site reliability engineers, who keep its services running, have turned this into a rule.
+People share their mistakes only if this does not harm them. Google's site reliability engineers, who keep the company's services running, have therefore made it a rule to analyse incidents without blame.
 
 ::: {#def-10-postmortem}
 ## Blameless postmortem
@@ -384,38 +385,35 @@ People share their mistakes only if it does not hurt them. Google's site reliabi
 A postmortem is a written record of an incident: Its impact, the actions taken, the causes and the follow-up. It is blameless when it looks for causes in systems and processes and does not accuse a person or a team [@lunney2016].
 :::
 
-The approach comes from health care and aviation. It assumes that everybody involved meant well and did the right thing with the information they had. People cannot be "fixed", but systems and processes can. Blame leads people to hide incidents.
+The approach comes from health care and aviation. It assumes that everybody involved had good intentions and did the right thing with the information they had at the time. There are two reasons for avoiding blame. People cannot be "fixed", whereas systems and processes can. In addition, blame leads people to hide incidents.
 
-Compare two statements about the same problem, retold from the book:
+Two statements about the same problem, retold from the book by Google's engineers, show the difference. The first one accuses others: "We must rewrite the whole back end now. It has broken every week for three quarters. One more alarm, and I will do it myself." The second one is blameless: "An action item to rewrite the back end could stop the alarms. Its manual is long and hard to learn for future engineers on call." This version names a weakness of the system and proposes an action.
 
-- **Pointing fingers**: "We must rewrite the whole back end now. It has broken every week for three quarters. One more alarm, and I will do it myself."
-- **Blameless**: "An action item to rewrite the back end could stop the alarms. Its manual is long and hard to learn for future engineers on call."
+The triggers for a postmortem, for example downtime or loss of data, are set in advance. Senior engineers review every draft, and the finished postmortems are stored in a searchable archive.
 
-The triggers for a postmortem are set in advance, for example downtime or loss of data. Senior engineers review every draft, and the finished postmortems go into a searchable archive.
+### Templates for postmortems and retrospectives
 
-### In the tool: Two templates
+A template helps a team to record its lessons in the same form every time. Google's example of a postmortem has fields for the summary, impact, root causes, trigger, resolution and detection of the incident, and for action items, lessons learned and a timeline [@beyer2016{}, Appendix D]. The lessons are sorted under three headings: What went well, what went wrong and *where we got lucky*.
 
-Google's example of a postmortem has fields for summary, impact, root causes, trigger, resolution and detection, for action items, lessons learned and a timeline [@beyer2016{}, Appendix D]. The lessons have three headings: What went well, what went wrong, and *where we got lucky*.
+Agile teams use the retrospective for the same purpose, as Chapter 4 describes. A template by Atlassian plans a meeting of 60 minutes for four to eight people. The team sets the tone (5 minutes), gathers feedback (15), turns the feedback into insights (20), creates action items (15) and concludes the meeting (5) [@atlassian-nd-d]. To give feedback, each member can note what they loved, loathed, learned and longed for (the *4Ls*).
 
-For agile teams, Chapter 4 describes the retrospective. A template by Atlassian plans 60 minutes for four to eight people: Set the tone (5 minutes), gather feedback (15), turn it into insights (20), create action items (15) and conclude (5) [@atlassian-nd-d]. To gather feedback, try the *4Ls*: What did we love, loathe, learn and long for?
-
-Both templates contain action items with an owner. Put yours on your board like any other task.
+Both templates contain action items with an owner. Put your own action items on your board like any other task.
 
 ### Benefits after closure
 
-Many benefits can be measured only when the product has been in use for a while (@fig-10-benefits).
+Many benefits can be measured only when the product has been in use for some time, and therefore after the closure of the project (@fig-10-benefits).
 
 ![Costs and benefits over time, with two reviews after closure. The curves are schematic and show no data.](figures/fig-10-benefits.svg){#fig-10-benefits}
 
-@sec-02-costs-and-benefits asked for a named *benefit owner*. At closure this name counts, because the project team is about to leave. In PRINCE2, the *benefits management approach* states when the benefits are measured, and by whom; at closure, reviews after the project are added to it [@peoplecert2023]. The owner should be a manager in the business or in operations.
+By then the project team has left. For this reason @sec-02-costs-and-benefits asked for a named *benefit owner*, who should be a manager in the business or in operations. In PRINCE2, the *benefits management approach* states when the benefits are measured and by whom. At closure, the reviews after the project are added to it [@peoplecert2023].
 
-Measure the *dis-benefits* too, the outcomes that somebody experiences as negative. Like benefits, they need a baseline and a target.
+The reviews should also measure *dis-benefits*, which are outcomes that somebody experiences as negative. Like benefits, they need a baseline and a target.
 
-In nine interviews and one focus group in organisations that use the Scaled Agile Framework, participants did not see the tracking of long-term benefits as the job of the team, and it was unclear who owned them [@delisle2025, pp. 7, 9]. We draw a simple rule from this: Write the name of the benefit owner into the change plan.
+In practice the owner may be missing. In nine interviews and one focus group in organisations that use the Scaled Agile Framework, participants did not see it as the job of the team to track long-term benefits, and it was unclear who owned them [@delisle2025, pp. 7, 9]. From this we derive a simple rule: Write the name of the benefit owner into the change plan.
 
-### Two kinds of success
+### Product success and project management success
 
-Back to the app that was finished on time and that nobody uses. @baccarini1999 has words for this case.
+At the beginning of this chapter we imagined a project that kept to its plan but whose app nobody used. @baccarini1999 distinguishes two kinds of success that describe this case.
 
 ::: {#def-10-success}
 ## Product success and project management success
@@ -425,74 +423,82 @@ Back to the app that was finished on time and that nobody uses. @baccarini1999 h
 
 ![Two kinds of success, with the route-planner app as an illustrative example.](figures/fig-10-success.svg){#fig-10-success width=85%}
 
-The two can fall apart (@fig-10-success), and they are judged at different times. Time, cost and quality can be judged at closure, the benefits partly only in later reviews. A project can deliver what was agreed, on time and within budget, and still have failed if the result does not meet the expectations of the users [@wieczorrek2011, p. 21].
+A project can achieve one kind of success without the other, as @fig-10-success shows. In the lower right corner, the app is on time, but the paper maps stay. The project was managed well, but the product did not succeed. In the upper left corner, the app is late, but the visitors use it. Even a project that delivers what was agreed, on time and within budget, can have failed if the result does not meet the expectations of the users [@wieczorrek2011, p. 21].
 
-@sec-01-performance-and-failure showed the same with numbers. In your reflection note, ask both questions: How well did your group work, and what does your product achieve?
+The two kinds of success are also judged at different times. Time, cost and quality can be judged at closure, whereas some of the benefits can be judged only in later reviews.
+
+@sec-01-performance-and-failure showed a similar difference with numbers, because the same projects looked less successful when they were judged only by scope, time and cost. In your reflection note, you should therefore judge separately how well your group worked and what your product achieves.
 
 ## Generative AI in closeout and change {#sec-10-generative-ai}
 
+Generative AI can help the team with the work at the end of a project. An AI tool is also a new system, which people may accept or reject.
+
 ### AI as an assistant at closeout
 
-Kodukula and Vinueza [-@kodukula2025, p. 200] list ten uses of generative AI in this phase, among them documentation, lessons learned, stakeholder communication, knowledge transfer and financial reports.
+Kodukula and Vinueza [-@kodukula2025, p. 200] list ten uses of generative AI in the closing phase, among them documentation, lessons learned, stakeholder communication, knowledge transfer and financial reports. The prompts for these uses are fairly simple. It is more difficult to provide the input, because lessons from a whole project require information from the whole project [-@kodukula2025, p. 199].
 
-The prompts are fairly simple. The difficulty is the input, because lessons from a whole project need information from the whole project [-@kodukula2025, p. 199]. The authors let ChatGPT derive ten lessons for "Project Pinot", an invented project, from what they themselves call rather limited data. Such a list can sound plausible whether or not the lessons fit the project.
+For example, the authors let ChatGPT derive ten lessons for "Project Pinot", an invented project, from data that they themselves call rather limited. Such a list can sound plausible even if the lessons do not fit the project.
 
-Three limits follow [-@kodukula2025, pp. 206, 211]. The output is only as good as the input. The model does not know what happened between the people. And project data can be confidential, so check what you may upload. Compare every generated report with the project records before you release it.
+The use of AI at closeout has three limits [-@kodukula2025, pp. 206, 211]. The output is only as good as the input, and the model does not know what happened between the people in the project. In addition, project data can be confidential, so you have to check what you may upload. Before you release a generated report, compare it with the project records.
 
-### Who uses generative AI at work?
+### The use of generative AI at work
 
-If a tool is available, does everybody use it? Humlum and Vestergaard [-@humlum2025] surveyed workers in 11 occupations in Denmark that are exposed to ChatGPT, such as software developers, teachers and accountants (@fig-10-ai-use).
+People do not use a tool simply because it is available. Humlum and Vestergaard [-@humlum2025] surveyed workers in 11 occupations in Denmark that are exposed to ChatGPT, such as software developers, teachers and accountants. As @fig-10-ai-use shows, 41 % of the respondents had used ChatGPT for work and 21 % had used it for a core task.
 
 ![Use of ChatGPT in 11 exposed occupations in Denmark; shares of about 18,000 respondents, November 2023 to January 2024 [@humlum2025, sec. 2.1].](figures/fig-10-ai-use.svg){#fig-10-ai-use width=80%}
 
-Behind the average lie gaps. In the same occupation, women were about 16 percentage points less likely than men to have used it for work, and use fell with age [-@humlum2025, sec. 2.2]. Among those who expected large time savings and still did not plan to use the tool, 42 % said they needed training, and 36 % reported restrictions by their employer. Few feared for their jobs [-@humlum2025, sec. 4.2].
+These averages hide differences between groups. Within the same occupation, women were about 16 percentage points less likely than men to have used ChatGPT for work, and use fell with age [-@humlum2025, sec. 2.2]. The study also asked for the reasons. Among the workers who expected large time savings but still did not plan to use the tool, 42 % said that they needed training, and 36 % reported restrictions by their employer. Only a few feared for their jobs [-@humlum2025, sec. 4.2].
 
-The study also contained an experiment. Some workers were told how much time experts expected them to save. They changed their beliefs, but two weeks later they did not use the tool more than the others [-@humlum2025, sec. 4.3]. In ADKAR terms, and this is our reading, information builds awareness; it does not build knowledge or ability. The authors see a role for employers, with guidelines and training [-@humlum2025, sec. 5]. Keep the limits in mind: One country, one tool and a period of two weeks.
+The authors also carried out an experiment. They told some of the workers how much time experts expected them to save. These workers changed their beliefs about the tool, but two weeks later they did not use it more than the others [-@humlum2025, sec. 4.3]. In our reading, this fits the ADKAR model, because information builds awareness but not knowledge or ability. The authors suggest that employers can help with guidelines and training [-@humlum2025, sec. 5]. The results have limits, since the study covers one country and one tool and the experiment only two weeks.
 
-### Introducing AI is a change
+### The introduction of AI tools
 
-The barriers to an AI tool are familiar: Resistance, time for training and adaptation, unreliable output, cost and data security. So are the enablers: A roadmap in phases, early involvement of the stakeholders, training that fits the group, and an *AI steward*, a person in the team who looks after the use of AI [@kodukula2025, pp. 21-24]. The authors also suggest mentoring in both directions between younger and older colleagues.
+The introduction of an AI tool is a change like the ones described in this chapter. Kodukula and Vinueza [-@kodukula2025, pp. 21-24] name several barriers, among them resistance, the time needed for training and adaptation, unreliable output, cost and data security. They recommend a roadmap in phases, early involvement of the stakeholders and training that fits the group. In addition, one person in the team, the *AI steward*, should look after the use of AI, and younger and older colleagues can mentor each other.
 
-Who is responsible for the output? In 21 interviews with knowledge workers, most felt fully responsible for results they had produced with AI, and they checked and refined the output [@memmert2025, pp. 623-625]. Nearly half of the interviewees were researchers, so this may not describe every office. The authors advise leaders to tolerate a short dip in efficiency while people learn [-@memmert2025, pp. 630-631].
+With AI tools, it also has to be clear who is responsible for the output. @memmert2025 interviewed 21 knowledge workers. Most of them felt fully responsible for results they had produced with AI, and they checked and refined the output (pp. 623-625). Nearly half of the interviewees were researchers, so the results may not apply to every office. The authors advise leaders to tolerate a short dip in efficiency while people learn [-@memmert2025, pp. 630-631].
 
 ## In practice: Helseplattformen {#sec-10-in-practice}
 
-Helseplattformen is the shared electronic patient record for hospitals and municipalities in Central Norway. On 12 November 2022 it went live at St. Olavs hospital, the largest hospital in the region. Two years later the Office of the Auditor General of Norway (*Riksrevisjonen*) gave its planning, organisation and introduction the most serious of three levels of criticism, "sterkt kritikkverdig" [@riksrevisjonen2024{}, Chapter 3]. @fig-10-helseplattformen shows the timeline.
+Helseplattformen is the shared electronic patient record for hospitals and municipalities in Central Norway. On 12 November 2022 it went live at St. Olavs hospital, the largest hospital in the region (@fig-10-helseplattformen). Two years later the Office of the Auditor General of Norway (*Riksrevisjonen*) published an audit of the project. It criticised the planning, organisation and introduction as "sterkt kritikkverdig", the most serious of its three levels of criticism [@riksrevisjonen2024{}, Chapter 3].
 
 ![Helseplattformen at St. Olavs hospital from the first plan to the audit [@riksrevisjonen2024, sec. 4.1, 4.4.3].](figures/fig-10-helseplattformen.svg){#fig-10-helseplattformen}
 
-**The delay.** St. Olavs and the municipality of Trondheim were to start in November 2021. Adapting the system needed more resources than the company behind it and its supplier had, and the pandemic came on top. The date moved to April 2022. Shortly before it, the parties disagreed on whether the system was fully developed and tested, and the start was postponed again [@riksrevisjonen2024, sec. 4.4.3].
+### The course of the introduction
 
-**The effect on patients.** After go-live, St. Olavs recorded on average 40 % more patient-related incident reports per month than in the years before. In a survey in April 2024, 84 % of the doctors and 64 % of the nurses said that the system contributes to weaker patient safety. Fewer than 3 % in either group said that it works very well [@riksrevisjonen2024, sec. 4.1]. The survey was answered by 379 of 568 doctors (67 %) and 355 of 931 nurses (38 %), so the numbers for the doctors rest on firmer ground.
+The introduction was postponed twice. St. Olavs and the municipality of Trondheim were originally supposed to start in November 2021. However, adapting the system needed more resources than the company behind it and its supplier had, and the pandemic added to the delay. The start was therefore moved to April 2022. Shortly before this date, the parties disagreed on whether the system was fully developed and tested, and the start was postponed again [@riksrevisjonen2024, sec. 4.4.3].
 
-**The money.** The auditors put the costs so far at about 6.7 billion kroner. Operating costs had been estimated at about 280 million a year in 2019; about 800 million a year is now indicated [@riksrevisjonen2024, sec. 4.2].
+After go-live, St. Olavs recorded on average 40 % more patient-related incident reports per month than in the years before. In a survey in April 2024, 84 % of the doctors and 64 % of the nurses said that the system contributes to weaker patient safety, and fewer than 3 % in either group said that it works very well [@riksrevisjonen2024, sec. 4.1]. The survey was answered by 379 of 568 doctors (67 %) and by 355 of 931 nurses (38 %). Because a larger share of the doctors answered, we can rely more on their figures than on those of the nurses.
 
-The audit names several causes. @tbl-10-helseplattformen sets four of them beside the ideas of this chapter; the right-hand column is our reading, not the auditors'.
+The audit also examined the costs, which it put at about 6.7 billion kroner so far. In 2019 the operating costs had been estimated at about 280 million a year, whereas about 800 million a year is now indicated [@riksrevisjonen2024, sec. 4.2].
+
+### The causes
+
+@tbl-10-helseplattformen connects four of the causes named in the audit with questions from this chapter. The questions are our interpretation and not part of the audit.
 
 ::: {#tbl-10-helseplattformen}
-| What the audit found | What this chapter would ask |
+| Finding of the audit | Question from this chapter |
 |:------------------------------------------|:------------------------------------------|
 | Usability was not assessed well enough in an otherwise thorough procurement | Will the users find the system useful and easy to use? |
 | Fewer tests than planned, and changes during the testing | Is the result ready for acceptance? |
-| Training started before the system was adapted and tested; after the postponement, users practised what they had learned only half a year later | Does knowledge turn into ability while it is still fresh? |
+| Training started before the system was adapted and tested; after the postponement, users practised what they had learned only half a year later | Can the users practise soon after the training, so that knowledge turns into ability? |
 | The risk of starting at the largest hospital and in Trondheim at the same time was not assessed sufficiently | Which introduction strategy keeps the risk small? |
 
 Causes in the audit report [@riksrevisjonen2024{}, Sections 4.4.2 and 4.4.3; @riksrevisjonen2024{}, Appendix 3, pp. 35, 37] and the matching questions.
 :::
 
-Trondheim reported problems with messages and usability soon after its own go-live. They were not passed on as a risk and not fixed before St. Olavs started [@riksrevisjonen2024{}, Appendix 3, Section 4.4.3]. The feedback was there, but the loop was not closed.
+In addition, feedback from the first users was not used. Trondheim reported problems with messages and usability soon after its own go-live. These problems were not passed on as a risk, and they were not fixed before St. Olavs started [@riksrevisjonen2024{}, Appendix 3, Section 4.4.3].
 
-Was all this just a performance dip? The minister replied that the audit came early in the introduction [@riksrevisjonen2024{}, Chapter 6]. A system can recover, but the survey took place about 17 months after go-live. And where a dip can harm people, it has to be planned for before the start: With tests, with training at the right time and with a way back.
+You could argue that these problems were only a performance dip. The minister replied to the auditors that the audit came early in the introduction [@riksrevisjonen2024{}, Chapter 6], and a system can recover later. However, the survey took place about 17 months after go-live. Where a dip can harm people, the project also has to prepare for it before the start, with tests, with training at the right time and with a way to return to the old system.
 
 ## What to remember {#sec-10-what-to-remember}
 
-- An information system enables a change; benefits arrive when the people affected adopt it. Change management complements project management on this people side.
-- Behaviour is held in place by forces. Strengthen the drivers or weaken the restrainers, and stabilise the new level. Kotter's eight steps are a checklist for those who lead.
-- Plan for a dip in performance during the transition. ADKAR shows where a person is stuck; TAM and UTAUT explain what makes people use a system.
-- The change plan combines impact analysis, communication, training, the introduction strategy and a review after go-live, with an owner for every action.
-- A project ends with acceptance, hand-over, a closing report and stored data. Lessons are worth something only when the next project applies them, and people share them only without blame.
-- A project can be managed well and still fail as a product. Benefits need an owner who stays after the team has left.
-- Generative AI drafts closeout documents that people have to check. Introducing AI is itself a change, and it is adopted unequally.
+- An information system makes a change possible, but the benefits appear only when the people affected adopt it. Change management deals with this people side and complements project management.
+- According to Lewin, behaviour is held in place by opposing forces. To change it, strengthen the drivers or weaken the restrainers, and then stabilise the new level. Kotter's eight steps can be used as a checklist for leading a change.
+- Performance may fall during the transition, and the project should plan for this. ADKAR shows which element is missing for a person or group, while TAM and UTAUT explain which factors lead people to use a system.
+- The change plan combines the impact analysis, communication, training, the introduction strategy and a review after go-live. Every action has an owner.
+- A project ends with acceptance, hand-over, a closing report and stored data. Lessons learned are useful only if later projects apply them, and people share them openly only if nobody is blamed.
+- A project can be managed well although its product fails. Because many benefits appear after closure, they need an owner who stays when the team has left.
+- Generative AI can draft closeout documents, but people have to check them. The introduction of an AI tool is itself a change, and some groups adopt it less than others.
 
 ## Self-check {#sec-10-self-check .unnumbered}
 
@@ -567,7 +573,7 @@ Your group finds this sentence in a draft of its lessons learned: "Jonas publish
 :::
 
 ::: {#exr-10-ai-info}
-## Will information do?
+## Figures about time savings
 
 A manager says: "Our new AI assistant saves everybody half an hour a day. I will show the staff the figures, and then they will use it." Judge this plan with the Danish study and with ADKAR, and suggest a better one.
 
@@ -586,20 +592,20 @@ Another hospital is to introduce Helseplattformen next year, and you are respons
 
 ## Related milestone {#sec-10-related-milestone .unnumbered}
 
-**Milestone 10: Change plan and demo.** Plan the change your product causes for its users, and present version 1.0 in the final demo. Use ADKAR or Kotter's steps and your stakeholder analysis from Milestone 9.
+**Milestone 10: Change plan and demo.** In this milestone you plan the change that your product causes for its users, and you present version 1.0 in the final demo. Use ADKAR or Kotter's steps and your stakeholder analysis from Milestone 9. The milestone consists of:
 
-- **Change**: One anticipated change, with its cause and the groups affected
-- **Plan**: Actions and timelines per ADKAR element or Kotter step, and the risks of the change
+- **Change**: One change that you expect, with its cause and the groups affected
+- **Plan**: Actions and timelines for each ADKAR element or Kotter step, and the risks of the change
 - **Communication**: A communication plan for the change
-- **Effects on users**: Which groups gain or lose, and how you support them
+- **Effects on users**: Which groups gain or lose through the change, and how you support them
 - **Demo and video**: Version 1.0 in the six parts of @fig-10-final-demo, recorded as a video in which every member presents a part
 - **Recommended**: The impact per group, an owner for each action, a complete communication plan (audience, message, channel, timing, frequency and sender) and a walk-through of one user story
 
 ![The six parts of the final demo and the chapters they draw on.](figures/fig-10-final-demo.svg){#fig-10-final-demo}
 
-The demo has at most ten minutes and ten slides. Show one user story live, with a backup video, and say how many people tested your product. Name what does not work yet and which parts were generated by AI. Showing your face in the video is optional; if you cannot speak on a recording, raise it early, because an equivalent form can be agreed.
+The demo has at most ten minutes and ten slides. Show one user story live, have a backup video ready, and say how many people tested your product. Also say what does not work yet and which parts were generated by AI. You do not have to show your face in the video. If you cannot speak on a recording, tell the lecturer early, because an equivalent form can be agreed.
 
-Upload the change plan to Canvas by the deadline set there; the dates of the demos and the binding requirements for the video are there too. The change, the plan, the communication and the effects on users go into section 7 of the project proposal.
+Upload the change plan to Canvas by the deadline set there. You will also find the dates of the demos and the binding requirements for the video on Canvas. The change, the plan, the communication and the effects on users become section 7 of the project proposal.
 
 ## Glossary terms introduced {#sec-10-glossary .unnumbered}
 

@@ -9,19 +9,19 @@ After this chapter you can:
 
 - **identify** the stakeholders of a project and record them in a stakeholder register
 - **analyse** stakeholders by power, interest, salience and engagement, and derive an action for each group
-- **write** a communication plan, and read the four sides of a message
+- **write** a communication plan, and identify the four sides of a message
 - **recognise** the type and the stage of a conflict, and look for the interests behind the positions
-- **plan** a usability test that records no personal data, and justify the number of test users
+- **plan** a usability test without recording personal data, and justify the number of test users
 - **compare** leadership styles, and choose one that fits the team and the situation
 :::
 
-Chapter 8 treated quality and risk: How a product is tested, when it counts as done and what might go wrong. A product can pass all its tests and still fail, because its users do not want it, or because somebody with the power to stop it was never asked.
+Chapter 8 explained how the quality of a product is tested and how risks are managed. A product can pass all its tests and still fail, however, because its users do not want it or because somebody with the power to stop the project was never asked. This chapter therefore deals with the people in and around a project. It starts with the stakeholders, then turns to conflicts and user tests, and ends with leadership and the team itself.
 
-This chapter is about those people. Who has a stake in the project? What do you do when interests collide? How do users test the product, and how is the team led?
-
-One example runs through the chapter. A student group builds a *route planner* for visitors with disabilities in Oslo, and the lecturer acts as sponsor. The group, its stakeholders and all ratings are illustrative.
+Our example throughout the chapter is a student group that builds a *route planner* for visitors with disabilities in Oslo, with the lecturer as sponsor. The group, its stakeholders and all ratings are illustrative.
 
 ## Stakeholders {#sec-09-stakeholders}
+
+A project affects people inside and outside the organisation that carries it out, and all of them are its stakeholders.
 
 ::: {#def-09-stakeholder}
 ## Stakeholder
@@ -29,33 +29,33 @@ One example runs through the chapter. A student group builds a *route planner* f
 A stakeholder is an individual or a group, inside or outside the organisation, that is affected by its activities [@cadle2008{}, Chapter 18]. For a project, this means everyone whose interests are touched, directly or indirectly, by its course or its result [@din2009, p. 12].
 :::
 
-This includes people who never asked for the project, such as residents (@fig-09-stakeholders).
+The definition also includes people who never asked for the project, such as residents. @fig-09-stakeholders shows the typical stakeholders of an IT project. The sponsor, the team and operations belong to the organisation, whereas end users and suppliers, for example, are external.
 
 ![Typical stakeholders of an information technology (IT) project. Red: Internal. Grey: External.](figures/fig-09-stakeholders.svg){#fig-09-stakeholders width=75%}
 
-*Key stakeholders* influence the project strongly and have expectations of its result. Some have the power to end it, others know what users need. Agree the success criteria with all stakeholders: This is an important determinant of project success [@cadle2008{}, Chapter 18].
+Stakeholders who influence the project strongly and have expectations of its result are called *key stakeholders*. Some of them have the power to end the project, and others know what the users need. You should agree on the success criteria with all stakeholders, because this agreement is an important determinant of project success [@cadle2008{}, Chapter 18].
 
-### Finding them
+### Identifying stakeholders
 
-Users and customers come to mind at once. Who is missing? The *onion model* [@alexander2005] draws rings around the product, and each ring holds typical roles to check (@fig-09-onion).
+The users and the customers of a product are easy to name, but other stakeholders are easily forgotten. The *onion model* [@alexander2005] helps you to find them. It draws three rings around the product, each with typical roles to check (@fig-09-onion).
 
 ![The onion model for the route planner. Read it from the inside out [after @alexander2005].](figures/fig-09-onion.svg){#fig-09-onion}
 
-- **Our system**: The people who operate and maintain the product
-- **The containing system**: Those who benefit from its results, buy it or champion it
-- **The wider environment**: Others, such as developers, suppliers and regulators
+The innermost ring, *our system*, contains the people who operate and maintain the product. *The containing system* contains the people who benefit from its results, buy it or promote it as its champion. *The wider environment* contains all others, such as developers, suppliers and regulators. One party can belong to several rings. The student group, for example, develops the route planner and therefore belongs to the wider environment, but it also maintains it and therefore belongs to the innermost ring.
 
-One party can sit in several rings. As developer, the student group belongs to the wider environment; as maintainer, to the innermost ring.
+To find the stakeholders for each ring, the group can brainstorm from the objectives and the scope, read the project charter and the business case, and interview the sponsor. Afterwards it can ask experts which stakeholders are still missing [@kodukula2025, p. 126].
 
-To fill the rings, brainstorm from the objectives and the scope, read the charter and the business case, interview the sponsor, and ask experts whom you have forgotten [@kodukula2025, p. 126].
+### The stakeholder register
 
-### Writing them down
+The stakeholders you have identified are recorded in a register.
 
 ::: {#def-09-register}
 ## Stakeholder register
 
 The stakeholder register documents the individuals, groups and organisations that are affected by a project or involved in it, with their roles, interests and influence. Its purpose is that no key stakeholder is overlooked [@kodukula2025, pp. 125-128].
 :::
+
+@tbl-09-register shows the register of the route planner. The ratings of power and interest are used for the analysis in the next section.
 
 ::: {#tbl-09-register}
 | Stakeholder | Role | Type | Power | Interest | Expectation |
@@ -70,11 +70,11 @@ The stakeholder register documents the individuals, groups and organisations tha
 Stakeholder register of the route planner, with illustrative ratings from 1 (low) to 5 (high) [structure after @kodukula2025, pp. 125-128].
 :::
 
-Make the expectations in @tbl-09-register concrete. "Users want a good app" would be true and useless; "step-free routes that are correct" can be tested. Update the register throughout the project.
+The expectations have to be concrete. An entry such as "users want a good app" does not help the group, whereas "step-free routes that are correct" can be tested. The register is updated throughout the project.
 
 ## Analysing stakeholders {#sec-09-analysis}
 
-Whom do you involve, and whom do you only inform?
+Some stakeholders have to be involved in decisions, while others only need information. This is decided with a stakeholder analysis.
 
 ::: {#def-09-analysis}
 ## Stakeholder analysis
@@ -82,60 +82,53 @@ Whom do you involve, and whom do you only inform?
 Stakeholder analysis examines the stakeholders' influence on the project and their attitude towards it, positive or negative [@din2009, p. 18]. Its result is a strategy for each group.
 :::
 
-It takes three steps: Identify the stakeholders, analyse their influence and expectations, and decide how to win their support [@cadle2008{}, Chapter 18]. Ask what support you want, and what the project will deliver to meet their concerns.
+The analysis takes three steps [@cadle2008{}, Chapter 18]. First, you identify the stakeholders. Second, you analyse their influence and their expectations. Third, you decide how to win their support. For this you have to know what kind of support you want, and what the project will deliver to meet their concerns. The following three tools help with these steps.
 
 ### The power-interest grid
 
-The *power-interest grid* places each stakeholder by two ratings (@fig-09-grid). The four fields suggest four strategies [@kodukula2025, pp. 129-130]:
-
-- **Key players** (high power, high interest): Involve them in decisions.
-- **Keep satisfied** (high power, low interest): Find out their conditions and meet them.
-- **Keep informed** (low power, high interest): Send updates and invite them to tests.
-- **Minimal effort** (low power, low interest): Watch whether their position changes.
+The *power-interest grid* places each stakeholder by the two ratings from the register (@fig-09-grid). Each of the four fields suggests a strategy [@kodukula2025, pp. 129-130]. Stakeholders with high power and high interest are the *key players*, and you should involve them in decisions. If the power is high but the interest is low, the strategy is called *keep satisfied*, and you find out their conditions and meet them. If the power is low but the interest is high, it is called *keep informed*, and you send them updates and invite them to tests. Stakeholders with low power and low interest need only *minimal effort*, but you should watch whether their position changes.
 
 ![The power-interest grid with the ratings of the stakeholder register. Ratings of 4 and 5 count as high.](figures/fig-09-grid.svg){#fig-09-grid width=80%}
 
-The upper left field is easily overlooked. The data provider has little interest in the route planner, but its licence terms have to be met. Key players and keep-satisfied stakeholders together are your key stakeholders.
+Stakeholders in the upper left field are easily overlooked, because they show little interest in the project. In the example, this is the data provider, whose licence terms the group has to meet. The stakeholders in the two upper fields together are the key stakeholders of the project.
 
-### Salience: Whose claim is heard?
+### Salience
 
-Why does one request reach the project manager's desk on the same day, while another waits for weeks? @mitchell1997 answer with *salience*, the degree to which a stakeholder's claim gets the attention of managers. It rises with the number of attributes that managers perceive (@fig-09-salience):
-
-- **Power**: The stakeholder can impose its will, for example through funding or approval.
-- **Legitimacy**: The relationship is seen as proper, for example because of a contract or a law.
-- **Urgency**: The claim is time-sensitive and important to the stakeholder.
+The grid does not explain why one request is dealt with on the same day while another waits for weeks. @mitchell1997 explain this with the concept of *salience*, which is the degree to which a stakeholder's claim gets the attention of managers. Salience depends on three attributes. A stakeholder has *power* if it can impose its will, for example through funding or approval. It has *legitimacy* if its relationship to the project is seen as proper, for example because of a contract or a law. Its claim has *urgency* if the claim is time-sensitive and important to the stakeholder.
 
 ![Salience grows from one attribute (latent) through two (expectant) to three (definitive) [after @mitchell1997].](figures/fig-09-salience.svg){#fig-09-salience width=70%}
 
-The word *perceive* is also a warning, in our reading: Who has a good claim that nobody has noticed? Attributes change over time, so repeat the analysis.
+Salience increases with the number of these attributes that managers perceive (@fig-09-salience). In our reading, the word *perceive* is also a warning, because a stakeholder can have a good claim that nobody has noticed. The attributes also change over time, so you should repeat the analysis during the project.
 
-### From analysis to action
+### The engagement assessment matrix
 
-Where do the stakeholders stand, and where do you need them? The *engagement assessment matrix* shows both on five levels: Unaware, resistant, neutral, supportive and leading (@fig-09-engagement).
+The *engagement assessment matrix* compares where each stakeholder stands now with where the project needs them. It uses five levels, namely unaware, resistant, neutral, supportive and leading (@fig-09-engagement). You can determine the current level through interviews, observation and expert judgement [@kodukula2025, pp. 131-134].
 
 ![Engagement assessment matrix of the route planner, with illustrative positions. Each arrow leads from the current to the desired level.](figures/fig-09-engagement.svg){#fig-09-engagement width=90%}
 
-Interviews, observation and expert judgement tell you the current level [@kodukula2025, pp. 131-134]. Every arrow is a gap that needs an action. The users do not know yet that the route planner exists, so the first action is a demo.
+Each arrow in the figure shows a gap between the two levels, for which the group has to plan an action. The users, for example, do not know yet that the route planner exists, so the first action for them is a demo.
 
-### What generative AI can and cannot do here
+### Generative AI in stakeholder analysis
 
-Kodukula and Vinueza [-@kodukula2025, pp. 127-136] let ChatGPT build a register, a grid, an engagement matrix and a communication plan from a case description. The prompts give the model a role (an experienced project manager), the case file, a scale and the format of the result. The grid took several iterations.
+Generative artificial intelligence (AI) can produce first versions of these documents. Kodukula and Vinueza [-@kodukula2025, pp. 127-136] let ChatGPT create a register, a grid, an engagement matrix and a communication plan from a case description. Their prompts gave the model a role (an experienced project manager), the case file, a rating scale and the format of the result. The grid took several iterations.
 
-In an online survey of 34 people who work in projects, 32 % had used artificial intelligence (AI) to develop a communication plan. But 79 % had not used it for regular updates to stakeholders, and just as many had not used it to negotiate communication problems [@muszynska2025]. The sample is small and was not drawn at random.
+In an online survey of 34 people who work in projects, 32 % had used AI to develop a communication plan. However, 79 % had not used it for regular updates to stakeholders, and the same share had not used it to negotiate solutions to communication problems [@muszynska2025]. The sample is small and was not drawn at random.
 
-The main limit is that the model knows only what the prompt tells it. When the authors asked ChatGPT to solve a conflict between two departments, it quickly proposed useful options but missed the history between the teams [@kodukula2025, p. 178]. So treat the result as a draft that the team reviews. For the course project one more rule applies: No personal data in a prompt.
+The main limitation is that the model knows only what the prompt tells it. When Kodukula and Vinueza asked ChatGPT to solve a conflict between two departments, it quickly proposed useful options but missed the history between the two teams [-@kodukula2025, p. 178]. You should therefore treat the output as a draft that the team has to review. In the course project, you must not enter personal data into a prompt.
 
 ## Communication {#sec-09-communication}
 
 ### The communication plan
 
-Without a plan, everybody assumes that somebody else has told the sponsor. @tbl-09-communication-plan shows one.
+Without a plan, everybody may assume that somebody else has told the sponsor. A communication plan prevents this because it names a responsible person for each communication.
 
 ::: {#def-09-communication-plan}
 ## Communication plan
 
 The communication plan states what is communicated to whom, how, how often and by whom. It turns the stakeholder strategy into a schedule [@kodukula2025, pp. 134-137].
 :::
+
+@tbl-09-communication-plan shows the plan of the route planner.
 
 ::: {#tbl-09-communication-plan}
 | Communication | Channel | Frequency | Audience | Purpose | Responsible |
@@ -149,34 +142,31 @@ The communication plan states what is communicated to whom, how, how often and b
 Communication plan of the route planner, with the channel as an extra column [after @kodukula2025, pp. 134-137].
 :::
 
-Why not let everybody talk to everybody? If each of $n$ parties talks to each other party, there are $n(n-1)/2$ channels [@brooks1995, p. 18]. A group of five has 10. Add the sponsor, the users and the data provider, and the eight parties already have 28. The plan decides which of these channels are used.
+A plan is also necessary because the number of possible connections grows quickly. If each of $n$ parties talks to each other party, there are $n(n-1)/2$ channels [@brooks1995, p. 18]. A group of five has 10 channels. When the sponsor, the users and the data provider are added, the eight parties already have 28. The plan decides which of these channels are used.
 
-Which meetings should be held in person? In a survey of 65 agile practitioners, 59 rated meeting at the office very or extremely beneficial for social get-togethers and 42 for brainstorming. For daily meetings, 21 saw no benefit in it, for sprint reviews 17 [@broomandi2026, p. 80]. The authors advise planning office days around social and problem-solving meetings [-@broomandi2026, pp. 87-88]. The sample is small and mostly Finnish and Danish.
+For each meeting, the group also has to decide whether it should take place in person. According to a survey of 65 agile practitioners, the benefit depends on the kind of meeting [@broomandi2026, p. 80]. For social get-togethers, 59 respondents rated meeting at the office as very or extremely beneficial, and 42 did so for brainstorming. However, 21 respondents saw no benefit in it for daily meetings and 17 saw none for sprint reviews. The authors therefore advise teams to plan office days around social and problem-solving meetings (pp. 87-88). The sample is small, and most respondents come from Finland and Denmark.
 
-### In the tool: The plan in Microsoft Planner
+### The communication plan in Microsoft Planner
 
-In *Microsoft Planner*, a team shares a board of tasks sorted into *buckets*, which are columns for phases or types of work. Each row of the communication plan can become a task, and its columns the fields of the task (@fig-09-planner). This mapping is our own suggestion.
+In *Microsoft Planner*, a team shares a board of tasks that are sorted into *buckets*, which are columns for phases or types of work. Each row of the communication plan can become a task (@fig-09-planner). The frequency is then entered as the repetition of the task, the audience as a label, the purpose as a note, and the responsible person as the person to whom the task is assigned. This mapping is our own suggestion.
 
 ![One row of the communication plan as a task in Microsoft Planner (schematic). Right: The column of the plan that each field holds.](figures/fig-09-planner.svg){#fig-09-planner}
 
-A task can repeat daily, weekly, monthly or at custom intervals [@microsoft-nd-j]. A plan has 25 labels that you can rename, for example one for each audience [@microsoft-nd-c]. Filter the board by person or label, and you see who sends what and who receives it [@microsoft-nd-g].
+In Planner, a task can repeat daily, weekly, monthly or at custom intervals [@microsoft-nd-j]. A plan has 25 labels that you can rename, for example one for each audience [@microsoft-nd-c]. If you filter the board by person or by label, you see who sends which message and who receives it [@microsoft-nd-g].
 
-### Every message has four sides
+### The four sides of a message
 
-A tester writes into the group chat: "The route search fails again." The developer is offended. Why, if the sentence only states a fact? Every communication has a *content* and a *relationship* aspect, and the relationship tells the receiver how to take the content [@watzlawick1967]. @schulzvonthun1981 adds two more sides, so that a message has four (@fig-09-four-sides).
+Even a planned message can be misunderstood. Suppose that a tester writes into the group chat: "The route search fails again." The sentence only states a fact, but the developer is offended. This can happen because every communication has a *content* aspect and a *relationship* aspect, which tells the receiver how to take the content [@watzlawick1967]. @schulzvonthun1981 adds two more, so that a message has four sides (@fig-09-four-sides).
 
 ![The four sides of one message. These are possible readings, not necessarily what the tester meant [after @schulzvonthun1981].](figures/fig-09-four-sides.svg){#fig-09-four-sides}
 
-- **Factual information**: What the message says about the matter
-- **Self-revelation**: What the sender shows of their own state
-- **Relationship**: What the sender seems to think of the receiver
-- **Appeal**: What the sender wants the receiver to do
+The *factual information* is what the message says about the matter, here that the route search does not work. The *self-revelation* is what the sender shows of their own state, for example that the tester is under time pressure. The *relationship* side is what the sender seems to think of the receiver, for example that the developer does not test the code. The *appeal* is what the sender wants the receiver to do, in this case to repair the search before the demo.
 
-The receiver has *four ears* and chooses which side to answer. The tester may have meant the appeal; the developer heard the relationship side.
-
-In a chat, the receiver has only the words. Our advice is to name the shared goal: "The route search fails again; let us fix it before the demo on Monday."
+The receiver has *four ears*, one for each side, and chooses which side to answer. The tester may have meant the appeal, while the developer heard the relationship side. In a chat, the receiver has only the words to judge what the sender means. We therefore recommend that you name the shared goal, for example: "The route search fails again; let us fix it before the demo on Monday."
 
 ## Conflict and negotiation {#sec-09-conflict}
+
+A misunderstanding such as the one in the last example can lead to a conflict.
 
 ::: {#def-09-conflict}
 ## Conflict
@@ -184,19 +174,15 @@ In a chat, the receiver has only the words. Our advice is to name the shared goa
 A conflict is the process that results from tension between parties because of real or perceived differences [after @dedreu2003, p. 741].
 :::
 
-So two people can have a conflict about a difference that does not exist.
+Because perceived differences are included, two people can have a conflict about a difference that does not exist.
 
-### Three types
+### Sources and types of conflict
 
-Conflicts in projects arise from different goals, miscommunication, resource allocation and technical disagreements. They come in three types [@kodukula2025, p. 174]:
+Conflicts in projects arise from different goals, miscommunication, the allocation of resources and technical disagreements. They can be divided into three types [@kodukula2025, p. 174]. A *task conflict* is a disagreement about the work itself, for example about how to interpret a requirement. A *process conflict* is a disagreement about how the project is run, for example about who does which task. A *relationship conflict* is a tension between persons.
 
-- **Task conflict**: Disagreement about the work itself, such as how to interpret a requirement
-- **Process conflict**: Disagreement about how the project is run, such as who does which task
-- **Relationship conflict**: Tension between persons
+Conflicts are more likely when the project manager has a weak position, when the expertise in the team is very mixed, when roles are unclear, and when the goals are not understood or not accepted [@wieczorrek2011, pp. 222-223]. A working agreement, as described in @sec-02-roles, helps to make the roles clear.
 
-Conflicts are more likely when the project manager has a weak position, expertise is very mixed, roles are unclear or the goals are not understood or accepted [@wieczorrek2011, pp. 222-223]. The working agreement of @sec-02-roles helps with the roles.
-
-Is task conflict healthy, because argument improves the result? A *meta-analysis*, a study that combines the results of many others, does not support this as a general rule (@tbl-09-conflict).
+Task conflict is sometimes regarded as healthy, because argument is expected to improve the result. De Dreu and Weingart [-@dedreu2003] examined this in a *meta-analysis*, which is a study that combines the results of many others. Their results do not support this view as a general rule (@tbl-09-conflict).
 
 ::: {#tbl-09-conflict}
 | Type of conflict | Team performance | Member satisfaction |
@@ -207,74 +193,65 @@ Is task conflict healthy, because argument improves the result? A *meta-analysis
 Conflict in teams: Corrected mean correlations. A value of 0 means no connection, -1 a perfect negative one; N is the number of participants [@dedreu2003, pp. 744-745].
 :::
 
-Teams with more conflict of either type performed worse, and their members were less satisfied, above all with relationship conflict. These are correlations, not proof of a cause. The link between task conflict and performance was weaker where task and relationship conflict had little to do with each other [-@dedreu2003, p. 746]. This fits a rule from @sec-02-roles: Aim criticism at the work.
+Teams with more conflict of either type performed worse, and their members were less satisfied. The strongest connection is the one between relationship conflict and low satisfaction. These values are correlations, so they do not prove a cause.
 
-### How conflicts escalate
+The link between task conflict and performance was weaker where task conflict and relationship conflict had little to do with each other [-@dedreu2003, p. 746]. This fits the rule from @sec-02-roles that criticism is aimed at the work, because the rule keeps a disagreement about the work from becoming personal.
 
-@glasl1982 describes how a conflict gets worse, in nine stages on three levels (@fig-09-escalation).
+### Conflict escalation
+
+@glasl1982 describes how a conflict gets worse in nine stages, which are grouped into three levels (@fig-09-escalation).
 
 ![The nine stages of conflict escalation on three levels [after @glasl1982]. The height of the steps is schematic.](figures/fig-09-escalation.svg){#fig-09-escalation}
 
-- **Win-win (stages 1-3)**: Hardening, debate and polemics, actions instead of words. Both parties can still win.
-- **Win-lose (stages 4-6)**: Images and coalitions, loss of face, strategies of threats. One party wants to win at the expense of the other.
-- **Lose-lose (stages 7-9)**: Limited destructive blows, fragmentation, together into the abyss. Both parties lose.
+The first level is called win-win because both parties can still win. Its stages 1-3 are hardening, debate and polemics, and actions instead of words. On the second level, win-lose, one party wants to win at the expense of the other. Stages 4-6 are images and coalitions, loss of face, and strategies of threats. On the third level, lose-lose, both parties lose. Stages 7-9 are limited destructive blows, fragmentation, and together into the abyss.
 
-For your group, the change from the first level to the second matters most. As long as you argue about the route search, you are on the first; when members look for allies, you have left it. Your working agreement should say when a conflict goes to the lecturer.
+The most important change for your group is the one from the first level to the second. As long as the members argue about the route search itself, the conflict is on the first level. When they start to look for allies, it has reached the second. Your working agreement should therefore say when a conflict goes to the lecturer.
 
-### Five ways to handle a conflict
+### Conflict-handling modes
 
-The model of Kilmann and Thomas [-@kilmann1977] asks how strongly you pursue your own concerns (*assertiveness*) and those of the other party (*cooperativeness*). The answers give five *conflict-handling modes* (@fig-09-modes).
+Kilmann and Thomas [-@kilmann1977] describe how people handle a conflict with two dimensions. *Assertiveness* is how strongly you pursue your own concerns, and *cooperativeness* is how strongly you pursue the concerns of the other party. Together, the two dimensions give five *conflict-handling modes* (@fig-09-modes).
 
 ![Five conflict-handling modes [after @kilmann1977].](figures/fig-09-modes.svg){#fig-09-modes width=85%}
 
-- **Competing**: You push your own concerns through.
-- **Accommodating**: You give way to the other party.
-- **Avoiding**: You ignore or postpone the conflict, which can be sensible when it is minor [@kodukula2025, p. 175].
-- **Compromising**: Each side gives up something, and you meet in the middle.
-- **Collaborating**: You look together for a solution that satisfies everybody.
+*Competing* is assertive but not cooperative, because you push your own concerns through. *Accommodating* is the opposite, because you give way to the other party. *Avoiding* is low on both dimensions, because you ignore or postpone the conflict. This can be sensible when the conflict is minor [@kodukula2025, p. 175]. *Compromising* lies in the middle of both dimensions, since each side gives up something and you meet halfway. *Collaborating* is high on both dimensions, because you look together for a solution that satisfies everybody.
 
-### Interests behind positions
+### Principled negotiation
 
-*Principled negotiation* decides an issue on its merits, by four principles [@fisher2011]:
-
-- **People**: Separate the people from the problem. Be respectful to the person and firm on the issue.
-- **Interests**: Focus on interests, not positions. A *position* is what a party demands; an *interest* is the need or concern behind it.
-- **Options**: Invent several options that help both sides before you decide on one.
-- **Criteria**: Agree on objective standards, such as accessibility guidelines.
+*Principled negotiation* is a method that decides an issue on its merits. It has four principles [@fisher2011]. The first is to separate the people from the problem, so that you are respectful to the person and firm on the issue. The second is to focus on interests instead of positions. A *position* is what a party demands, and an *interest* is the need or concern behind this demand. The third principle is to invent several options that help both sides before you decide on one. The fourth is to agree on objective criteria for the decision, such as accessibility guidelines.
 
 ::: {#exm-09-negotiation}
-## Every route checked on site?
+## Checking every route on site
 
-The disability group demands: "Every route is checked on site." The project group answers that this is impossible. Now ask *why*. The disability group wants wheelchair users to be able to rely on a route. The project group wants a workload that it can manage. These interests do not exclude each other. One option serves both: Users report barriers in the app, and routes that have been checked are marked (@fig-09-negotiation).
+The disability group demands that every route is checked on site, and the project group answers that this is impossible. You therefore ask both groups *why* they hold these positions. The disability group wants wheelchair users to be able to rely on a route. The project group wants a workload that it can manage. These interests do not exclude each other, and one option serves both: Users report barriers in the app, and routes that have been checked are marked (@fig-09-negotiation).
 :::
 
 ![Positions are the visible part of a negotiation; the interests lie below the surface.](figures/fig-09-negotiation.svg){#fig-09-negotiation}
 
-### Resolving a conflict step by step
+### Steps for resolving a conflict
 
-When a conflict is on the table, take five steps [@cadle2008{}, Chapter 18]:
+When you have to resolve a conflict, you can follow five steps [@cadle2008{}, Chapter 18]:
 
-1. Know the outcome you want.
-2. Sort the critical issues from the peripheral ones.
-3. Agree how you will proceed.
-4. Confirm the positions, and check the interests behind them.
+1. Decide which outcome you want.
+2. Separate the critical issues from the peripheral ones.
+3. Agree with the other parties on how you will proceed.
+4. Confirm the position of each party, and check which interests are behind it.
 5. Take action.
 
-Remind the parties of the goals they share [@kodukula2025, p. 175]. A conflict that stays unresolved tends to come back at a critical point.
+During these steps, remind the parties of the goals they share [@kodukula2025, p. 175]. A conflict that stays unresolved tends to come back at a critical point.
 
 ## Users and user tests {#sec-09-user-tests}
 
-Where use is voluntary, users decide whether a product is used at all. In the review of Chapter 1, 62 % of 24 studies on failed IT projects named user involvement as a factor [@schmidt2023, Table 1].
+Where the use of a product is voluntary, the users decide whether it is used at all. In the review of failed IT projects in Chapter 1, 62 % of the 24 studies named user involvement as a factor [@schmidt2023, Table 1].
 
-### Involving users
+### User involvement
 
-*User involvement* means direct contact with users during development, from interviews about requirements to acceptance. Does it help? @kujala2003 reviewed studies of early development and found generally positive effects, above all on user satisfaction. There was some evidence that users are also an effective source of requirements. But the role of the users has to be planned, and *implicit needs*, the ones users do not mention because they take them for granted, are costly to uncover.
+*User involvement* means direct contact with users during development, from interviews about requirements to acceptance. @kujala2003 reviewed studies of early development and found that it has generally positive effects, above all on user satisfaction. There was also some evidence that users are an effective source of requirements. However, the role of the users has to be planned. It is also costly to uncover *implicit needs*, which users do not mention because they take them for granted.
 
-Include users with different abilities. If only students without disabilities test the route planner, its users have not tested it.
+You should involve users with different abilities. If only students without disabilities test the route planner, the group does not learn whether it works for the visitors it is made for.
 
 ### Usability
 
-"The app is user-friendly" cannot be tested. *Usability* can.
+The statement "the app is user-friendly" cannot be tested, because it does not say who should be able to do what with the app. The term *usability* is more precise.
 
 ::: {#def-09-usability}
 ## Usability
@@ -282,13 +259,13 @@ Include users with different abilities. If only students without disabilities te
 Usability is the extent to which a product can be used by specified users to achieve specified goals with effectiveness, efficiency and satisfaction in a specified context of use [@iso2018, sec. 3.1.1].
 :::
 
-- **Effectiveness**: Do users reach their goal, accurately and completely? Count the completed tasks.
-- **Efficiency**: What does it cost them? Measure the time per task.
-- **Satisfaction**: Does the use meet their needs and expectations? Ask them.
+The definition names three components. *Effectiveness* describes how accurately and completely the users reach their goal, and you can measure it by counting the completed tasks. *Efficiency* describes the resources they need for this, for example the time per task. *Satisfaction* describes whether the use meets their needs and expectations, and you find this out by asking them.
 
-A product is always usable *for* somebody, for something, somewhere: For example, for screen-reader users who plan a step-free route on a smartphone.
+Usability always refers to specified users with specified goals in a specified *context of use*. For the route planner, these could be screen-reader users who plan a step-free route on a smartphone.
 
-### Planning a test
+### Planning a usability test
+
+You can examine the usability of a product in a test with users.
 
 ::: {#def-09-usability-test}
 ## Usability test
@@ -296,27 +273,27 @@ A product is always usable *for* somebody, for something, somewhere: For example
 In a usability test, representative users perform realistic tasks with the product while an observer records the problems.
 :::
 
+@fig-09-test-session shows how a session can be divided. The participants spend most of the time on the tasks.
+
 ![A plan for a session of 60 minutes (illustrative).](figures/fig-09-test-session.svg){#fig-09-test-session width=75%}
 
-@fig-09-test-session shows how a session can be divided. Prepare three things.
+Before the session, you prepare the tasks, which you can take from your user stories. A good task names a goal and leaves it to the participants how they reach it, for example "Plan a step-free route to the station". In contrast, "Click on *Routes*, then on *Step-free*" is an instruction. It tells the participants where the button is, so you will not notice if they could not have found it on their own.
 
-**Tasks.** Take them from your user stories. "Plan a step-free route to the station" is a task. "Click on *Routes*, then on *Step-free*" is an instruction, and it hides the problem you want to find.
+During the session, ask the participants to *think aloud*, which means that they say what they are thinking while they work [on the method, see @ericsson1993]. Record for each task whether it was completed, how long it took, which errors occurred and what the participants said. From these notes you make a list of problems.
 
-**Observation.** Ask the participants to *think aloud*, that is, to say what they are thinking while they work [on the method, see @ericsson1993]. Record completion, time, errors and comments, and turn them into a list of problems.
+The course project records no personal data, and this rule also applies to user tests. For your test it means the following:
 
-**Ethics.** The course project records no personal data, and this includes user tests:
-
-- Explain the test and ask for consent *orally*. Note "consent given" with the date. Collect no signatures and no forms.
+- Explain the test and ask for consent *orally*. Note "consent given" with the date. Do not collect signatures or forms.
 - Never name a test person. Describe test users only by coarse characteristics that matter for the test, such as an age group or the assistive tool they use.
-- Record no diagnoses and no other health details. Health data belong to a special category of personal data under the General Data Protection Regulation (GDPR).
-- Recruit through your own network or the class, and say so in the results.
+- Do not record diagnoses or other health details. Health data belong to a special category of personal data under the General Data Protection Regulation (GDPR).
+- Recruit the test users through your own network or the class, and say so in the results.
 - Test with invented data only.
 
-So a line in your results may read: "Test user 2, 60-69 years, uses a screen reader. Consent given, 4 March. Did not find the button for step-free routes."
+An entry in your results may look like this: "Test user 2, 60-69 years, uses a screen reader. Consent given, 4 March. Did not find the button for step-free routes."
 
-### How many test users?
+### The number of test users
 
-Nielsen and Landauer [-@nielsen1993] analysed 11 studies, five of them user tests and six *heuristic evaluations*, in which experts check a design against rules. On average, one test user or evaluator found 31 % of the problems. Their model says how the share grows with the number of users $k$, if $L$ is the share that one user finds:
+Nielsen and Landauer [-@nielsen1993] examined how many test users are needed. They analysed 11 studies, of which five were user tests and six were *heuristic evaluations*, in which experts check a design against rules. On average, one test user or evaluator found 31 % of the problems. Their model describes how the share of problems found grows with the number of users $k$, where $L$ is the share that one user finds:
 
 $$
 \text{share of problems found} = 1 - (1 - L)^k
@@ -325,20 +302,22 @@ $$
 ::: {#exm-09-test-users}
 ## Five users
 
-With $L = 0.31$, one user finds 31 % of the problems. Five users find $1 - 0.69^5 = 0.84$, or 84 %. Fifteen users find more than 99 %. Later users mostly repeat what you have seen (@fig-09-test-users).
+With $L = 0.31$, one user finds 31 % of the problems. Five users find $1 - 0.69^5 = 0.84$, which is 84 %. Fifteen users find more than 99 %. The curve becomes flat because later users mostly repeat what you have already seen (@fig-09-test-users).
 :::
 
 ![Share of usability problems found by the number of test users. This is a model curve with L = 0.31, not measured data [after @nielsen1993].](figures/fig-09-test-users.svg){#fig-09-test-users width=85%}
 
-@nielsen2000 concludes that three tests with five users each improve a design much more than one test with fifteen. Each round tests the version that was repaired after the last one.
+@nielsen2000 concludes that three tests with five users each improve a design much more than one test with fifteen users. The reason is that each test examines the version that was repaired after the previous one.
 
-Two conditions apply. First, 31 % is a mean, and the value differs between projects. If one user found only 10 % of the problems, five users would find 41 %, not 84 %. Second, the number applies to *one* group of similar users. Distinct groups need their own testers: Three or four each for two groups, three each for three or more [@nielsen2000]. With wheelchair users and screen-reader users, the route planner needs six to eight testers per round.
+Two conditions apply to these figures. First, 31 % is a mean, and the value differs between projects. If one user found only 10 % of the problems, five users would find 41 % instead of 84 %. Second, the number of five applies to *one* group of similar users. Distinct user groups need their own testers, namely three or four per group for two groups and three per group for three or more groups [@nielsen2000]. The route planner has two groups, wheelchair users and screen-reader users, so it needs six to eight testers per round.
 
 ## Leadership {#sec-09-leadership}
 
-### Leading and managing
+A project manager also has to lead the team. The following models describe what leadership is and which style fits which situation.
 
-@kotter1990 separates two tasks: *Management* copes with complexity, *leadership* copes with change (@tbl-09-kotter).
+### Leadership and management
+
+@kotter1990 distinguishes between two tasks. *Management* copes with complexity, and *leadership* copes with change (@tbl-09-kotter).
 
 ::: {#tbl-09-kotter}
 | Task | Management copes with complexity | Leadership copes with change |
@@ -350,71 +329,69 @@ Two conditions apply. First, 31 % is a mean, and the value differs between proj
 Management and leadership [after @kotter1990].
 :::
 
-A project needs both: Strong leadership with weak management is no better than the reverse.
+A project needs both, because strong leadership with weak management is no better than the reverse.
 
-Adair's *action-centred leadership* names three needs that overlap: Those of the task, the team and the individual (@fig-09-adair). Whoever neglects one weakens the others [@adair1973].
+### Action-centred leadership
+
+Adair's model of *action-centred leadership* names three needs that a leader has to consider, namely those of the task, the team and the individual (@fig-09-adair). The needs overlap, so a leader who neglects one of them also weakens the others [@adair1973].
 
 ![Action-centred leadership: Three needs that a leader keeps in balance [after @adair1973].](figures/fig-09-adair.svg){#fig-09-adair}
 
-IT projects make it easy to look at the tasks and forget the people. Plan-driven projects stress the task, agile methods the team, and both give the individual little attention [@cadle2008{}, Chapter 21].
+In IT projects it is easy to concentrate on the tasks and to forget the people. Plan-driven projects stress the task and agile methods stress the team, but both give little attention to the individual [@cadle2008{}, Chapter 21].
 
-### How much should the leader decide?
+### The leadership continuum
 
-Between "I have decided" and "you decide", Tannenbaum and Schmidt [-@tannenbaum1958] see a continuum (@fig-09-continuum).
+Leaders differ in how much they decide themselves, which Tannenbaum and Schmidt [-@tannenbaum1958] describe as a continuum (@fig-09-continuum). At one end, the manager makes the decision and announces it. At the other end, the team decides within limits that the manager has set. Between these two points, the manager presents ideas or a problem and listens to the team.
 
 ![The leadership continuum, with four of its seven points [after @tannenbaum1958].](figures/fig-09-continuum.svg){#fig-09-continuum}
 
-Which point is suitable depends on forces in the manager, the team and the situation:
+Which point is suitable depends on forces in the manager, the team and the situation. For the manager, these are their values, their confidence in the team and their tolerance of uncertainty. For the team, they are its competence, its interest in the problem and its readiness to take responsibility. In the situation, time pressure, the nature of the problem and the rules of the organisation matter. One hour before a demo, for example, somebody may have to decide and announce the decision. When the group chooses its tools, there is time to collect suggestions.
 
-- **Manager**: Values, confidence in the team, tolerance of uncertainty
-- **Team**: Competence, interest in the problem, readiness to take responsibility
-- **Situation**: Time pressure, nature of the problem, rules of the organisation
+### Situational leadership
 
-One hour before a demo, somebody may have to decide and announce. When the group chooses its tools, there is time for suggestions.
+Hersey and Blanchard [-@hersey1969] relate the leadership style to one factor, the *maturity* of the followers. Maturity here means their independence, their ability to take responsibility and their motivation to achieve. The style combines task behaviour, which means giving direction on the work, with relationship behaviour, which means paying attention to the people.
 
-Hersey and Blanchard [-@hersey1969] tie the style to one factor, the *maturity* of the followers: Their independence, their ability to take responsibility and their motivation to achieve. As maturity grows, the leader moves through four styles (@fig-09-situational): The leader starts with much direction on the task and little attention to the relationship (Q1), adds the relationship (Q2), then reduces the direction (Q3) and in the end needs little of either (Q4). This *life cycle theory* later became known as *situational leadership*.
+![Situational leadership. The red line shows how the style changes, from Q1 on the lower right to Q4 on the lower left [after @hersey1969].](figures/fig-09-situational.svg){#fig-09-situational width=85%}
 
-![Situational leadership. Follow the red line from Q1 on the lower right to Q4 on the lower left [after @hersey1969].](figures/fig-09-situational.svg){#fig-09-situational width=85%}
+As the maturity of the followers grows, the leader moves through four styles (@fig-09-situational). At the start, the leader gives much direction on the task and pays little attention to the relationship (Q1). The leader then builds up the relationship as well (Q2), later reduces the direction (Q3), and in the end the followers need little of either (Q4). This *life cycle theory* later became known as *situational leadership*.
 
 ### Leadership in agile teams
 
-A Scrum team manages itself: It decides internally who does what, when and how [@schwaber2020]. Does it still need a leader? The Scrum Guide of 2017 called the Scrum master a *servant leader* [@schwaber2017]. The 2020 edition dropped the term, but the Scrum master still leads by serving the team.
+A Scrum team manages itself, which means that it decides internally who does what, when and how [@schwaber2020]. The team still has a leader, however. The Scrum Guide of 2017 called the Scrum master a *servant leader* [@schwaber2017]. The edition of 2020 no longer uses this term, but the Scrum master still leads by serving the team.
 
-@spiegler2021 studied this leadership in 11 divisions of Bosch, with 75 interviews and the observation of 16 Scrum teams. They found nine leadership roles of the Scrum master. As the teams matured, they took over seven of them. The authors call this *role transfer* (@fig-09-role-transfer).
+@spiegler2021 studied this kind of leadership in 11 divisions of Bosch, with 75 interviews and the observation of 16 Scrum teams. They found nine leadership roles of the Scrum master. As the teams matured, they took over seven of these roles, for example that of the coach, while the roles of moderator and protector stayed with the Scrum master. The authors call this process *role transfer* (@fig-09-role-transfer).
 
 ![Role transfer from the Scrum master to the team: Two roles stayed, seven were taken over [after @spiegler2021, pp. 11-23].](figures/fig-09-role-transfer.svg){#fig-09-role-transfer}
 
-The hand-over took three steps. The Scrum master *models* the role, then leaves a *leadership gap* that the team can fill, and after that steps in only when needed [-@spiegler2021, pp. 17-19].
+The transfer takes place in three steps [-@spiegler2021, pp. 17-19]. First, the Scrum master *models* the role for the team. Then the Scrum master leaves a *leadership gap*, which is a chance for the team to take over the role. After that, the Scrum master steps in only when needed.
 
-Communication on equal terms, psychological safety and retrospectives helped the transfer. Bureaucratic expectations and the place of the Scrum master in the organisation chart got in the way. It is a study of one company, and two of the authors worked there [-@spiegler2021, pp. 11, 19-23].
+Communication on equal terms, psychological safety and retrospectives helped the transfer. Bureaucratic expectations and the position of the Scrum master in the organisation chart made it more difficult. The study covers only one company, and two of the authors worked there [-@spiegler2021, pp. 11, 19-23].
 
 ## Teams {#sec-09-teams}
 
-### What motivates people
+Because the suitable leadership depends on the team, this section looks at the team itself.
 
-*Self-determination theory* names three basic psychological needs. People motivate themselves when these needs are satisfied, and they lose motivation when the needs are thwarted [@ryan2000].
+### Motivation
 
-- **Autonomy**: A self-managing team decides how it reaches the sprint goal.
-- **Competence**: Tests, reviews and feedback from users make progress visible.
-- **Relatedness**: A shared goal and a working agreement hold a group together.
+*Self-determination theory* names three basic psychological needs, which are autonomy, competence and relatedness. People motivate themselves when these needs are satisfied, and they lose motivation when the needs are thwarted [@ryan2000]. In a project team, *autonomy* means, for example, that a self-managing team decides how it reaches the sprint goal. Tests, reviews and feedback from users support *competence* because they make progress visible. A shared goal and a working agreement support *relatedness* because they hold the group together.
 
-What about software engineers? @beecham2008 reviewed 92 papers and found that the most commonly cited motivator is the job itself. So give each member tasks that motivate.
+@beecham2008 reviewed 92 papers on the motivation of software engineers and found that the most commonly cited motivator is the job itself. When you distribute the work, you should therefore give each member tasks that motivate them.
 
-### How teams develop
+### Team development
 
 @tuckman1965 described the development of small groups in four stages, and Tuckman and Jensen [-@tuckman1977] added a fifth:
 
 1. **Forming**: The members get to know each other and test what is allowed.
-2. **Storming**: Conflict breaks out over roles and tasks.
-3. **Norming**: Shared norms and cohesion develop.
-4. **Performing**: The energy goes into the task.
-5. **Adjourning**: The work is completed and the group separates. This is the moment for lessons learned.
+2. **Storming**: The members have conflicts about roles and tasks.
+3. **Norming**: The group develops shared norms and cohesion.
+4. **Performing**: The members put their energy into the task.
+5. **Adjourning**: The work is completed and the group separates. At this point the group can record its lessons learned.
 
-In this model, conflict in the second stage is a normal part of development. When members change, the team goes through the stages again. It can therefore be easier to bring in two new members together [@cadle2008{}, Chapter 21].
+According to this model, conflict in the second stage is a normal part of the development. When members change, the team goes through the stages again. It can therefore be easier to bring in two new members together than one after the other [@cadle2008{}, Chapter 21].
 
 ### Psychological safety
 
-You see a mistake in the work of the most experienced member of the group. Do you say so?
+Imagine that you see a mistake in the work of the most experienced member of your group. Whether you say so also depends on how safe you feel in the group. The term for this is psychological safety.
 
 ::: {#def-09-psychological-safety}
 ## Psychological safety
@@ -422,40 +399,30 @@ You see a mistake in the work of the most experienced member of the group. Do yo
 Psychological safety is a shared belief that the team is safe for interpersonal risk taking [@edmondson1999]. An interpersonal risk is, for example, to ask a question, admit a mistake or contradict.
 :::
 
-@edmondson1999 studied 51 teams in a manufacturing company. Safe teams showed more *learning behaviour*: They asked for feedback, shared information and discussed errors. Learning behaviour in turn was linked to better performance, so safety was connected to performance *through* learning. All data were collected at one point in time, so the study cannot show what causes what.
+@edmondson1999 studied 51 teams in a manufacturing company. Teams with higher psychological safety showed more *learning behaviour*, which means that they asked for feedback, shared information and discussed errors. Learning behaviour in turn was linked to better performance, so safety was connected to performance *through* learning. Because all data were collected at one point in time, the study cannot show what causes what.
 
-What about software teams? Two surveys of agile teams give a first answer (@fig-09-safety).
+Two later surveys examined agile software teams (@fig-09-safety). In the first (n = 365), safety was higher where nobody was blamed, where decisions were taken together, where people were open and where leaders made safety their own concern. In the second (n = 423), higher safety went together with admitting mistakes, solving problems together and speaking up about quality problems.
 
 ![Two separate surveys of agile software teams. Left: What goes with psychological safety [@alami2023, p. 10]. Right: Behaviours that go with it [@alami2024, pp. 27-28]. Strongest association first; grey items were not significant.](figures/fig-09-safety.svg){#fig-09-safety}
 
-In the first survey (n = 365), safety was higher where nobody was blamed, decisions were taken together, people were open and leaders made safety their own concern. In the second survey (n = 423), safety went with admitting mistakes, solving problems together and speaking up about quality problems.
+The authors recommend stating clearly that speaking up has no negative consequences [@alami2024, pp. 39-40]. Admitted mistakes should not be held against anybody, and you should also share your own. In addition, the team should reserve time in sprint planning for raising problems.
 
-The authors recommend [@alami2024, pp. 39-40]: State that speaking up has no repercussions, do not hold admitted mistakes against anybody, share your own, and plan time in sprint planning to raise problems.
-
-Both surveys rest on self-reports and show associations, and the quality of the software was not measured. And in the study described in @sec-02-roles, clear norms predicted self-rated performance more strongly than psychological safety did.
+Both surveys are based on self-reports and show only associations, and they did not measure the quality of the software. Psychological safety is also not the only condition that matters. In the study described in @sec-02-roles, clear norms predicted self-rated performance more strongly than psychological safety did.
 
 ### Leading a team of specialists
 
-Specialists know more about their fields than the project manager does. Four pieces of advice [@cadle2008{}, Chapter 21]:
-
-- **Expertise**: Know what each member does, and let experts decide within their field.
-- **Direction**: Experts inform decisions; the product owner and the project manager keep the course.
-- **Protection**: Shield the team from requests and pressure from outside.
-- **Discussion**: Balance dominant members and keep critical views open, so that the group does not agree too early.
+Specialists know more about their fields than the project manager does. A project manager should therefore know what each member does and let experts decide within their own field [@cadle2008{}, Chapter 21]. The experts also inform the decisions about the project as a whole, but the product owner and the project manager keep the direction. Two further tasks of the project manager are to protect the team from requests and pressure from outside, and to moderate its discussions. Dominant members have to be balanced and critical views kept open, so that the group does not agree too early.
 
 ## In practice: Google's Project Aristotle {#sec-09-in-practice}
 
-What makes a team effective at Google? *Project Aristotle* set out to answer this. This section follows Google's own guide [@google2015].
+In *Project Aristotle*, researchers at Google examined what makes a team effective in their company. The following description is based on Google's own guide [@google2015].
 
-**The sample.** The researchers looked at 180 teams, 115 from engineering and 65 from sales. They had between 3 and 50 members, with a median of 9, and included high and low performers.
+The researchers looked at 180 teams, of which 115 came from engineering and 65 from sales. The teams had between 3 and 50 members, with a median of 9, and included high and low performers. Executives, team leaders and the members themselves rated the effectiveness of the teams. For sales teams, the sales were also compared with the quarterly quota.
 
-**The measure.** Effectiveness was rated by executives, by team leaders and by the members themselves. For sales teams, sales were compared with the quarterly quota.
-
-**The analysis.** The researchers combined hundreds of interviews with over 250 survey items and ran more than 35 statistical models. A factor was kept only if it affected several of the measures and appeared in different kinds of teams.
-
-How the members worked together mattered more than who was on the team. Five *dynamics* remained (@fig-09-aristotle; @tbl-09-aristotle).
+The researchers combined hundreds of interviews with over 250 survey items and ran more than 35 statistical models. They kept a factor only if it affected several of the measures and appeared in different kinds of teams. The way the members worked together turned out to matter more than who was on the team. Five factors remained, which Google calls *dynamics* (@fig-09-aristotle). @tbl-09-aristotle explains them.
 
 ![The sample of Project Aristotle and its five team dynamics in order of importance [@google2015].](figures/fig-09-aristotle.svg){#fig-09-aristotle}
+
 
 ::: {#tbl-09-aristotle}
 | Rank | Dynamic | What it means | A question for your group |
@@ -471,19 +438,19 @@ The five dynamics [after @google2015], with questions of our own for the course 
 
 Other factors had *no* significant connection with effectiveness at Google, among them working in the same place, team size, seniority, length of service, workload and individual performance. The guide adds that they may matter elsewhere.
 
-Teams at Google rated themselves on the five dynamics. The leaders received anonymous, aggregated scores and discussed them with the team.
+Teams at Google also rated themselves on the five dynamics. The leaders received anonymous, aggregated scores and discussed them with the team.
 
-How far can you trust the study? It used several measures, but it is an internal study of one company, published as a web guide and not in a scientific journal. It gives the order of the dynamics but no effect sizes, so a reader cannot tell how much more the first one matters than the fifth. Take the dynamics as good questions, not as proven laws.
+A strength of the study is that it used several measures of effectiveness. However, it is an internal study of one company, and it was published as a web guide and not in a scientific journal. The guide gives the order of the dynamics but no effect sizes, so a reader cannot tell how much more the first one matters than the fifth. You can therefore use the five dynamics as questions for your own group, but you should not treat them as proven.
 
 ## What to remember {#sec-09-what-to-remember}
 
-- The register records stakeholders, grid and salience set priorities, and the engagement matrix shows where to act.
-- The communication plan states who tells whom what, how and how often. Every message has four sides, and the receiver chooses which one to hear.
-- Task conflict and relationship conflict both go with lower team performance. Handle conflicts early, and look for the interests behind the positions.
-- In the model of Nielsen and Landauer, five users find most of the usability problems, so test in several small rounds.
+- The register records the stakeholders. The power-interest grid and salience help you to set priorities, and the engagement matrix shows where you have to act.
+- The communication plan states who tells whom what, through which channel and how often. Every message has four sides, and the receiver chooses which one to answer.
+- Both task conflict and relationship conflict go together with lower team performance. You should deal with conflicts early and look for the interests behind the positions.
+- In the model of Nielsen and Landauer, five users find most of the usability problems. You should therefore test in several small rounds.
 - Test persons are never named, and no personal data are recorded.
-- Leadership adapts to the team and the situation. In a maturing agile team, the members take over leadership roles.
-- Teams develop in stages. Psychological safety goes with no blame, openness and shared decisions.
+- The suitable leadership style depends on the team and the situation. When an agile team matures, its members take over leadership roles.
+- Teams develop in stages. Psychological safety is higher in teams where nobody is blamed, people are open and decisions are taken together.
 
 ## Self-check {#sec-09-self-check .unnumbered}
 
@@ -577,15 +544,15 @@ A manager has read about Project Aristotle and says: "Google has proved that psy
 
 ## Related milestone {#sec-09-related-milestone .unnumbered}
 
-**Milestone 9: Stakeholders and user test.** Analyse the stakeholders of your product, plan how to engage them, and test the current version with users.
+**Milestone 9: Stakeholders and user test.** Analyse the stakeholders of your product, plan how to engage them and test the current version with users.
 
-- **Stakeholders**: Internal and external key stakeholders with their expectations, power and interest
-- **Engagement**: Strategies and communication channels for the key stakeholders
-- **User test**: The current version tested with users, and the problems found
-- **Inclusion**: Diverse test users, for example with different abilities
-- **Recommended**: A stakeholder register with roles, a power-interest grid, an engagement assessment matrix, entries for the communication plan, test tasks from your user stories, and the fixes you made
+- **Stakeholders**: The internal and external key stakeholders with their expectations, their power and their interest
+- **Engagement**: The strategy and the communication channel for each key stakeholder
+- **User test**: The test of the current version with users, and the problems you found
+- **Inclusion**: Test users who are diverse, for example because they have different abilities
+- **Recommended**: A stakeholder register with roles, a power-interest grid, an engagement assessment matrix, entries for the communication plan, the test tasks from your user stories and the fixes you made after the test
 
-No names and no personal data appear in the results or in a prompt. Upload the milestone to Canvas by the deadline set there. The analysis becomes section 6 of the project proposal; the test results go into the appendix.
+Do not include names or other personal data in the results or in a prompt. Upload the result to Canvas by the deadline set there. The stakeholder analysis becomes section 6 of the project proposal, and the test results go into the appendix.
 
 ## Glossary terms introduced {#sec-09-glossary .unnumbered}
 

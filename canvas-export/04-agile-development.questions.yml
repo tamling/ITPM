@@ -72,7 +72,7 @@ questions:
     section: sec-04-backlog
     difficulty: applied
     text: "A group has written: \"As a user, I want a good search.\" Name two problems of this story. Rewrite it for the STN app and add two acceptance criteria, one about accessibility."
-    sample_answer: "Problems: The role is empty, the benefit is missing, and good cannot be tested. Example: As a visitor who does not know the city, I want to search for a place by its name, so that I can start a route to it. Criteria: (1) If I type the first letters, the app lists the matching places; if there is no match, it says so. (2) The search field and the results can be used with the keyboard alone and are read out by a screen reader."
+    sample_answer: "Problems: The role does not say who needs the function, the benefit is missing, and good cannot be tested. Example: As a visitor who does not know the city, I want to search for a place by its name, so that I can start a route to it. Criteria: (1) If I type the first letters, the app lists the matching places; if there is no match, it says so. (2) The search field and the results can be used with the keyboard alone and are read out by a screen reader."
 
   - id: q8
     type: applied

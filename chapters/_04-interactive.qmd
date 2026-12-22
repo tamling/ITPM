@@ -73,7 +73,7 @@ Put the steps of one sprint in order. Then press **Check**.
   "Inspect the product with the stakeholders",
   "Inspect how the team worked and choose improvements"
  ],
- "explain": "Sprint planning answers why, what and how, in this order. The work follows. The sprint review inspects the product, and the retrospective inspects the way of working.",
+ "explain": "Sprint planning answers why, what and how, in this order. The developers then build the increment. The sprint review inspects the product, and the retrospective inspects the way of working.",
  "ref": "sec-04-scrum",
  "reflabel": "Scrum in depth",
  "hint": "click the steps, first one first"
@@ -118,7 +118,7 @@ Select every statement that is correct. Then press **Check**.
    "ok": false
   }
  ],
- "explain": "Points compare the items of one team; they are not hours, and two teams size on two scales. 78 / 21.6 = 3.6, so about four sprints. A higher velocity can also come from higher estimates.",
+ "explain": "Story points compare the items of one team. They are not hours, and each team sizes on its own scale. 78 / 21.6 = 3.6, so about four sprints. A higher velocity can also come from higher estimates.",
  "ref": "sec-04-backlog",
  "reflabel": "Backlogs and user stories"
 }

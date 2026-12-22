@@ -10,14 +10,14 @@ After this chapter you can:
 - **distinguish** the project lifecycle from the development lifecycle, and describe what a process model specifies
 - **write** entry and exit criteria for an activity
 - **compare** predictive, incremental, iterative and agile lifecycles, and name typical models of each family
-- **explain** why the cost of a late defect speaks for early tests and early users
+- **explain** why late defects are expensive, and why this is a reason to test early and to involve users early
 - **choose** a lifecycle for a given project and justify the choice against criteria
-- **describe** how generative AI changes the work inside a lifecycle, and which checks it needs
+- **describe** how generative AI changes the work inside a lifecycle, and which checks its output needs
 :::
 
-Chapter 2 ended with an approved project: The business case holds, and the sponsor has said go. Now somebody has to decide *how* the solution will be developed. In one pass? In parts? In rounds? Or in a mixture?
+Chapter 2 ended with an approved project. The next step is to decide how the solution will be developed. The team can build it in one pass, deliver it in several parts, improve it in repeated rounds, or combine these ways of working.
 
-The choice sounds technical, but it is a management decision. It determines when users first see something that works, and what it costs when they say that it is not what they need.
+This choice looks technical, but it is a management decision. It determines when users first see a working result, and therefore also how expensive it is to change the result if it does not meet their needs. This chapter presents the main families of lifecycles, shows how to choose between them and explains how generative AI changes the development work.
 
 ## Lifecycles {#sec-03-lifecycles}
 
@@ -27,27 +27,29 @@ The choice sounds technical, but it is a management decision. It determines when
 A system development lifecycle (SDLC) is a structured sequence of stages for creating a system, from requirements to hand-over into operation. It defines which activities happen in which order and how frequently they are repeated [@cadle2008{}, Chapter 6].
 :::
 
+In its simplest form, a lifecycle consists of fixed stages with a review between one stage and the next (@fig-03-sdlc). The stages and reviews make progress visible, so that it can be compared with the business case.
+
 ![A development lifecycle in its simplest form: Stages with a review between them.](figures/fig-03-sdlc.svg){#fig-03-sdlc width=85%}
 
-The reviews in @fig-03-sdlc matter as much as the boxes. Fixed stages and review points make progress visible, so that it can be compared with the business case.
+### Project lifecycle and development lifecycle
 
-### Two lifecycles, one inside the other
-
-Chapter 1 introduced the project lifecycle: Initiation, planning, execution and closeout. The development lifecycle is something else. It sits *inside* the project lifecycle and usually covers only the creation of the technical deliverables (@fig-03-two-lifecycles).
+Chapter 1 introduced the project lifecycle with the phases initiation, planning, execution and closeout. The development lifecycle takes place inside it and usually covers only the creation of the technical deliverables (@fig-03-two-lifecycles).
 
 ![The development lifecycle sits inside the project lifecycle. The loops stand for iterations; a predictive lifecycle would fill the same band with one pass.](figures/fig-03-two-lifecycles.svg){#fig-03-two-lifecycles}
 
-Keeping the two apart solves an apparent contradiction. A team can work in an agile way inside a project that is governed by phases and gates. It also helps with the textbooks: Kodukula and Vinueza [-@kodukula2025, pp. 106-107] call the phase-gate *project* lifecycle the waterfall model. In this course, waterfall is the name of a *development* lifecycle.
+The two lifecycles can follow different approaches. A project can be governed by phases and gates while the team inside it develops the solution in an agile way. The distinction also helps when you read the textbook, because Kodukula and Vinueza [-@kodukula2025, pp. 106-107] use the name waterfall model for the *project* lifecycle. In this course, waterfall is the name of a *development* lifecycle.
 
-### What a process model adds
+### Process models
 
-A lifecycle is a skeleton. A process model puts flesh on it.
+A lifecycle defines the stages and their order. To work with it, a team also needs to know who does what and which results are expected. A process model provides this information.
 
 ::: {#def-03-process-model}
 ## Process model
 
 A process model fills a lifecycle with detail: It specifies activities, roles, products and the review points at which decisions are taken.
 :::
+
+@tbl-03-process-model shows these elements for your course project and for Scrum, which is described later in this chapter.
 
 ::: {#tbl-03-process-model}
 | Element | Scrum | Course project |
@@ -61,11 +63,11 @@ A process model fills a lifecycle with detail: It specifies activities, roles, p
 The elements of a process model, in Scrum and in the course project (elements after Wieczorrek and Mertens [-@wieczorrek2011, pp. 78-79]; Scrum after Schwaber and Sutherland [-@schwaber2020]).
 :::
 
-Some process models are meant to be cut to size. The German *V-Modell XT* is a framework from which each project selects what it needs at the start, which is called *tailoring*. Scrum is the opposite case: It is small, and it is meant to be used whole.
+Process models differ in how far a project may adapt them. The German *V-Modell XT* is a framework from which each project selects the parts it needs at the start, which is called *tailoring*. Scrum, in contrast, is small and is meant to be used completely.
 
-### When may an activity start, and when is it finished?
+### Entry and exit criteria
 
-"The feature is done" can mean that the code exists, that it runs, or that somebody has tested it. A simple pattern ends the discussion.
+When a developer says that a feature is done, this can mean that the code exists, that it runs, or that somebody has tested it. To avoid such misunderstandings, the team should agree in advance when an activity may start and when it is finished. The ETVX pattern provides a simple form for this.
 
 ::: {#def-03-etvx}
 ## ETVX pattern
@@ -73,7 +75,9 @@ Some process models are meant to be cut to size. The German *V-Modell XT* is a f
 The ETVX pattern describes an activity by its entry criteria, tasks, validation and exit criteria. The entry criteria must hold before the activity starts, the exit criteria before it ends [@radice1985, p. 83].
 :::
 
-![The ETVX pattern: Work that fails the validation goes back to the task, not on to the next activity.](figures/fig-03-etvx.svg){#fig-03-etvx width=85%}
+If the result fails the validation, the work goes back to the task and is corrected (@fig-03-etvx). The activity ends only when the exit criteria are met.
+
+![The ETVX pattern: Work that fails the validation goes back to the task.](figures/fig-03-etvx.svg){#fig-03-etvx width=85%}
 
 ::: {#exm-03-etvx}
 ## One change to your web app
@@ -81,34 +85,33 @@ The ETVX pattern describes an activity by its entry criteria, tasks, validation 
 *Entry*: The user story has acceptance criteria, and the test data is ready. *Task*: Prompt the model and generate the change. *Validation*: Run the tests and the accessibility check. *Exit*: The tested version is saved in the repository, and the prompt and decision log has its entry.
 :::
 
-You will meet the idea again. In Scrum, the Definition of Done works as the exit criterion of every increment.
+Another person should be able to check an exit criterion and answer with yes or no. "The tests pass" is such a criterion, whereas "the code is good" is an opinion. In Scrum, the Definition of Done works as the exit criterion for every increment.
 
-### The life of a product after the project
+### The product after the project
 
-A project ends, but its product lives on, and it ages. The *staged model* of Rajlich and Bennett [-@rajlich2000] divides the life of a software product into five stages (@fig-03-staged-model).
+A project ends, but its product remains in use and continues to change. The *staged model* of Rajlich and Bennett [-@rajlich2000] divides the whole life of a software product into the five stages initial development, evolution, servicing, phase-out and close-down (@fig-03-staged-model).
 
 ![The staged model of the software lifecycle. The height of the bars is schematic.](figures/fig-03-staged-model.svg){#fig-03-staged-model}
 
-The important border lies between *evolution* and *servicing*. During evolution, the team understands the architecture and can add features. When that expertise or the integrity of the architecture is lost, the product moves into servicing, and only small patches remain possible.
+The most important transition is the one from *evolution* to *servicing*. During evolution, the team understands the architecture of the product and can add new features. If this expertise or the integrity of the architecture is lost, the product moves into servicing, and from then on only small corrections are possible.
 
-This has a consequence for generated code, which is our inference and not a finding of the paper: Code that nobody in the team understands wears down exactly the knowledge that evolution needs. In the worst case a product is close to servicing on the day it is launched.
+From this model we draw a conclusion about AI-generated code, which is our own inference and not a finding of the paper. If nobody in the team understands the generated code, the team lacks the knowledge that evolution requires. In the worst case, such a product is already close to servicing when it is launched.
 
-### Two dimensions, four families
+### Four families of lifecycles
 
-Lifecycles differ in two ways: How much change they expect during development, and how often they deliver a usable result. Crossing the two gives four families (@fig-03-dimensions).
+Lifecycles differ in how much change they expect during development and in how often they deliver a usable result. These two dimensions together give four families (@fig-03-dimensions).
 
 ![Four families of lifecycles by degree of change and frequency of delivery [after @pmi2017, pp. 18-19].](figures/fig-03-dimensions.svg){#fig-03-dimensions width=85%}
 
-- **Predictive**: One delivery, fixed plan
-- **Incremental**: Fixed plan, but delivery in usable pieces
-- **Iterative**: Repeat the cycle to improve the result, few deliveries
-- **Agile**: Repeat *and* deliver often
+A *predictive* lifecycle expects little change. It follows a fixed plan and delivers once, at the end. An *incremental* lifecycle also follows a fixed plan, but it delivers the solution in several usable parts. An *iterative* lifecycle expects a lot of change and repeats the development cycle to improve the result, but it delivers only a few times. An *agile* lifecycle combines the last two, because it repeats the cycle and delivers often.
 
-*Iterative* and *incremental* are often confused. An increment adds the next piece; an iteration improves what is already there. Think of a painter: Incremental work finishes the picture corner by corner, iterative work starts with a sketch of the whole and refines it.
+The words *incremental* and *iterative* are easily confused. An increment adds a new part to the solution, while an iteration improves something that already exists. For example, a painter who works incrementally finishes the picture corner by corner, whereas a painter who works iteratively starts with a sketch of the whole picture and refines it.
 
-The families are a teaching device, not four drawers. The second edition of the Agile Practice Guide speaks of a continuum on which teams mix predictive and agile practices to suit the situation [@griffiths2026].
+We use the four families for teaching, but the borders between them are not strict. The second edition of the Agile Practice Guide describes a continuum on which teams combine predictive and agile practices to suit their situation [@griffiths2026]. The next three sections present typical models of each family.
 
 ## Predictive lifecycles {#sec-03-predictive}
+
+The models in this section have in common that the whole system is planned at the start.
 
 ### The waterfall model
 
@@ -120,9 +123,9 @@ The waterfall model breaks development into sequential stages, each completed an
 
 ![The waterfall model.](figures/fig-03-waterfall.svg){#fig-03-waterfall width=85%}
 
-Its strengths are planning up front, documents for every stage and gates at which progress can be reviewed. Its weakness follows from the same structure: The solution is delivered at the end, and a late change is cumbersome and costly [@kodukula2025, pp. 110-111].
+The strengths of the waterfall model (@fig-03-waterfall) are planning at the start, documents for every stage, and gates at which progress can be reviewed. Its weakness results from the same structure. The solution is delivered only at the end, and late changes are difficult and costly [@kodukula2025, pp. 110-111].
 
-The model is usually traced back to @royce1970. It is worth reading what he wrote. He drew the sequence of stages, called it "risky", because testing comes last, and said that it "invites failure" [-@royce1970, p. 329]. Then he proposed five remedies, among them a pilot run, "do it twice" [-@royce1970, p. 334], and the involvement of the customer. The word "waterfall" does not appear in the paper. So the source usually cited for the waterfall was a warning against its simplest form.
+The model is usually attributed to @royce1970, although Royce did not recommend it in this simple form. He drew the sequence of stages, but he called it "risky" and wrote that it "invites failure", because testing comes only at the end [-@royce1970, p. 329]. He then proposed five improvements. One of them was a pilot version ("do it twice") [-@royce1970, p. 334], and another was the involvement of the customer. The word "waterfall" does not appear in his paper.
 
 ### The V model
 
@@ -132,11 +135,15 @@ The model is usually traced back to @royce1970. It is worth reading what he wrot
 The V model pairs each stage of definition with a stage of testing. The left leg breaks the system down; the right leg tests it against the definition at the same level.
 :::
 
+The V model is a variant of the waterfall model (@fig-03-v-model). The unit test checks the individual components against the detailed design, the integration test against the architecture, and the system test against the requirements. The acceptance test checks the finished system against the business need.
+
 ![The V model: Each test level checks the definition on the same level.](figures/fig-03-v-model.svg){#fig-03-v-model width=85%}
 
-The V model is a waterfall that has been folded, and the fold makes a point: You can write the acceptance test when you write down the business need, not when the system is finished. It also gives two similar words separate meanings. *Verification* asks whether the system was built right, against the specification. *Validation* asks whether it is the right system for the user's need. A system can pass the first and fail the second.
+Because of these pairs, a test can be prepared together with the definition it belongs to. The acceptance test, for example, can be written as soon as the business need is described.
 
-The *V-Modell XT* of the German federal government keeps the name, but it is a framework that can be tailored and that also allows incremental and agile strategies [@wieczorrek2011, pp. 78-83].
+The V model also separates two terms that sound similar. *Verification* checks whether the system was built correctly according to the specification. *Validation* checks whether it is the right system for the needs of the users. A system can pass the verification and still fail the validation if the specification itself was wrong. The ETVX pattern uses the word validation more broadly, for any check of the result of a task.
+
+The *V-Modell XT* of the German federal government has a similar name, but it is a framework that can be tailored to the project and that also allows incremental and agile strategies [@wieczorrek2011, pp. 78-83].
 
 ### Incremental delivery
 
@@ -146,29 +153,33 @@ The *V-Modell XT* of the German federal government keeps the name, but it is a f
 Incremental delivery plans the system as a whole but delivers it in usable parts, release by release.
 :::
 
+As in the waterfall model, the requirements are collected as completely as possible at the start. However, users receive the first part early and can get used to the new system step by step. This works only if the result can be divided into useful parts and if the architecture allows the system to grow [@wieczorrek2011, pp. 67-68].
+
 ![Incremental delivery: One plan, several releases. The b model adds a cycle of enhancement during operation.](figures/fig-03-incremental.svg){#fig-03-incremental}
 
-The requirements are still collected as completely as possible at the start. But users get the first part early, and they adapt to the new system step by step. Two conditions apply: The result can be split into useful parts, and the architecture allows growth [@wieczorrek2011, pp. 67-68].
-
-The *b model* [@birrell1985] extends the waterfall in another direction, into operation. It treats maintenance not as a tail of the project but as a cycle of enhancement.
+@fig-03-incremental also shows the *b model* [@birrell1985], which extends the waterfall model into the period of operation. It treats maintenance as a cycle in which the system is enhanced again and again.
 
 ## Iterative and evolutionary lifecycles {#sec-03-iterative}
 
-### Why a single pass is risky
+The models in this section repeat the development cycle, so that the team can discover mistakes and misunderstandings early. This is useful because late defects are expensive.
 
-The later a defect is found, the more it costs to correct (@fig-03-defect-cost). Fixing a problem after delivery is often 100 times as expensive as fixing it during requirements and design; for small, non-critical systems the factor is closer to 5 [@boehm2001, p. 135].
+### The cost of late defects
 
-![The cost of a late fix. Only the end points are reported; the lines between them are schematic [@boehm2001, p. 135].](figures/fig-03-defect-cost.svg){#fig-03-defect-cost width=85%}
+The later a defect is found, the more it costs to correct it (@fig-03-defect-cost). According to Boehm and Basili [-@boehm2001, p. 135], finding and fixing a problem after delivery is often 100 times as expensive as during requirements and design. For small, non-critical systems the factor is closer to 5.
 
-Handle these numbers with care. They are rules of thumb from empirical data, without a single sample behind them. The direction is what matters: A misunderstanding in a requirement costs a conversation today and a rebuild next year. Lifecycles differ in how early they bring such a defect to light. When requirements or technology are uncertain, a single pass brings it to light last.
+![The cost of correcting a defect, by the stage in which it is found. Only the end points are reported; the lines between them are schematic [@boehm2001, p. 135].](figures/fig-03-defect-cost.svg){#fig-03-defect-cost width=85%}
+
+Use these numbers with care. They are rules of thumb from empirical data, and no single sample is reported for them. The general direction is more important than the exact factor. A misunderstood requirement can be corrected in a conversation while the requirements are being discussed. After delivery, parts of the system may have to be rebuilt.
+
+Lifecycles differ in how early they reveal such a defect. If the whole system is built in one pass, a misunderstanding may be discovered only at the end, when it is most expensive. A single pass is therefore risky when the requirements or the technology are uncertain.
 
 ### The spiral model
 
-@boehm1988 put the uncertainty at the centre. His *spiral model* repeats a cycle of four activities at a growing scale (@fig-03-spiral), and *risk* drives the process: Each round first addresses what threatens the project most.
+The *spiral model* of @boehm1988 repeats a cycle of four activities, and each round is larger than the one before (@fig-03-spiral). In each round the team determines the objectives and alternatives, evaluates the alternatives and resolves risks, develops and verifies the next version, and plans the next round.
 
 ![The spiral model, simplified after @boehm1988.](figures/fig-03-spiral.svg){#fig-03-spiral width=85%}
 
-What a round produces depends on the risk. If nobody knows what users want, build a prototype. If nobody knows whether two systems can talk to each other, build that connection first, not the login page.
+The process is driven by *risk*, which means that each round first deals with what threatens the project most. If it is unclear what the users want, the team builds a prototype. If it is unclear whether two systems can exchange data, the team builds this connection before simple parts such as the login page.
 
 ### Prototyping
 
@@ -178,27 +189,27 @@ What a round produces depends on the risk. If nobody knows what users want, buil
 A prototype is an early, partial version of a system built to learn something. A throwaway prototype is discarded after it has served its purpose; an evolutionary prototype grows into the final system.
 :::
 
-People find it hard to describe what they need and easy to criticise what they see. A prototype gives them something to criticise. It is recommended where the requirements are still unstructured or the technology is new [@wieczorrek2011, p. 92].
+Prototypes are useful because people find it hard to describe what they need, but easy to comment on something they can see. Prototyping is recommended when the requirements are still unstructured or when the technology is new [@wieczorrek2011, p. 92].
 
 ![Throwaway and evolutionary prototyping.](figures/fig-03-prototyping.svg){#fig-03-prototyping width=80%}
 
-Decide which kind you are building *before* you build it. A throwaway prototype may be rough, because it will be deleted. An evolutionary prototype has to meet the quality requirements of the product from the start, which makes it more expensive.
+Decide which of the two kinds (@fig-03-prototyping) you are building before you start. A throwaway prototype may be rough, because only the knowledge gained from it is kept. An evolutionary prototype is more expensive, because it has to meet the quality requirements of the product from the beginning.
 
-With generative AI, this line gets blurred. A prototype that looks finished after an hour tempts everybody to keep it. In the vibe-coding sessions analysed by Sarkar and Drosos [-@sarkar2025, p. 94, five videos in depth], prototype and early production code seemed to run into each other. If your v0.1 is to become the product, it has to pass the product's tests.
+Generative AI makes it harder to keep the two kinds apart. A generated prototype can look finished after an hour, so the team may be tempted to keep it. Sarkar and Drosos [-@sarkar2025, p. 94, five videos in depth] observed in vibe-coding sessions that the line between prototype and early production code seemed to blur. If your version v0.1 is to become the final product, it has to pass the tests of the product.
 
 ### The Unified Process
 
-The *Unified Process* is an iterative lifecycle for object-oriented development, in which a system is built from objects that combine data and operations. It has four phases with a milestone at the end of each (@fig-03-unified-process).
+The *Unified Process* is an iterative lifecycle for object-oriented development, in which a system is built from objects that combine data and operations. It consists of the four phases inception, elaboration, construction and transition, and each phase ends with a milestone (@fig-03-unified-process).
 
 ![The Unified Process. White lines separate iterations; their number and the length of the phases are illustrative.](figures/fig-03-unified-process.svg){#fig-03-unified-process}
 
-The phases look predictive, but each of them can contain several iterations, and the main risks are tackled in the second phase, before most of the system is built. Its notation is the Unified Modeling Language (UML). The *Rational Unified Process* (RUP) is a commercial version.
+The phases look predictive. However, each phase can contain several iterations, and the team deals with the main risks in the second phase, before most of the system is built. The Unified Process uses the Unified Modeling Language (UML) as its notation. The *Rational Unified Process* (RUP) is a commercial version of it.
 
 ## Agile lifecycles and DevOps {#sec-03-agile-and-devops}
 
-Agile methods combine both dimensions: They iterate, and they deliver often. This section places them among the alternatives. Chapter 4 goes into depth.
+Agile methods repeat the development cycle and also deliver often. This section gives a short overview, and Chapter 4 explains agile development in detail.
 
-### The values
+### Agile values
 
 The Manifesto for Agile Software Development [@beck2001] states four pairs of values:
 
@@ -207,7 +218,7 @@ The Manifesto for Agile Software Development [@beck2001] states four pairs of va
 - **Customer collaboration** over contract negotiation
 - **Responding to change** over following a plan
 
-The word that is most often misread is *over*. The authors value the items on the right, too; they value those on the left more. "We are agile, so we do not document" is not in the manifesto.
+The word *over* is often misunderstood. The authors value the items on the right as well, but they value the items on the left more. The manifesto therefore does not say that an agile team needs no documentation.
 
 ### Scrum in brief
 
@@ -217,25 +228,21 @@ The word that is most often misread is *over*. The authors value the items on th
 Scrum is a lightweight framework in which a team delivers a usable increment in each sprint of one month or less. It defines three accountabilities, five events and three artefacts [@schwaber2020].
 :::
 
+You know the three accountabilities from Chapter 2: product owner, Scrum master and developers. The five events are the sprint itself, sprint planning, the daily scrum, the sprint review and the sprint retrospective. The three artefacts are the product backlog, which is the ordered list of work on the product, the sprint backlog with the work for the current sprint, and the increment (@fig-03-scrum).
+
 ![Scrum: The events of a sprint, with the product backlog as input and the increment as output.](figures/fig-03-scrum.svg){#fig-03-scrum width=85%}
 
-- **Accountabilities**: Product owner, Scrum master, developers
-- **Events**: Sprint, sprint planning, daily scrum, sprint review, sprint retrospective
-- **Artefacts**: Product backlog, sprint backlog, increment
-
-You may have learnt that everybody answers three questions in the daily scrum: What did I do yesterday, what will I do today, what is in my way? The Scrum Guide dropped them in 2020. The developers choose the structure of the 15 minutes themselves.
+You may have learnt that in the daily scrum everybody says what they did yesterday, what they will do today and what is in their way. The Scrum Guide removed these three questions in 2020. The developers now decide for themselves how to structure the 15 minutes.
 
 ### DSDM and Extreme Programming
 
-Two other agile methods are worth knowing for the ideas they contribute.
+This subsection describes two other agile methods. The *Dynamic Systems Development Method* (DSDM) covers complete projects. In DSDM, time and cost are fixed, quality is never compromised, and only the *scope* may change. The team therefore has to know which requirements it can leave out. For this purpose DSDM sorts the requirements with the *MoSCoW* method into must have, should have, could have, and won't have this time. Chapter 4 uses the same method to order the product backlog.
 
-The *Dynamic Systems Development Method* (DSDM) covers complete projects. It turns the triple constraint of Chapter 1 around: Time and cost are fixed, quality is never compromised, and the *scope* is what gives way. For this it sorts requirements by *MoSCoW*: Must have, should have, could have, and won't have this time. Chapter 4 uses this to order the product backlog.
-
-*Extreme Programming* (XP) is a set of engineering practices for small teams with rapidly changing requirements: Programming in pairs, writing the test before the code, and small, frequent releases [@cadle2008{}, Chapter 6].
+*Extreme Programming* (XP) is a set of engineering practices for small teams whose requirements change rapidly. The developers program in pairs, write the test before the code, and publish small releases at short intervals [@cadle2008{}, Chapter 6].
 
 ### DevOps and continuous delivery
 
-A sprint that ends with a finished increment helps nobody if the increment then waits three months for its release.
+If a team finishes an increment at the end of a sprint but releases it three months later, users have no benefit from it in the meantime. DevOps and continuous delivery address this problem.
 
 ::: {#def-03-devops}
 ## DevOps and continuous delivery
@@ -243,26 +250,28 @@ A sprint that ends with a finished increment helps nobody if the increment then 
 DevOps is a movement that puts culture first, above all effective collaboration between development and operations teams. Continuous delivery makes deployments a routine that can be performed on demand at any time [@humble2017].
 :::
 
-![A deployment pipeline: Every change takes the same way, and the feedback from operation starts the next change.](figures/fig-03-devops.svg){#fig-03-devops width=85%}
+Continuous delivery relies on two principles. The first is to work in *small batches*, because small changes that are released often lead to fast feedback. The second is *automation*, which means that automated tests run against every build. The steps from a change to its use in operation form a *deployment pipeline* (@fig-03-devops).
 
-Two principles carry it. *Small batches*: Small changes released often give fast feedback. *Automation*: Automated tests run against every build. Does this work only for websites? @humble2017 argues that it also works in regulated environments, for mainframes and for the firmware of printers. The biggest obstacles, in his view, are architecture and the culture of the organisation.
+![A deployment pipeline: Every change passes through the same steps, and the feedback from operation leads to the next change.](figures/fig-03-devops.svg){#fig-03-devops width=85%}
+
+@humble2017 argues that continuous delivery works in regulated environments, for mainframes and for the firmware of printers as well as for websites. In his view, the biggest obstacles are the architecture of the systems and the culture of the organisation.
 
 ### In the tool: The lifecycle in GitHub
 
-GitHub shows a lifecycle in miniature, once for every change (@fig-03-github).
+In GitHub, every single change goes through a small lifecycle from the requirement to the release (@fig-03-github).
 
 ![One change on its way from requirement to delivery in GitHub.](figures/fig-03-github.svg){#fig-03-github}
 
-1. An **issue** describes a bug, a task or a feature [@github-nd-a].
-2. A **branch** keeps the work apart from the main version while it is being built.
-3. A **pull request** proposes the change. Others review it, and automated checks run. If it says "Closes #12", issue 12 is closed when the change is merged [@github-nd-i; @github-nd-j].
-4. A **release** marks a version that can be deployed, with release notes [@github-nd-d].
+1. An **issue** describes the requirement, which can be a bug, a task or a new feature [@github-nd-a].
+2. The developer creates a **branch**, a separate copy in which the change is built without affecting the main version.
+3. A **pull request** proposes to add the change to the main version. Other people review it, and automated checks are run. If its text contains "Closes #12", issue 12 is closed automatically when the change is merged [@github-nd-i; @github-nd-j].
+4. A **release** marks a version that can be deployed and describes it in the release notes [@github-nd-d].
 
-Rules for the main branch can require a review and passed checks before anything is merged [@github-nd-c]. Those are exit criteria in the sense of @def-03-etvx, enforced by a tool instead of by good intentions.
+You can also set rules for the main branch, for example that a change may be merged only after a review and passed checks [@github-nd-c]. These rules are exit criteria in the sense of @def-03-etvx, and the tool enforces them.
 
 ## Choosing an approach {#sec-03-choosing}
 
-No lifecycle is best in general. The choice follows from the characteristics of the project.
+No lifecycle is best for all projects. The choice depends on the characteristics of the project, for which @tbl-03-criteria lists five criteria.
 
 ::: {#tbl-03-criteria}
 | Criterion | Favours predictive | Favours agile |
@@ -276,39 +285,39 @@ No lifecycle is best in general. The choice follows from the characteristics of 
 Criteria for choosing a lifecycle [after @kodukula2025, pp. 110-111].
 :::
 
-Go through @tbl-03-criteria line by line and write down the evidence for each answer. "The requirements are clear" is a claim; "the requirements are laid down in a regulation" is evidence. If all answers fall into one column, the choice is easy. Mixed answers point to an iterative or incremental lifecycle, or to a hybrid.
+Go through the table line by line and write down the evidence for each answer. For example, "the requirements are clear" is only a claim, whereas "the requirements are laid down in a regulation" is evidence. If all your answers are in the same column, the choice is easy. If they are divided between the two columns, consider an incremental or iterative lifecycle or a hybrid approach.
 
-### Hybrids, looked at more closely
+### Hybrid approaches
 
-Chapter 1 introduced hybrid approaches. What do they look like in practice? Reiff and Schlegel [-@reiff2022, pp. 49-55] reviewed 34 papers and found that not even the term is settled: 20 papers mean a mixture of agile and traditional methods, 14 mean agile elements inside a traditional method. They describe four models: Water-Scrum-Fall, Waterfall-Agile, the hybrid V model and Agile-Stage-Gate. The challenges they list: Skills in both methods, the choice of tools, communication where the two worlds meet, and extra reports.
+The hybrid approaches from Chapter 1 combine predictive and agile elements, but the literature uses the term in two ways. Reiff and Schlegel [-@reiff2022, pp. 49-55] reviewed 34 papers. In 20 of them, hybrid means a mixture of agile and traditional methods, while in the other 14 it means that agile elements are used inside a traditional method. The review describes four models: Water-Scrum-Fall, Waterfall-Agile, the hybrid V model and Agile-Stage-Gate. Their common pattern is traditional planning at the start, gates for governance and Scrum for the development. Hybrid approaches also bring challenges. The people involved need skills in both methods, tools have to be chosen, communication is difficult where the agile and the traditional parts meet, and additional reports have to be written.
 
-A survey of 556 practitioners shows where the mixture sits (@fig-03-hybrid). Risk management tends to be traditional, implementation agile, and quality management lies in between. The practices a team chooses shape this more than the name of its method does [@kuhrmann2022, sec. 4.3.1].
+A survey with 556 analysed responses shows that the degree of agility also differs between the disciplines of a project (@fig-03-hybrid). Risk management tends to be traditional, implementation tends to be agile, and quality management lies between the two. The practices a team chooses influence its agility more than the name of its method does [@kuhrmann2022, sec. 4.3.1].
 
 ![Degree of agility per discipline. The survey reports tendencies, so the figure shows three groups and no scores [@kuhrmann2022, data from 2017].](figures/fig-03-hybrid.svg){#fig-03-hybrid}
 
-So "Are we agile?" is the wrong question. Ask it for each discipline: How do we handle requirements, how do we test, how do we release, how do we report?
+When you plan a hybrid approach, you should therefore decide separately how you will handle requirements, testing, release and reporting.
 
-### When you buy instead of build
+### Buying a software package
 
-If the organisation buys a *commercial off-the-shelf* (COTS) package, the lifecycle shifts from building to selecting, configuring and integrating. The central question is who adapts to whom. Either the organisation changes its processes to fit the package, or the package is tailored to fit the organisation.
+An organisation can also buy a finished product, called a *commercial off-the-shelf* (COTS) package. The lifecycle then shifts from building to selecting, configuring and integrating. The central decision is whether the organisation changes its processes to fit the package or has the package tailored to fit its processes.
 
-Buying is usually quicker and cheaper than bespoke development. But extensive tailoring can cost more than building from scratch [@cadle2008{}, Chapter 6], and a package that changes how people work needs change management, the topic of Chapter 10.
+Buying is usually quicker and cheaper than developing a solution for one organisation. However, extensive tailoring can cost more than building the system from scratch [@cadle2008{}, Chapter 6]. If the organisation adapts its processes instead, people have to work in a new way, and the project needs change management, the topic of Chapter 10.
 
 ### Lightweight and heavyweight IT
 
-@bygstad2017 distinguishes two kinds of IT. *Heavyweight IT* is the world of the IT department: Large, integrated back-end systems run by professionals. *Lightweight IT* is the world of apps and sensors, often adopted by users themselves without asking the IT department. He argues that the two should be connected only loosely, in technology and in organisation.
+The kind of IT also influences the choice of a lifecycle. @bygstad2017 distinguishes two kinds. *Heavyweight IT* consists of large, integrated back-end systems that are run by the professionals of the IT department. *Lightweight IT* consists of apps and sensors, which users often adopt themselves without asking the IT department. Bygstad argues that the two should be connected only loosely, both in technology and in organisation.
 
-For the choice of a lifecycle we draw our own conclusion: Lightweight IT allows short release cycles, while heavyweight IT needs planned integration. Your course project is lightweight IT. A hospital record system is not.
+Our own conclusion is that lightweight IT allows short release cycles, while heavyweight IT needs planned integration. Your course project is lightweight IT, while a hospital record system is heavyweight IT.
 
 ## Building with generative AI {#sec-03-generative-ai}
 
-A large language model writes code the way it writes text: It predicts the next piece from the prompt, from the context it was given and from the patterns it learned in training. Two things follow.
+A large language model writes code in the same way as it writes text. It predicts the next piece from the prompt, from the context it was given and from the patterns it learned during training.
 
-*Context decides.* The model does not know your users, your constraints or your last three decisions unless you tell it. And *running is not the same as right.* Code that runs can still be wrong, insecure or inaccessible (@fig-03-llm-code).
+This has two consequences. First, the result depends on the context. The model does not know your users, your constraints or your earlier decisions unless you tell it about them. Second, code that runs can still be wrong, insecure or inaccessible, so you should accept it only after you have checked these points (@fig-03-llm-code).
 
-![Code that runs is not yet acceptable. It is accepted when it is correct, secure and accessible.](figures/fig-03-llm-code.svg){#fig-03-llm-code width=75%}
+![Generated code that runs is accepted only when it is also correct, secure and accessible.](figures/fig-03-llm-code.svg){#fig-03-llm-code width=75%}
 
-How often is generated code insecure? @pearce2025 gave GitHub Copilot 89 scenarios that invite security weaknesses, and about 40 % of the 1,689 resulting programs were vulnerable. This is not the rate you should expect on an ordinary day, because the scenarios were chosen to provoke errors. It does show that the tool does not protect you when it matters.
+@pearce2025 studied how often generated code is insecure. They gave GitHub Copilot 89 scenarios that invite security weaknesses, and about 40 % of the 1,689 resulting programs were vulnerable. Because the scenarios were chosen to provoke errors, you should not expect the same share in ordinary work. The study does show, however, that the tool does not reliably prevent such weaknesses.
 
 ### The PRIME model
 
@@ -316,67 +325,53 @@ Kodukula and Vinueza [-@kodukula2025, pp. 39-41] propose five steps for working 
 
 ![The PRIME model.](figures/fig-03-prime.svg){#fig-03-prime width=90%}
 
-- **Prepare**: Clarify the objective and collect the data. A *project input folder* with the project's documents gives the model its context [-@kodukula2025, pp. 47-48].
-- **Relay**: Pass the task to the model in clear, unambiguous prompts.
-- **Inspect**: Check facts, tone and fit against the objective.
-- **Modify**: Adjust the data or the prompt, or edit the output, and repeat.
-- **Execute**: A person decides on the final form and its use.
+1. **Prepare.** You clarify the objective and collect the data the model needs. A *project input folder* with the documents of the project gives the model its context [-@kodukula2025, pp. 47-48].
+2. **Relay.** You pass the task to the model in clear and unambiguous prompts.
+3. **Inspect.** You check whether the facts are correct and whether the tone and content fit the objective.
+4. **Modify.** You adjust the data or the prompt, or you edit the output yourself, and repeat this as often as necessary.
+5. **Execute.** A person decides on the final form of the result and on how it is used.
 
-*Inspect* and *modify* carry the weight, because this is where invented content has to be found. PRIME is a small process model, and *inspect* is its validation step.
+The steps *inspect* and *modify* need the most attention, because there you have to find and correct content that the model has invented. In terms of the ETVX pattern, *inspect* is the validation step.
 
-### What changes in the work
+### How the work of developers changes
 
-Chapter 1 described vibe coding as a cycle of prompting, reviewing, accepting or rejecting, testing and refining (@fig-03-vibe-workflow).
+Chapter 1 described vibe coding as a cycle in which a person prompts the model, reviews the result, accepts or rejects it, tests it and then refines the prompt (@fig-03-vibe-workflow).
 
 ![The workflow observed in vibe-coding videos [@sarkar2025, p. 95, five videos analysed in depth].](figures/fig-03-vibe-workflow.svg){#fig-03-vibe-workflow width=85%}
 
-Two small studies suggest what this does to the work:
+Two small studies suggest how this changes the work of developers. In an experiment by @weber2024, 24 participants solved short Python exercises of 15 minutes. With an AI assistant they implemented about 65 % more requirements per minute than with web search alone, and there was no significant difference in the correctness or maintainability of the code. The second study observed 49 programming sessions in two agile teams at SpareBank 1 Utvikling. The developers in these teams wrote less code and reviewed more [@stray2025, pp. 7384, 7387].
 
-- **Building got faster.** In an experiment with 24 participants, those who used an AI assistant implemented about 65 % more requirements per minute than with web search alone. There was no significant difference in correctness or maintainability. The tasks were short Python exercises of 15 minutes [@weber2024].
-- **Work moved from writing to reviewing.** In two agile teams at SpareBank 1 Utvikling, observed in 49 programming sessions, developers wrote less code and reviewed more [@stray2025, pp. 7384, 7387].
-
-If these findings hold more widely, the bottleneck moves from building to reviewing, testing and deciding. Whatever lifecycle you choose, plan time for them.
+If these findings also apply more widely, the speed of a project will no longer be limited by writing code but by reviewing, testing and deciding. Plan time for these activities, whichever lifecycle you choose.
 
 ## In practice: HealthCare.gov {#sec-03-in-practice}
 
-HealthCare.gov is the website of the United States federal government on which people buy health insurance. It went live on 1 October 2013, for everybody at once. The first outages came within two hours. On the first day, six people managed to choose a plan [@oig2016, p. 32].
+HealthCare.gov is the website of the United States federal government on which people can buy health insurance. It was opened to all users at once on 1 October 2013. The first outages occurred within two hours, and on the first day only six people managed to choose a plan [@oig2016, p. 32]. Two audit reports explain how this happened (@fig-03-healthcare-launch).
 
 ![HealthCare.gov from the contracts to the repair [@gao2014; @oig2016]. Not to scale.](figures/fig-03-healthcare-launch.svg){#fig-03-healthcare-launch}
 
-What had happened? Two audit reports tell the story.
+The first problem was the *requirements*. The main contracts were awarded in September 2011, before the requirements were final. The estimated cost of the marketplace system behind the website later rose from 56 million to more than 209 million US dollars [@gao2014, pp. 13, 19]. The *approach* was a further risk, because the responsible agency worked in an iterative, agile way that was new to it [@gao2014, p. 16].
 
-**Requirements.** The main contracts were awarded in September 2011, before the requirements were final. The estimated cost of the marketplace system rose from 56 million to more than 209 million US dollars [@gao2014, pp. 13, 19].
+The next problem was the *integration*. The parts of the system arrived too late for a full test from end to end. As the inspectors were told, "You can't test what is not built" [@oig2016, p. 27].
 
-**Approach.** The agency used an iterative, agile approach that was new to it [@gao2014, p. 16].
+The last problem was the *release*. A load test five days before the launch showed that the system could handle far fewer users than planned. Even so, the managers held no formal discussion about a delay, and some staff wrongly believed that the date was fixed by law [@oig2016, pp. 28-29]. On the first day 250,000 people used the site at the same time, which was five times as many as expected. It took about two months of repair before the site was available for more than 90 % of the time.
 
-**Integration.** The parts arrived too late for a full end-to-end test. "You can't test what is not built", the inspectors were told [@oig2016, p. 27].
-
-**Release.** A load test five days before the launch showed that the system could carry far fewer users than planned. The managers held no formal discussion about a delay; some staff wrongly believed that the date was fixed by law [@oig2016, pp. 28-29].
-
-On the first day, 250,000 people used the site at the same time, five times as many as expected.
-
-It took about two months of repair before the site was available more than 90 % of the time. Then came the more interesting part. For the second enrolment period, starting on 15 November 2014, the agency changed the way it worked [@oig2016, pp. 46-52]:
-
-- **Prioritisation**: In a meeting of three days, managers cut about half of the requested items.
-- **Code freeze**: After 7 October, only errors found in testing were corrected. Nothing new was added.
-- **Soft launch**: The new application was first used in September, by people who enrolled outside the main period.
-- **Contingency**: When a new account system was not ready in time, a re-engineered existing one took its place.
+The agency then changed the way it worked for the second enrolment period, in which people could again choose a plan and which started on 15 November 2014 [@oig2016, pp. 46-52]. In a meeting of three days, managers set priorities and cut about half of the requested items. There was also a *code freeze*, which means that after 7 October nothing new was added and only errors found in testing were corrected. The new application had a *soft launch*, in which only a part of the users worked with it at first, namely people who enrolled in September, outside the main period. Finally, the agency had a contingency plan. When a new account system was not ready in time, a re-engineered existing system took its place.
 
 ![Median time to log in, first and second enrolment period [@oig2016, p. 51, sample size not reported].](figures/fig-03-healthcare-second.svg){#fig-03-healthcare-second}
 
-The second period ran without a system outage. Look at what changed and what did not. The date was still fixed. What gave way this time was the scope.
+The second period ran without a system outage, and the median time to log in was much shorter than in the first (@fig-03-healthcare-second). The date was fixed again, but this time the agency reduced the scope.
 
-It would be too easy to put this down to one method. The system was *built* in iterations but *integrated, tested and released* in one go. The iterations could not deliver their main benefit, which is to find out early.
+It would be too simple to explain the failure of the first launch by the development method alone. The system was *built* in iterations, but it was *integrated, tested and released* in one step at the end. The main advantage of iterations, which is that problems are found early, was therefore lost.
 
 ## What to remember {#sec-03-what-to-remember}
 
-- The development lifecycle sits inside the project lifecycle. A process model adds activities, roles, products and review points.
-- Entry and exit criteria decide when an activity may start and when it is finished.
-- Predictive lifecycles plan up front and deliver at the end; incremental delivery keeps the plan but delivers in parts.
-- Iterative and evolutionary lifecycles repeat the cycle to learn early, because late defects are expensive.
-- Agile methods iterate and deliver often; DevOps and continuous delivery make the release a routine.
-- Choose by requirements, environment, delivery, customer and regulation. Hybrids set the mixture for each discipline.
-- In two small studies, developers with AI built faster, wrote less code and reviewed more. Plan time for reviewing.
+- The development lifecycle is part of the project lifecycle. A process model adds activities, roles, products and review points to a lifecycle.
+- Entry criteria must be met before an activity starts, and exit criteria must be met before it ends.
+- Predictive lifecycles plan at the start and deliver at the end. Incremental delivery also plans the whole system at the start but delivers it in parts.
+- Iterative and evolutionary lifecycles repeat the development cycle to find defects early, because late defects are expensive.
+- Agile methods repeat the cycle and deliver often. DevOps and continuous delivery make releases a routine.
+- The choice of a lifecycle depends on the requirements, the environment, the delivery, the customer and regulation. In a hybrid approach, the degree of agility can differ between disciplines.
+- In two small studies, developers who used AI implemented requirements faster, or wrote less code and reviewed more. Plan enough time for reviewing.
 
 ## Self-check {#sec-03-self-check .unnumbered}
 
@@ -470,15 +465,16 @@ A commentator writes: "HealthCare.gov failed because the agency used an agile me
 
 ## Related milestone {#sec-03-related-milestone .unnumbered}
 
-**Milestone 3: Lifecycle and prototype.** Choose the lifecycle for your product, justify it, and build a first prototype.
+**Milestone 3: Lifecycle and prototype.** Choose the lifecycle for your product, justify the choice and build a first prototype. Your submission contains four parts:
 
-- **Choice**: Your development lifecycle inside the fixed milestones, justified against the criteria
-- **Comparison**: Why it fits better than at least one alternative
-- **Prototype v0.1**: One HTML file, or a clickable mockup or low-code prototype; no personal data
-- **Log**: Start the prompt and decision log in the group's shared Word document, with tool, prompt, output and your decision
-- **Recommended**: Compare with the two most plausible alternatives, and label prototype v0.1 as a prototype
+- the development lifecycle you will use between the fixed milestones, justified against the criteria in @tbl-03-criteria
+- a comparison that explains why this lifecycle fits better than at least one alternative
+- prototype v0.1, which is one HTML file, a clickable mockup or a low-code prototype, and which contains no personal data
+- the beginning of the prompt and decision log in the group's shared Word document, with the tool, the prompt, the output and your decision for each entry
 
-Upload the text and the prototype to Canvas by the deadline set there. The lifecycle goes into section 4 of the project proposal, the prototype and the log into the appendix.
+We also recommend that you compare your choice with the two most plausible alternatives and that you label version v0.1 clearly as a prototype.
+
+Upload the text and the prototype to Canvas by the deadline set there. The description of the lifecycle becomes section 4 of the project proposal, and the prototype and the log go into the appendix.
 
 ## Glossary terms introduced {#sec-03-glossary .unnumbered}
 
