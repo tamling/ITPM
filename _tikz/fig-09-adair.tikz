@@ -1,0 +1,12 @@
+% BU5300_Lecture9_v1.8.tex: Action-centred leadership
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania,opacity=0.2] (0,0.3) circle (0.65);
+    \fill[kgrey,opacity=0.16] (-0.45,-0.35) circle (0.65);
+    \fill[kristiania,opacity=0.10] (0.45,-0.35) circle (0.65);
+    \node[font=\scriptsize\bfseries] at (0,0.62) {task};
+    \node[font=\scriptsize\bfseries] at (-0.7,-0.6) {team};
+    \node[font=\scriptsize\bfseries] at (0.75,-0.6) {individual};
+    \node[ktiny,anchor=west] at (1.4,0.55) {Define tasks, plan, allocate, monitor quality};
+    \node[ktiny,anchor=west] at (1.4,-0.45) {Develop, recognise, balance group and own needs};
+    \node[ktiny,anchor=east] at (-1.25,-0.45) {Build team spirit, set standards, communicate};
+  \end{tikzpicture}

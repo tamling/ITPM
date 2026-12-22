@@ -1,0 +1,10 @@
+% BU5300_Lecture9_v1.8.tex: How many test users
+\begin{tikzpicture}
+    \begin{axis}[width=8.4cm,height=2.5cm,xmin=0,xmax=15,ymin=0,ymax=100,axis lines*=left,
+      xtick={0,5,10,15},ytick={0,50,100},tick label style={font=\tiny},
+      xlabel={test users},ylabel={problems found (\%)},label style={font=\tiny}]
+      \addplot[kristiania,very thick,domain=0:15,samples=61] {100*(1-(1-0.31)^x)};
+      \draw[kgrey,dashed] (axis cs:5,0) -- (axis cs:5,84.4) -- (axis cs:0,84.4);
+      \node[kdot=6pt] at (axis cs:5,84.4) {}; \node[font=\tiny,text=kristiania,anchor=north west] at (axis cs:5.2,82) {84\,\%};
+    \end{axis}
+  \end{tikzpicture}

@@ -1,0 +1,14 @@
+% BU5300_Lecture9_v1.8.tex: Psychological safety
+\begin{tikzpicture}[font=\scriptsize]
+    \node[circle,fill=kristiania,text=white,minimum size=1.25cm,align=center,font=\tiny\bfseries] (ps) at (0,0) {psychological\\safety};
+    \node[ktiny,anchor=east] at (-1.3,0.95) {\textbf{antecedents} (2023, n = 365)};
+    \foreach \t/\d/\c [count=\i] in {no blame/kristiania/ink,collective decisions/kristiania/ink,openness/kristiania/ink,leader ownership/kristiania/ink,team autonomy/kgrey!40/kgrey!70,slack time/kgrey!40/kgrey!70,engineering practices such as test automation/kgrey!40/kgrey!70}{
+      \node[circle,fill=\d,inner sep=0pt,minimum size=3.5pt] at (-1.4,0.96-\i*0.24) {};
+      \node[klab,font=\tiny,anchor=east,text=\c] at (-1.5,0.96-\i*0.24) {\t};}
+    \draw[arr] (-1.25,0) -- (ps.west);
+    \node[ktiny,anchor=west] at (1.3,0.83) {\textbf{behaviours} (2024, n = 423)};
+    \foreach \t [count=\i] in {admitting mistakes,joint problem solving,helping each other,speaking up about quality problems,learning from mistakes,quality initiatives}{
+      \node[kdot=3.5pt] at (1.4,0.84-\i*0.24) {};
+      \node[klab,font=\tiny,anchor=west] at (1.5,0.84-\i*0.24) {\t};}
+    \draw[arr] (ps.east) -- (1.25,0);
+  \end{tikzpicture}

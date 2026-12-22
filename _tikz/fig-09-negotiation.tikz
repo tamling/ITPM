@@ -1,0 +1,13 @@
+% BU5300_Lecture9_v1.8.tex: Principled negotiation
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania!8] (-2.9,-1.5) rectangle (2.9,0);
+    \draw[kgrey,dashed] (-2.9,0) -- (2.9,0);
+    \fill[white,draw=kgrey] (-0.9,0) -- (0,0.8) -- (0.8,0) -- cycle;
+    \fill[gray!12,draw=kgrey] (-0.9,0) -- (0.8,0) -- (2.2,-0.75) -- (0.6,-1.42) -- (-2.0,-1.05) -- cycle;
+    \node[ktiny,text=ink] at (-0.03,0.2) {position};
+    \node[ktiny,text=ink] at (0.1,-0.62) {interests: Needs, concerns, fears};
+    \node[ktiny,anchor=west,text=ink] at (3.1,0.35) {Position of the disability group: "Every route is checked on site"};
+    \node[ktiny,anchor=west,text=ink] at (3.1,-0.25) {Interest of the disability group: Wheelchair users can rely on a route};
+    \node[ktiny,anchor=west,text=ink] at (3.1,-0.55) {Interest of the project group: A feasible workload};
+    \node[ktiny,anchor=west,text=kristiania] at (3.1,-1.0) {Option for both: Users report barriers; checked routes are marked};
+  \end{tikzpicture}

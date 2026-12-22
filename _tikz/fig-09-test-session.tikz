@@ -1,0 +1,10 @@
+% BU5300_Lecture9_v1.8.tex: Planning a usability test
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \a/\b/\c in {90/60/kristiania!25,60/-150/kristiania!70,-150/-210/kristiania!45,-210/-270/kristiania!15}{
+      \fill[\c,draw=white,thick] (0,0) -- (\a:0.85) arc (\a:\b:0.85) -- cycle;}
+    \fill[white] (0,0) circle (0.35); \node[font=\tiny\bfseries] at (0,0) {60 min};
+    \node[ktiny,anchor=west] at (0.55,0.82) {briefing, consent: 5 min};
+    \node[ktiny,anchor=west] at (0.95,-0.25) {tasks with think-aloud: 35 min};
+    \node[ktiny,anchor=east] at (-0.92,-0.45) {questionnaire: 10 min};
+    \node[ktiny,anchor=east] at (-0.92,0.45) {debriefing: 10 min};
+  \end{tikzpicture}

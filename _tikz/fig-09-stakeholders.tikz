@@ -1,0 +1,15 @@
+% BU5300_Lecture9_v1.8.tex: What a stakeholder is
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \a in {90,45,0,-45,-90,-135,180,135}{\draw[kguide] (0,0) -- ({1.6*cos(\a)},{0.45*sin(\a)});}
+    \node[circle,fill=kristiania,text=white,minimum size=0.85cm,font=\tiny\bfseries] at (0,0) {project};
+    \foreach \a/\t/\c in {90/sponsor/kristiania,45/end users/kgrey,0/team/kristiania,-45/operations/kristiania,-90/supplier/kgrey,-135/regulator/kgrey,180/media/kgrey,135/community/kgrey}{
+      \pgfmathsetmacro{\px}{2.1*cos(\a)} \pgfmathsetmacro{\py}{0.75*sin(\a)}
+      \kperson{\px,\py-0.18}{\c}{0.55}
+      \pgfmathsetmacro{\cx}{cos(\a)}
+      \ifdim\cx pt>0.3pt \node[ktiny,anchor=west] at (\px+0.18,\py) {\t};
+      \else\ifdim\cx pt<-0.3pt \node[ktiny,anchor=east] at (\px-0.18,\py) {\t};
+      \else\ifdim\py pt>0pt \node[ktiny,anchor=south] at (\px,\py+0.12) {\t};
+      \else \node[ktiny,anchor=north] at (\px,\py-0.22) {\t};\fi\fi\fi}
+    \node[ktiny,anchor=west,text=kristiania] at (3.4,0.25) {internal};
+    \node[ktiny,anchor=west] at (3.4,-0.05) {external};
+  \end{tikzpicture}

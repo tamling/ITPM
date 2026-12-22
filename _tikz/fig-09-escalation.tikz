@@ -1,0 +1,12 @@
+% BU5300_Lecture9_v1.8.tex: How conflicts escalate
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \i in {1,...,9}{
+      \ifnum\i<4 \def\c{riskLow!75}\else\ifnum\i<7 \def\c{riskMod!80}\else\def\c{riskCrit!75}\fi\fi
+      \pgfmathsetmacro{\x}{(\i-1)*1.08} \pgfmathsetmacro{\h}{1.15-(\i-1)*0.11}
+      \fill[\c] (\x,0) rectangle (\x+1.0,\h);
+      \node[font=\tiny\bfseries,text=ink,anchor=north] at (\x+0.5,\h-0.02) {\i};}
+    \foreach \x/\t in {1.58/win-win,4.82/win-lose,8.06/lose-lose}{
+      \draw[kgrey] (\x-1.56,-0.08) -- (\x-1.56,-0.14) -- (\x+1.56,-0.14) -- (\x+1.56,-0.08);
+      \node[klab,anchor=north] at (\x,-0.16) {\t};}
+    \draw[arr,kgrey] (0.4,1.4) -- (9.4,0.5) node[pos=0.55,above,sloped,ktiny]{escalation};
+  \end{tikzpicture}

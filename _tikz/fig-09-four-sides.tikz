@@ -1,0 +1,11 @@
+% BU5300_Lecture9_v1.8.tex: Every message has four sides
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania!10,draw=kristiania,thick] (-1.15,-0.42) rectangle (1.15,0.42);
+    \node[font=\scriptsize\itshape,align=center,text=ink] at (0,0) {"The route search\\fails again."};
+    \node[klab,anchor=south] at (0,0.46) {\textbf{Factual information:} The route search fails};
+    \node[klab,anchor=north] at (0,-0.46) {\textbf{Relationship:} You do not test your code};
+    \node[klab,anchor=east,align=right] at (-1.25,0) {\textbf{Self-revelation:}\\I am under time pressure};
+    \node[klab,anchor=west,align=left] at (1.25,0) {\textbf{Appeal:}\\Fix it before the demo};
+    \kperson{-5.0,-0.2}{kristiania}{1.0} \node[ktiny,anchor=north] at (-5.0,-0.25) {tester (sender)};
+    \kperson{5.0,-0.2}{kgrey}{1.0} \node[ktiny,anchor=north] at (5.0,-0.25) {developer (receiver)};
+  \end{tikzpicture}

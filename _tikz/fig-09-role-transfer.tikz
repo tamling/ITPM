@@ -1,0 +1,15 @@
+% BU5300_Lecture9_v1.8.tex: Leadership in agile teams
+\begin{tikzpicture}[font=\scriptsize]
+    \kperson{0,0}{kristiania}{1.15}
+    \node[ktiny,text=kristiania,anchor=north] at (0,-0.04) {Scrum master};
+    \node[ktiny,anchor=south west] at (0.38,0.72) {stayed};
+    \node[klab,anchor=north west,align=left,text=kristiania] at (0.38,0.72) {moderator\\protector};
+    \draw[arr,very thick] (1.95,0.3) -- (4.05,0.3);
+    \node[ktiny,anchor=south] at (3.0,0.36) {7 of 9 roles};
+    \node[ktiny,anchor=north] at (3.0,0.24) {as the team matures};
+    \kperson{4.55,0}{kgrey}{1.0} \kperson{4.95,0}{kgrey}{1.0} \kperson{5.35,0}{kgrey}{1.0}
+    \node[ktiny,anchor=north] at (4.95,-0.04) {team};
+    \node[ktiny,anchor=south west] at (5.8,0.72) {taken over};
+    \node[klab,anchor=north west,align=left] at (5.8,0.72) {method champion\\disciplinizer on equal terms\\coach\\change agent};
+    \node[klab,anchor=north west,align=left] at (9.6,0.72) {helicopter\\knowledge enabler\\networker};
+  \end{tikzpicture}
