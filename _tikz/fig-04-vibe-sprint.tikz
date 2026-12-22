@@ -1,0 +1,12 @@
+% BU5300_Lecture4_v1.8.tex: Vibe coding in a sprint
+\begin{tikzpicture}[font=\scriptsize,scale=0.8]
+    \node[klab,font=\scriptsize\bfseries,text=kristiania] at (0,0) {one\\story};
+    \foreach \a/\n in {90/p,0/g,-90/t,180/r}{\node[kdot=8pt] (\n) at (\a:0.68) {};}
+    \foreach \u/\v in {p/g,g/t,t/r,r/p}{\draw[carr=30,shorten >=3pt,shorten <=3pt] (\u) to (\v);}
+    \node[klab,anchor=south west] at (0.08,0.76) {prompt};
+    \node[klab,anchor=west] at (0.9,0) {generated code};
+    \node[klab,anchor=north east] at (-0.12,-0.76) {test against the criteria};
+    \node[klab,anchor=east] at (-0.9,0) {Fail: Refine the prompt};
+    \draw[arr] (-1.45,0.95) -- (-0.14,0.72); \node[klab,anchor=east] at (-1.5,0.95) {story + criteria};
+    \draw[arr] (0.12,-0.74) -- (1.25,-0.95); \node[klab,anchor=west,text=kristiania] at (1.3,-0.95) {\textbf{Pass: Accept}};
+  \end{tikzpicture}

@@ -1,0 +1,82 @@
+# Questions file for chapters/04-agile-development.qmd.
+# Content matches the chapter's Self-check section and the answer key in
+# answers/ (same numbering). DRAFT for review by the lecturer.
+quiz_title: "Chapter 04 - Self-check"
+chapter: 04-agile-development
+
+questions:
+  - id: q1
+    type: mcq
+    section: sec-04-scrum
+    difficulty: basic
+    text: "Marketing wants a new map, the tourist offices want opening hours. Both want their function first. Who decides the order in Scrum?"
+    options:
+      - "The Scrum master, because an impediment has to be removed"
+      - "The product owner, who orders the product backlog"
+      - "The developers, who select the items for the sprint"
+      - "The two departments, by a vote at the sprint review"
+    correct: 2
+
+  - id: q2
+    type: mcq
+    section: sec-04-scrum
+    difficulty: basic
+    text: "On the last day of the sprint, a story works on the developer's laptop but does not meet the Definition of Done. What happens?"
+    options:
+      - "The team presents it at the sprint review and points out what is missing"
+      - "The sprint is extended until the story is finished"
+      - "The team relaxes the Definition of Done for this story"
+      - "The story returns to the product backlog and is not presented"
+    correct: 4
+
+  - id: q3
+    type: mcq
+    section: sec-04-lean-and-kanban
+    difficulty: basic
+    text: "On a Kanban board, \"doing\" has a limit of three and \"test\" a limit of two. Both columns are full. A developer has just finished a card in \"doing\". What should the developer do?"
+    options:
+      - "Leave the card where it is and help to get a card out of \"test\""
+      - "Move the card to \"test\", because it is finished"
+      - "Start a new card, so that no time is lost"
+      - "Move the card straight to \"done\""
+    correct: 1
+
+  - id: q4
+    type: mcq
+    section: sec-04-backlog
+    difficulty: basic
+    text: "Team A completes 30 story points per sprint, team B completes 20. What follows from this?"
+    options:
+      - "Team A is 50 % more productive than team B"
+      - "The two teams together can plan 50 points per sprint"
+      - "Nothing about which team achieves more, because each team sizes on its own scale"
+      - "Team B should estimate more generously"
+    correct: 3
+
+  - id: q5
+    type: applied
+    section: sec-04-backlog
+    difficulty: basic
+    text: "Explain the difference between acceptance criteria and the Definition of Done. Give one example of each for the STN app."
+    sample_answer: "Acceptance criteria belong to one user story and say what this story must do, for example: For a route with five steps, the screen reader reads all five steps in order. The Definition of Done applies to every increment and describes the quality all work must have, for example: Tested by a person who did not build it, and usable with the keyboard. A story is finished when it meets both."
+
+  - id: q6
+    type: applied
+    section: sec-04-backlog
+    difficulty: applied
+    text: "A team has completed 16, 20, 18 and 22 points in its last four sprints. The backlog holds 95 points. The sponsor asks: \"How many sprints do you still need?\" Compute the average velocity and the forecast, give a range, and name one reason why the forecast may turn out wrong."
+    sample_answer: "Average velocity 76 / 4 = 19 points. Forecast 95 / 19 = 5 sprints. Range 95 / 22 = 4.3 to 95 / 16 = 5.9, so five sprints, perhaps six. Reasons: The backlog may grow, points may change, four sprints are a small basis, capacity varies."
+
+  - id: q7
+    type: applied
+    section: sec-04-backlog
+    difficulty: applied
+    text: "A group has written: \"As a user, I want a good search.\" Name two problems of this story. Rewrite it for the STN app and add two acceptance criteria, one about accessibility."
+    sample_answer: "Problems: The role is empty, the benefit is missing, and good cannot be tested. Example: As a visitor who does not know the city, I want to search for a place by its name, so that I can start a route to it. Criteria: (1) If I type the first letters, the app lists the matching places; if there is no match, it says so. (2) The search field and the results can be used with the keyboard alone and are read out by a screen reader."
+
+  - id: q8
+    type: applied
+    section: sec-04-in-practice
+    difficulty: applied
+    text: "A consultant writes: \"NAV introduced Kanban. As a result, it went from 45 to 173 teams and from fewer than 50 to as many as 1,000 deployments a week. This proves that Kanban makes organisations more productive.\" Use the case to name three problems with this statement."
+    sample_answer: "Three of: The numbers of teams count different things in 2019 and 2021. Kanban is reported for one team, not for all of NAV. In-house development, product teams, responsibility and budgets changed at the same time. Deployments show how often NAV delivers, not productivity or benefit. The benefits of the one team were reported in four interviews, not measured."

@@ -1,0 +1,6 @@
+% BU5300_Lecture4_v1.8.tex: User stories
+\begin{tikzpicture}[font=\scriptsize]
+    \node[flowfill,text width=5.4cm,minimum height=1cm,align=left,execute at begin node=\hyphenpenalty10000] (s) at (0,0) {\textbf{Story}: As a visitor who uses a screen reader, I want the route steps read out in order, so that I can follow the route without the map.};
+    \node[flow,fill=gray!6,text width=5.4cm,minimum height=1cm,align=left,execute at begin node=\hyphenpenalty10000] (c) at (6.2,0) {\textbf{Criterion}: For a route with five steps, the screen reader reads all five steps in order, with distances.};
+    \draw[arr] (s)--(c);
+  \end{tikzpicture}

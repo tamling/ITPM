@@ -1,0 +1,26 @@
+% BU5300_Lecture4_v1.8.tex: In the tool: Backlog and sprint in Jira
+\begin{tikzpicture}[font=\scriptsize]
+    % backlog view: planned sprint and backlog
+    \draw[kgrey!60,rounded corners=2pt] (0,-0.07) rectangle (5.0,1.62);
+    \node[klab,font=\tiny\bfseries,anchor=north west] at (0.08,1.6) {Sprint 3 (planned)};
+    \node[pill,font=\tiny,inner sep=1.2pt,anchor=north east] at (4.92,1.56) {Start sprint};
+    \foreach \y/\t/\p in {1.12/{story: Read route steps aloud}/5,0.86/{story: Step-free route}/8}{
+      \node[chip,font=\tiny,minimum width=3.6cm,minimum height=0.22cm,inner sep=1pt,anchor=west,align=left] at (0.12,\y) {\t};
+      \node[circle,fill=kgrey!25,font=\tiny,inner sep=0.5pt,minimum size=0.25cm] at (4.65,\y) {\p};}
+    \node[klab,font=\tiny\bfseries,anchor=west] at (0.08,0.6) {Backlog};
+    \foreach \y/\t/\p in {0.36/{story: Search a place}/3,0.12/{story: Save a route}/2}{
+      \node[flow,draw=kgrey!60,fill=white,font=\tiny,minimum width=3.6cm,minimum height=0.2cm,inner sep=1pt,anchor=west,align=left,thin] at (0.12,\y) {\t};
+      \node[circle,fill=kgrey!25,font=\tiny,inner sep=0.5pt,minimum size=0.25cm] at (4.65,\y) {\p};}
+    \draw[arr] (3.95,0.36) to[bend right=40] (3.95,0.84);
+    % start dialog
+    \draw[arr] (5.1,1.4) -- (5.6,1.4);
+    \node[flow,fill=gray!6,font=\tiny,align=left,text width=2.0cm,minimum height=0.5cm,anchor=north west,thin] at (5.7,1.62) {\textbf{Start sprint}: Name, start and end date, sprint goal (optional in Jira, required in Scrum)};
+    \draw[arr] (8.1,1.4) -- (8.6,1.4);
+    % active sprint board
+    \foreach \x/\c in {8.7/To Do,10.05/In Progress,11.4/Done}{
+      \draw[kgrey!60,fill=gray!6] (\x,0.2) rectangle (\x+1.25,1.62);
+      \node[font=\tiny\bfseries,anchor=north] at (\x+0.625,1.6) {\c};}
+    \foreach \x/\y in {8.75/1.15,8.75/0.88,10.1/1.15,11.45/1.15}{\node[chip,minimum width=1.15cm,minimum height=0.2cm,inner sep=0pt,anchor=west] at (\x,\y) {};}
+    \node[ktiny,anchor=north] at (10.6,0.18) {active sprint};
+    \node[ktiny,anchor=north] at (2.5,-0.09) {backlog view: Rank and plan by drag and drop; estimates in grey};
+  \end{tikzpicture}

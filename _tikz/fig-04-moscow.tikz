@@ -1,0 +1,11 @@
+% BU5300_Lecture4_v1.8.tex: Ordering the backlog
+\begin{tikzpicture}[font=\scriptsize,x=0.125cm]
+    \foreach \a/\b/\c/\t/\p in {0/38/kristiania/must have/38,38/62/kristiania!55/should have/24,62/78/kristiania!25/could have/16,78/87/gray!18/won't have/9}{
+      \fill[\c,draw=white,thick] (\a,0) rectangle (\b,0.62);
+      \ifnum\a<40 \node[font=\tiny,text=white,align=center] at ({(\a+\b)/2},0.31) {\textbf{\t}\\\p\ points};
+      \else \node[font=\tiny,text=ink,align=center] at ({(\a+\b)/2},0.31) {\textbf{\t}\\\p\ points};\fi}
+    \draw[ink,thick,dashed] (64.8,-0.1) -- (64.8,0.78);
+    \node[ktiny,anchor=south] at (64.8,0.76) {budget: Three sprints at 21.6 points each};
+    \node[ktiny,anchor=north] at (32.4,-0.08) {delivered within the budget};
+    \node[ktiny,anchor=north] at (75.9,-0.08) {left out};
+  \end{tikzpicture}

@@ -1,0 +1,209 @@
+::: {#exr-04-accountabilities-interactive}
+## Who does what, interactive
+
+Sort each task to the accountability it belongs to in Scrum. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "p",
+   "label": "Product owner"
+  },
+  {
+   "id": "s",
+   "label": "Scrum master"
+  },
+  {
+   "id": "d",
+   "label": "Developers"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Ordering the product backlog",
+   "b": "p"
+  },
+  {
+   "t": "Proposing how the next sprint can add value",
+   "b": "p"
+  },
+  {
+   "t": "Coaching the team",
+   "b": "s"
+  },
+  {
+   "t": "Removing impediments",
+   "b": "s"
+  },
+  {
+   "t": "Selecting the items for the sprint",
+   "b": "d"
+  },
+  {
+   "t": "Breaking the items down into work of one day or less",
+   "b": "d"
+  }
+ ],
+ "explain": "The product owner decides the order and proposes the value of the sprint. The developers decide how much they take on and plan the work. The Scrum master coaches the team and removes impediments.",
+ "ref": "sec-04-scrum",
+ "reflabel": "Scrum in depth"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-04-sprint-interactive}
+## From backlog to improvement, interactive
+
+Put the steps of one sprint in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Define the sprint goal",
+  "Select items from the product backlog",
+  "Plan the work for the selected items",
+  "Build an increment that meets the Definition of Done",
+  "Inspect the product with the stakeholders",
+  "Inspect how the team worked and choose improvements"
+ ],
+ "explain": "Sprint planning answers why, what and how, in this order. The work follows. The sprint review inspects the product, and the retrospective inspects the way of working.",
+ "ref": "sec-04-scrum",
+ "reflabel": "Scrum in depth",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-04-points-interactive}
+## What story points can do, interactive
+
+Select every statement that is correct. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "An item with 5 points is larger than an item with 3 points of the same team",
+   "ok": true
+  },
+  {
+   "t": "Velocity is the number of story points a team completes per sprint",
+   "ok": true
+  },
+  {
+   "t": "78 points at an average velocity of 21.6 need about four sprints",
+   "ok": true
+  },
+  {
+   "t": "An item with 5 points takes five hours",
+   "ok": false
+  },
+  {
+   "t": "The velocities of two teams can be added to plan a joint release",
+   "ok": false
+  },
+  {
+   "t": "A team that raises its velocity delivers more value in any case",
+   "ok": false
+  }
+ ],
+ "explain": "Points compare the items of one team; they are not hours, and two teams size on two scales. 78 / 21.6 = 3.6, so about four sprints. A higher velocity can also come from higher estimates.",
+ "ref": "sec-04-backlog",
+ "reflabel": "Backlogs and user stories"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-04-scrum-kanban-interactive}
+## Scrum or Kanban, interactive
+
+Sort each description to the approach it fits. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "s",
+   "label": "Scrum"
+  },
+  {
+   "id": "k",
+   "label": "Kanban"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Work is organised in periods of fixed length",
+   "b": "s"
+  },
+  {
+   "t": "Three accountabilities are defined",
+   "b": "s"
+  },
+  {
+   "t": "A goal stays fixed for up to one month",
+   "b": "s"
+  },
+  {
+   "t": "A new card is pulled when capacity is free",
+   "b": "k"
+  },
+  {
+   "t": "No roles are prescribed",
+   "b": "k"
+  },
+  {
+   "t": "Starts with the existing process and evolves it",
+   "b": "k"
+  }
+ ],
+ "explain": "Scrum defines a framework with sprints, a sprint goal and three accountabilities. Kanban visualises an existing process and controls the flow with limits on work in progress. The two can be combined.",
+ "ref": "sec-04-lean-and-kanban",
+ "reflabel": "Lean and Kanban"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-04-vibe-interactive}
+## One story in vibe coding, interactive
+
+A story fails its first test and passes the second. Put the steps in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Write the story with its acceptance criteria",
+  "Put the story and the criteria into the prompt",
+  "Let the model generate the code",
+  "Test against the criteria: One of them fails",
+  "Refine the prompt and generate again",
+  "Test again and accept: Everything passes"
+ ],
+ "explain": "The criteria come first, because they are part of the prompt and decide about acceptance afterwards. Every round goes into the prompt and decision log.",
+ "ref": "sec-04-generative-ai",
+ "reflabel": "Generative AI in agile work",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::

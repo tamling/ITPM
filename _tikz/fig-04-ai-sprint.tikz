@@ -1,0 +1,17 @@
+% BU5300_Lecture4_v1.8.tex: Generative AI in the sprint
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,thick] (0,0) -- (10.6,0);
+    \foreach \d in {1,...,10}{\draw[kgrey] (\d-0.5,0) -- (\d-0.5,-0.07);}
+    \node[ktiny,anchor=north] at (0.5,-0.08) {day 1}; \node[ktiny,anchor=north] at (9.5,-0.08) {day 10};
+    \foreach \d in {2,...,9}{\node[kring=5pt] at (\d-0.5,0) {};}
+    \node[kdot=8pt] at (0.5,0) {}; \node[kdot=8pt] at (9.25,0) {}; \node[kdot=8pt] at (9.95,0) {};
+    \node[klab,anchor=south] at (0.5,0.12) {\textbf{sprint planning}};
+    \node[klab,anchor=south] at (5.0,0.12) {daily scrum, development};
+    \node[klab,anchor=south east] at (9.35,0.12) {\textbf{review}};
+    \node[klab,anchor=south west] at (9.85,0.12) {\textbf{retrospective}};
+    \node[pill,font=\tiny,inner sep=1.5pt,anchor=north] at (0.9,-0.52) {AI: Tasks, estimates};
+    \node[pill,font=\tiny,inner sep=1.5pt,anchor=north] at (5.0,-0.52) {AI: Progress summary from the tool data};
+    \node[pill,font=\tiny,inner sep=1.5pt,anchor=north east] at (9.45,-0.52) {AI: Summaries, velocity};
+    \node[pill,font=\tiny,inner sep=1.5pt,anchor=north west] at (9.75,-0.52) {AI: Feedback themes};
+    \node[ktiny,anchor=west] at (10.7,0) {two-week sprint};
+  \end{tikzpicture}
