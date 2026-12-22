@@ -1,0 +1,7 @@
+% BU5300_Lecture6_v1.8.tex: Levels of requirements
+\begin{tikzpicture}[font=\scriptsize]
+    \node[flowfill,minimum width=6.4cm,minimum height=0.45cm] (b) at (0,0.9) {Business: Why the organisation needs it};
+    \node[flowfill,minimum width=6.4cm,minimum height=0.45cm] (u) at (0,0.3) {User: What users must be able to do};
+    \node[flowdark,minimum width=6.4cm,minimum height=0.45cm] (f) at (0,-0.3) {Functional: What the system must do};
+    \node[stage,minimum width=3.4cm,minimum height=1.65cm,align=center] (n) at (5.4,0.3) {Non-functional:\\Quality attributes,\\constraints,\\interfaces};
+  \end{tikzpicture}

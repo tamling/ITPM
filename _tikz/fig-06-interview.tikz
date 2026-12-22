@@ -1,0 +1,9 @@
+% BU5300_Lecture6_v1.8.tex: Conducting an elicitation interview
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,thick] (0,0) -- (11,0);
+    \foreach \x/\t [count=\i] in {0.5/goal and interview guide,2.1/appointment agreed,3.8/opening,5.4/open questions,7.0/closed questions,8.6/summary,10.4/notes confirmed}{
+      \node[kdot=7pt] at (\x,0) {};
+      \ifodd\i \node[klab,above=3pt] at (\x,0.05) {\t}; \else \node[klab,below=3pt] at (\x,-0.05) {\t}; \fi}
+    \foreach \a/\b/\t in {0.1/2.9/prepare,3.3/9.3/conduct,9.7/11/follow up}{
+      \draw[kristiania,thick] (\a,-0.72) -- (\b,-0.72); \node[ktiny,below=0pt] at ({(\a+\b)/2},-0.72) {\t};}
+  \end{tikzpicture}

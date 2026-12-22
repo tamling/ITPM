@@ -1,0 +1,10 @@
+% BU5300_Lecture6_v1.8.tex: Quality characteristics: ISO/IEC 25010
+\begin{tikzpicture}[font=\scriptsize]
+    \node[circle,fill=kristiania,text=white,minimum size=0.85cm,inner sep=0pt,font=\tiny\bfseries,align=center] at (0,0) {product\\quality};
+    \foreach \a/\t/\r in {110/functional suitability/0,70/performance efficiency/0,30/compatibility/0,-10/interaction capability/1,-50/reliability/0,-90/security/0,-130/maintainability/0,-170/flexibility/1,150/safety/1}{
+      \draw[kguide] (\a:0.48 and 0.45) -- (\a:1.95 and 0.67);
+      \ifnum\r=0 \node[kdot=6pt,label={[klab,font=\tiny,label distance=0pt]\a:\t}] at (\a:2.0 and 0.70) {};
+      \else \node[kring=6pt,label={[klab,font=\tiny,label distance=0pt]\a:\t}] at (\a:2.0 and 0.70) {};\fi}
+    \node[kdot=5pt] at (5.0,0.2) {}; \node[ktiny,anchor=west] at (5.1,0.2) {Kept from the 2011 model};
+    \node[kring=5pt] at (5.0,-0.15) {}; \node[ktiny,anchor=west] at (5.1,-0.15) {Renamed or new in 2023};
+  \end{tikzpicture}

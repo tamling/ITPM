@@ -1,0 +1,20 @@
+{
+  "fig-06-loss": "Why requirements are hard",
+  "fig-06-levels": "Levels of requirements",
+  "fig-06-iso25010": "Quality characteristics: ISO/IEC 25010",
+  "fig-06-process": "The requirements engineering process",
+  "fig-06-elicitation": "Elicitation techniques compared",
+  "fig-06-interview": "Conducting an elicitation interview",
+  "fig-06-triangles": "Plan-driven and agile requirements",
+  "fig-06-cone": "The cone of uncertainty",
+  "fig-06-outside-view": "Optimism and the outside view",
+  "fig-06-fornebubanen": "Case: Fornebubanen (metro to Fornebu)",
+  "fig-06-learning-loop": "Good practice in estimation",
+  "fig-06-bottom-up": "Bottom-up estimation",
+  "fig-06-paths": "Parametric models and team size",
+  "fig-06-three-point": "Three-point estimation",
+  "fig-06-planning-poker": "Group estimation: Delphi and planning poker",
+  "fig-06-release-forecast": "From story points to a release forecast",
+  "fig-06-jira": "In the tool: Story points and estimates in Jira",
+  "fig-06-anchoring": "Language model estimates depend on the question"
+}

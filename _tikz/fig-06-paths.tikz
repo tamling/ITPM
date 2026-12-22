@@ -1,0 +1,10 @@
+% BU5300_Lecture6_v1.8.tex: Parametric models and team size
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \n/\x/\r in {3/0/0.34,5/3.6/0.42,8/7.6/0.48}{
+      \foreach \i in {1,...,\n}{\coordinate (v\n-\i) at ($(\x,0)+({90+360*(\i-1)/\n}:\r)$);}
+      \foreach \i in {1,...,\n}{\foreach \j in {1,...,\n}{\ifnum\i<\j \draw[kgrey!55] (v\n-\i) -- (v\n-\j);\fi}}
+      \foreach \i in {1,...,\n}{\node[kdot=6pt] at (v\n-\i) {};}}
+    \node[klab] at (0,-0.77) {3 people: 3 paths};
+    \node[klab] at (3.6,-0.77) {5 people: 10 paths};
+    \node[klab] at (7.6,-0.77) {8 people: 28 paths};
+  \end{tikzpicture}

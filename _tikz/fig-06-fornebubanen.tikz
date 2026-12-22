@@ -1,0 +1,14 @@
+% BU5300_Lecture6_v1.8.tex: Case: Fornebubanen (metro to Fornebu)
+\begin{tikzpicture}[font=\scriptsize,x=0.3cm,y=0.33cm]
+    \foreach \v in {15,20,25,30}{\draw[gray!30] (\v-12,0.45) -- (\v-12,-3.4); \node[ktiny,anchor=north] at (\v-12,-3.4) {\v};}
+    \node[ktiny,anchor=north west,align=left] at (18.4,0.45) {billion Norwegian\\kroner (NOK)};
+    \foreach \a/\b/\t/\la/\lb [count=\i from 0] in {16.2/18.5/{Sep 2019: Approved (2018 kroner)}/16.2/18.5,20.5/23.2/{Apr 2022: Quality assurance (2018 kroner)}/{20.5 (+4.3)}/{23.2 (+4.7)},23.3/26.4/{Jun 2022: Approved (2021 kroner)}/23.3/26.4,27.5/31.2/{2024: Revised budget (current kroner)}/27.5/31.2}{
+      \node[klab,anchor=east] at (-0.6,-\i) {\t};
+      \draw[kristiania!45,line width=2.2pt] (\a-12,-\i) -- (\b-12,-\i);
+      \node[kdot=6pt] at (\a-12,-\i) {};
+      \node[kring=6pt] at (\b-12,-\i) {};
+      \node[ktiny,text=ink,anchor=east] at (\a-12-0.35,-\i) {\la};
+      \node[ktiny,text=ink,anchor=west] at (\b-12+0.35,-\i) {\lb};}
+    \node[kdot=5pt] at (-14.2,-4.35) {}; \node[ktiny,anchor=west] at (-13.9,-4.35) {P50: Management frame};
+    \node[kring=5pt] at (-4.4,-4.35) {}; \node[ktiny,anchor=west] at (-4.1,-4.35) {P85: Cost frame};
+  \end{tikzpicture}

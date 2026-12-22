@@ -1,0 +1,9 @@
+% BU5300_Lecture6_v1.8.tex: Why requirements are hard
+\begin{tikzpicture}[font=\scriptsize,node distance=0.45cm]
+    \node[flowfill,minimum width=2.3cm,minimum height=0.5cm] (n) {user need};
+    \node[flowfill,minimum width=2.3cm,minimum height=0.5cm,right=of n] (s) {stated};
+    \node[flowfill,minimum width=2.3cm,minimum height=0.5cm,right=of s] (u) {understood};
+    \node[flowdark,minimum width=2.3cm,minimum height=0.5cm,right=of u] (b) {built};
+    \foreach \a/\c in {n/s,s/u,u/b}{\draw[arr] (\a)--(\c);}
+    \foreach \a/\c in {n/s,s/u,u/b}{\node[font=\tiny,text=kgrey] at ($(\a.east)!0.5!(\c.west)+(0,0.42)$) {loss};}
+  \end{tikzpicture}

@@ -1,0 +1,12 @@
+% BU5300_Lecture6_v1.8.tex: Bottom-up estimation
+\begin{tikzpicture}[font=\scriptsize,x=1cm,y=0.0035cm]
+    \draw[kgrey,->] (-0.3,0) -- (8.4,0);
+    \foreach \x/\lo/\hi/\n/\t/\l in {0.4/0/40/1.1/Management/40,2.0/40/160/1.2/Product/120,3.6/160/210/1.3/Testing/50,5.2/210/230/1.4/Hand-over/20}{
+      \fill[kristiania!35] (\x,\lo) rectangle (\x+1.1,\hi);
+      \node[ktiny,above] at (\x+0.55,\hi) {\l\ h};
+      \node[klab,below,font=\tiny,align=center] at (\x+0.55,0) {\n\ \t\\(\n.1-\n.2)};}
+    \foreach \x/\h in {1.5/40,3.1/160,4.7/210,6.3/230}{\draw[kguide,dashed] (\x,\h) -- (\x+0.5,\h);}
+    \fill[kristiania] (6.8,0) rectangle (7.9,230);
+    \node[ktiny,above] at (7.35,230) {230 h};
+    \node[klab,below,font=\tiny,align=center] at (7.35,0) {\textbf{Project}\\\textbf{total}};
+  \end{tikzpicture}

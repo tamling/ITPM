@@ -1,0 +1,257 @@
+::: {#exr-06-levels-interactive}
+## Levels of requirements, interactive
+
+Sort each requirement of the STN app to its level. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "b",
+   "label": "Business"
+  },
+  {
+   "id": "u",
+   "label": "User"
+  },
+  {
+   "id": "f",
+   "label": "Functional"
+  },
+  {
+   "id": "n",
+   "label": "Non-functional"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Oslo attracts more visitors with disabilities",
+   "b": "b"
+  },
+  {
+   "t": "As a visitor, I want to plan a route to my hotel",
+   "b": "u"
+  },
+  {
+   "t": "As a wheelchair user, I want routes without steps",
+   "b": "u"
+  },
+  {
+   "t": "The system shall exclude segments tagged as stairs",
+   "b": "f"
+  },
+  {
+   "t": "The system shall store a route when the user presses Save",
+   "b": "f"
+  },
+  {
+   "t": "A route appears within three seconds for 95 % of requests on 4G",
+   "b": "n"
+  },
+  {
+   "t": "All functions can be used with a keyboard",
+   "b": "n"
+  }
+ ],
+ "explain": "Business: why the organisation needs it. User: what users must be able to do. Functional: what the system must do. Non-functional: how well it does it and under which constraints.",
+ "ref": "sec-06-requirements",
+ "reflabel": "Requirements"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-06-interview-interactive}
+## An elicitation interview, interactive
+
+Click the steps of an elicitation interview in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "Set the goal and write an interview guide",
+  "Agree on time and duration",
+  "Open with the purpose of the talk",
+  "Ask open questions for the overview",
+  "Ask closed questions for details",
+  "Summarise what you have understood",
+  "Send the notes for confirmation"
+ ],
+ "explain": "Prepare, conduct, follow up. Open questions come before closed ones, and the interviewee confirms the notes.",
+ "ref": "sec-06-process",
+ "reflabel": "The requirements process",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-06-estimate-interactive}
+## Estimate, target or commitment, interactive
+
+Sort each statement. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "e",
+   "label": "Estimate"
+  },
+  {
+   "id": "t",
+   "label": "Target"
+  },
+  {
+   "id": "c",
+   "label": "Commitment"
+  }
+ ],
+ "chips": [
+  {
+   "t": "The work will probably take 67 to 150 hours",
+   "b": "e"
+  },
+  {
+   "t": "Eight days, with a chance of about 80 %",
+   "b": "e"
+  },
+  {
+   "t": "We want to be online before the tourist season",
+   "b": "t"
+  },
+  {
+   "t": "The board hopes to spend no more than last time",
+   "b": "t"
+  },
+  {
+   "t": "We promise to hand over version 1.0 on 1 May",
+   "b": "c"
+  },
+  {
+   "t": "The team guarantees the search function for this release",
+   "b": "c"
+  }
+ ],
+ "explain": "An estimate predicts and has a range. A target states a wish. A commitment is a promise, and it should rest on the estimate.",
+ "ref": "sec-06-why-estimates-fail",
+ "reflabel": "Why estimates fail"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-06-method-interactive}
+## Which method is at work, interactive
+
+Sort each statement to the estimation method it describes. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "a",
+   "label": "Analogy"
+  },
+  {
+   "id": "b",
+   "label": "Bottom-up"
+  },
+  {
+   "id": "r",
+   "label": "Ratio"
+  },
+  {
+   "id": "p",
+   "label": "Parametric"
+  }
+ ],
+ "chips": [
+  {
+   "t": "A similar app needed 300 hours, so we start from there",
+   "b": "a"
+  },
+  {
+   "t": "We add up the hours of all work packages",
+   "b": "b"
+  },
+  {
+   "t": "Every hour can be traced to the WBS",
+   "b": "b"
+  },
+  {
+   "t": "Analysis took 5 % in past projects, so we divide by 0.05",
+   "b": "r"
+  },
+  {
+   "t": "We count 57 function points and multiply by hours per point",
+   "b": "p"
+  },
+  {
+   "t": "A formula turns thousands of lines of code into person-months",
+   "b": "p"
+  }
+ ],
+ "explain": "Analogy uses similar projects, bottom-up the work packages, ratio the share of a phase, and parametric methods a formula on size.",
+ "ref": "sec-06-methods",
+ "reflabel": "Estimation methods"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-06-ai-interactive}
+## Estimating with a language model, interactive
+
+Select everything that follows the rules of the course. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "The team estimates before it sees the figure of the model",
+   "ok": true
+  },
+  {
+   "t": "The prompt states the deadline, so that the model can take it into account",
+   "ok": false
+  },
+  {
+   "t": "The model is asked which activities are missing",
+   "ok": true
+  },
+  {
+   "t": "The request is repeated, and prompts and figures are logged",
+   "ok": true
+  },
+  {
+   "t": "The average of the team's and the model's figure goes into the budget",
+   "ok": false
+  },
+  {
+   "t": "The team explains the differences and decides",
+   "ok": true
+  }
+ ],
+ "explain": "A deadline in the prompt works as an anchor, and an average hides a difference that should be explained. The model adds missing activities; the team decides.",
+ "ref": "sec-06-estimating-with-ai",
+ "reflabel": "Estimating with AI"
+}
+</script>
+</div>
+```
+:::

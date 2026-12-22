@@ -1,0 +1,14 @@
+% BU5300_Lecture6_v1.8.tex: From story points to a release forecast
+\begin{tikzpicture}[font=\scriptsize,x=1.05cm,y=0.0096cm]
+    \fill[kristiania!12] (0,0) -- (4.8,120) -- (6.667,120) -- cycle;
+    \draw[kgrey,->] (0,0) -- (8.6,0) node[right,ktiny]{sprints};
+    \draw[kgrey,->] (0,0) -- (0,142) node[above,ktiny]{story points done};
+    \foreach \s in {1,...,8}{\draw[kgrey] (\s,0) -- (\s,-4); \node[ktiny,below] at (\s,-4) {\s};}
+    \draw[ink,dashed] (0,120) -- (8.3,120) node[right,ktiny]{backlog: 120};
+    \draw[kristiania,thick] (0,0) -- (4.8,120);
+    \draw[kristiania!55,thick] (0,0) -- (6.667,120);
+    \node[ktiny,text=kristiania,anchor=south east] at (2.9,74) {best sprint: 25};
+    \node[ktiny,anchor=north west] at (3.4,52) {worst sprint: 18};
+    \node[kdot=5pt] at (4.8,120) {}; \node[kdot=5pt] at (6.667,120) {};
+    \node[ktiny,above] at (4.8,123) {4.8, so 5 sprints}; \node[ktiny,above] at (6.667,123) {6.7, so 7 sprints};
+  \end{tikzpicture}

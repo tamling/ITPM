@@ -1,0 +1,7 @@
+% BU5300_Lecture6_v1.8.tex: Good practice in estimation
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\scriptsize\bfseries,text=kristiania] at (0,0) {own historical\\data};
+    \foreach \a/\t/\p [count=\i] in {90/break down the work/above,18/estimate with two methods/right,-54/execute/below right,-126/record actual effort/below left,162/compare and calibrate/left}{
+      \node[kdot=8pt,label={[klab,label distance=2pt]\p:\t}] (p\i) at (\a:1.9 and 0.62) {};}
+    \foreach \i/\j in {1/2,2/3,3/4,4/5,5/1}{\draw[carr=18,shorten >=3pt,shorten <=3pt] (p\i) to (p\j);}
+  \end{tikzpicture}
