@@ -1,0 +1,58 @@
+# How to use this script {#sec-how-to-use .unnumbered}
+
+Read the chapters of the course books first, then the chapter of this script, then bring your questions to the lecture. Lectures 1 to 10 each introduce one area of IT project management and end with an exercise on a milestone of the course project; Lecture 11 prepares the exam.
+
+## Course objectives {#sec-objectives .unnumbered}
+
+The objectives follow the three categories of the Norwegian qualifications framework. The course description is binding.
+
+- **Knowledge**: Describe information system (IS) project types, lifecycles and management approaches, the causes of project failure, and the role of strategy, generative AI and sustainability.
+- **Skills**: Build a business case and budget; plan with a work breakdown structure (WBS), Gantt chart and critical path and track progress; manage risk, quality and stakeholders; build a product prototype and verify it, including AI output.
+- **General competence**: Lead project work in a team, justify decisions with the literature, and assess the social, environmental and ethical effects of an IT project.
+
+## The sessions {#sec-sessions .unnumbered}
+
+::: {#tbl-sessions}
+| Session | Topic | Course project |
+|:--------|:------------------------------------------|:-------------------------------|
+| Lecture 1 | Information system project types and business strategy | Team, problem, project type |
+| Guest lecture | Business problem and solution | |
+| Lecture 2 | Business case and organisation | Business case, roles |
+| Lecture 3 | Development lifecycles | Lifecycle choice, prototype v0.1 |
+| Lecture 4 | Agile development | Product backlog |
+| Lecture 5 | Project profile and planning | Project Initiation Document |
+| Lecture 6 | Requirements and estimating | Requirements, estimate |
+| Lecture 7 | Monitoring, controlling and reporting | Progress report |
+| Lecture 8 | Quality and risk | Definition of Done, risk register |
+| Guest lecture | | |
+| Lecture 9 | Stakeholders and leadership | Stakeholder analysis, user tests |
+| Lecture 10 | Change and leadership | Change plan, final demo |
+| Lecture 11 | Summary and exam preparation | Project proposal, reflection note |
+
+Lectures, guest lectures and the part of the course project each one feeds. Dates are on Canvas.
+:::
+
+## The milestones {#sec-milestones .unnumbered}
+
+Lectures 1 to 10 each add one milestone, and each milestone feeds a section of the project proposal. The product grows from v0.1 after Lecture 3 to v1.0 at the final demo.
+
+::: {#tbl-milestones}
+| No. | Deliverable | Proposal section | Sustainability, equality, diversity |
+|:----|:----------------------------------------|:---------------------|:-------------------------|
+| M1 | Team, theme, problem, SDG, type, SWOT, skills | 1 Summary | SDG, affected groups |
+| M2 | Business case (net present value, payback), roles | 2 Business case, 3 Charter | Three sustainability dimensions |
+| M3 | Lifecycle, prototype v0.1, prompt and decision log | 4 Plan, appendix | AI tool, data protection |
+| M4 | Product backlog, acceptance criteria | 4 Plan | Accessibility criteria |
+| M5 | Project Initiation Document | 3 Charter | Sustainability targets |
+| M6 | Requirements, WBS, estimate, budget, Gantt chart | 4 Plan, 8 Funding | WCAG 2.1 criteria, data minimisation |
+| M7 | Progress report, product increment | 4 Plan, appendix | Status of sustainability targets |
+| M8 | Definition of Done, risk register | 5 Risks | AI, bias, privacy risks |
+| M9 | Stakeholder analysis, user tests | 6 Stakeholders | Diverse test users |
+| M10 | Change plan, final demo and video of v1.0 | 7 Change | Effects on users |
+
+The ten milestones of the course project. SDG = Sustainable Development Goal; WCAG = Web Content Accessibility Guidelines.
+:::
+
+## Assessment {#sec-assessment .unnumbered}
+
+BU5300 is assessed by an individual portfolio exam with elements completed in groups. The exam description and the assessment rubric on Canvas are binding; this script does not repeat them.

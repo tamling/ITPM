@@ -1,0 +1,43 @@
+project:
+  type: book
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "appendix/*.qmd"
+    # Answer keys are source-only: answers/ is excluded from every render,
+    # so no sketch answer ever appears on the published site.
+    - "!answers/"
+    - "!CLAUDE.md"
+  resources:
+    - robots.txt
+
+# ── Annotations (Hypothesis) ─────────────────────────────────────────────
+# ON by default: every HTML page loads the Hypothesis client (see
+# includes/hypothesis.html) so students can annotate directly. Set to
+# false (and drop include-in-header below) to switch the layer off again.
+annotations: true
+
+book:
+  title: "BU5300 — Course Script"
+  # One chapter per lecture (Spring 2027, eleven lectures). Chapters are
+  # added one at a time after review; so far: Chapter 1.
+  chapters:
+    - index.qmd
+    - how-to-use.qmd
+    - chapters/01-projects-and-business-strategy.qmd
+  appendices:
+    - appendix/how-to-annotate.qmd
+format:
+  html:
+    # Light/dark theme pair: every page gets the dark-mode toggle.
+    theme:
+      light: [cosmo, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
+    toc: true
+    number-sections: true
+    lightbox: true
+    include-in-header:
+      - includes/hypothesis.html
+      - includes/noindex.html
+    # Interactive exercise engine (sort/order/pick widgets in the chapters)
+    include-after-body: includes/interactive.html

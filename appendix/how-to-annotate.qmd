@@ -1,0 +1,47 @@
+# How to annotate {#sec-how-to-annotate}
+
+This script is a living document. It was drafted with the help of generative AI from the lecturer's own teaching material. When you find an error, an unclear passage or a better example, annotate it directly in the text with [Hypothesis](https://web.hypothes.is/).
+
+## Why you should do this
+
+- **You understand it better.** You cannot check a passage without understanding it.
+- **The script gets better.** Errors you flag can be fixed while you still need the text.
+- **It is the skill of your project.** In the course project your group is accountable for everything an AI tool writes. Checking AI-drafted text is the same work.
+
+You can write in **English or Norwegian**.
+
+## Set up once
+
+1. Create a free account at [hypothes.is/signup](https://hypothes.is/signup). Your username is visible to others; it does not have to be your real name.
+2. Join the course group. The link is announced on Canvas.
+3. Open any page of this script, open the sidebar at the right edge (the small `<` tab), sign in, and switch the selector at the top from *Public* to the course group.
+
+::: {.callout-warning}
+## Check the selector before you post
+
+Anything posted to *Public* is readable by the whole internet under your username. If you posted there by mistake, delete the annotation and post it again in the group.
+:::
+
+## Annotate
+
+1. Select the passage with the mouse and choose **Annotate** (a *Highlight* carries no text).
+2. Write your comment. For a correction: What is wrong, what is right, and where you got it from.
+3. Add one **tag**: `question`, `correction` or `practice example`.
+4. Check the group selector, then post.
+
+## What makes an annotation useful
+
+- **Question**: A genuine question about the passage that a fellow student could learn from seeing answered.
+- **Correction**: A factual, technical or editorial error, with a short justification and, where relevant, a source.
+- **Practice example**: A concrete example, counter-example or real case, described precisely enough that it could be merged into the script.
+
+| Tag | Where | Annotation |
+|:-----------|:----------------------|:------------------------------------------|
+| `question` | Chapter 1, on gates | Who decides at the gate when the sponsor is also a member of the project team, as in a small company? |
+| `practice example` | Chapter 1, on operations | At my summer job a new booking system was launched and the project team left the same week. Nobody had been trained to change the opening hours in it. |
+
+"I agree", restating the text or repeating an existing annotation does not help; read the thread first.
+
+## What happens to your annotations
+
+The lecturer reads the annotations and decides on corrections. Accepted corrections go into the next version of the script and are credited in `CHANGELOG.md`, with your username or a handle of your choice.
