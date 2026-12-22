@@ -1,0 +1,25 @@
+% BU5300_Lecture6_v1.8.tex: Language model estimates depend on the question
+\begin{tikzpicture}[font=\scriptsize]
+    % left panel: wording, 0-4000 h on 1.12 cm
+    \begin{scope}[y=0.00028cm]
+      \node[klab,font=\scriptsize\bfseries] at (1.5,5650) {Wording of the request};
+      \draw[kgrey,->] (0,0) -- (3.2,0);
+      \draw[kgrey] (0,0) -- (0,4300);
+      \foreach \v/\l in {0/0,2000/2\,000,4000/4\,000}{\draw[kgrey] (0,\v) -- (-0.07,\v); \node[ktiny,anchor=east] at (-0.08,\v) {\l};}
+      \fill[kristiania] (0.4,0) rectangle (1.1,4000); \node[ktiny,anchor=west] at (1.12,3850) {4\,000 h};
+      \fill[kristiania!45] (2.1,0) rectangle (2.8,150); \node[ktiny,above] at (2.45,150) {150 h};
+      \node[ktiny,below] at (0.75,0) {effort needed};
+      \node[ktiny,below] at (2.45,0) {what fits into 30 h};
+    \end{scope}
+    % right panel: anchor, 0-400 h on 1.12 cm
+    \begin{scope}[xshift=5.2cm,y=0.0028cm]
+      \node[klab,font=\scriptsize\bfseries] at (1.9,565) {Anchor in the prompt};
+      \draw[kgrey,->] (0,0) -- (3.9,0);
+      \draw[kgrey] (0,0) -- (0,430);
+      \foreach \v in {0,200,400}{\draw[kgrey] (0,\v) -- (-0.07,\v); \node[ktiny,anchor=east] at (-0.08,\v) {\v};}
+      \foreach \x/\h/\c/\l in {0.35/150/45/1 week,1.6/220/70/2 weeks,2.85/360/100/4 weeks}{
+        \fill[kristiania!\c] (\x,0) rectangle (\x+0.7,\h); \node[ktiny,above] at (\x+0.35,\h) {\h\ h};
+        \node[ktiny,below] at (\x+0.35,0) {\l};}
+    \end{scope}
+    \node[ktiny,anchor=west,align=left] at (9.7,0.6) {median estimate\\in hours, GPT-4\\(Generative Pre-trained\\Transformer 4)};
+  \end{tikzpicture}

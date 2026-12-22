@@ -1,3 +1,602 @@
+{{< include ../includes/ai-note.qmd >}}
+
 # Requirements and estimating {#sec-06-requirements-and-estimating}
 
-This chapter is being written.
+::: {.callout-note}
+## Learning outcomes
+
+After this chapter you can:
+
+- **distinguish** business, user, functional and non-functional requirements, and write each so that it can be tested
+- **choose** elicitation techniques for a question, and prepare an interview
+- **separate** an estimate from a target and a commitment, and report it as a range with a probability
+- **explain** why plans tend to be too optimistic, and correct a plan with the outside view
+- **estimate** the same work with two methods and explain the difference
+- **use** a language model in estimating without letting it set the number
+:::
+
+Chapter 5 defined the project in the Project Initiation Document (PID) and broke the work down into work packages. Two questions are still open: What exactly must the product do? And what will the work cost?
+
+The two belong together. Ask two people how long the feature "saved routes" will take. If one says a day and the other two weeks, they are not thinking of the same feature.
+
+The Smart Tourist Navigation (STN) app returns as the example. All its figures are illustrative.
+
+## Requirements {#sec-06-requirements}
+
+### Why requirements are hard
+
+::: {#def-06-requirement}
+## Requirement
+
+A requirement is a description of something the system must do, or of a property it must have.
+:::
+
+That sounds easy. Yet @brooks1987 called deciding precisely what to build the hardest single part of building software. On the way from the need to the finished product, something can get lost at each step (@fig-06-loss).
+
+![From the need to the product: At every arrow, a part of the meaning can get lost.](figures/fig-06-loss.svg){#fig-06-loss width=85%}
+
+Three difficulties cause the loss:
+
+- **Comprehension**: Users may know what they want only when they see it.
+- **Communication**: Users and developers use different vocabularies.
+- **Control**: Requirements change during the project, which makes cost and schedule hard to predict.
+
+A misunderstood requirement is built, tested and delivered before anybody notices. Of the 24 failure studies in Chapter 1, 62 % name requirements, and as many name user involvement [@schmidt2023, Table 1].
+
+### From the business need to the function
+
+Requirements live on different levels. Wiegers and Beatty [-@wiegers2013] distinguish three levels, with the non-functional requirements beside them (@fig-06-levels).
+
+![Three levels of requirements. Non-functional requirements apply to all of them.](figures/fig-06-levels.svg){#fig-06-levels width=85%}
+
+::: {#exm-06-levels}
+## One need on three levels
+
+*Business*: Oslo attracts more visitors with disabilities through accessible routes. *User*: As a wheelchair user, I want routes without steps. *Functional*: The system shall exclude route segments tagged as stairs.
+:::
+
+Read the example backwards and ask "why?" at each step: The answer is the level above. This is *traceability*, and the course makes it a rule. A functional requirement that does not trace back to a business requirement needs a justification, or it is dropped.
+
+### What it does and how well it does it
+
+::: {#def-06-functional}
+## Functional and non-functional requirements
+
+Functional requirements describe what the product does. Non-functional requirements describe how well it does it and under which constraints [@wiegers2013].
+:::
+
+::: {#tbl-06-types}
+| Type | Example for the STN app |
+|:--------------|:------------------------------------------------------------------|
+| Functional | The user can enter a start and a destination and receives a route |
+| Performance | A route is displayed within three seconds for 95 % of requests on a 4G connection |
+| Accessibility | All functions can be used with keyboard and screen reader (Web Content Accessibility Guidelines, WCAG 2.1 AA) |
+| Privacy | No personal data leaves the device; saved routes and settings stay in the browser |
+| Constraint | The product is one HTML file that runs without a back-end server |
+
+One functional and four non-functional requirements.
+:::
+
+Compare the performance line in @tbl-06-types with "the app must be fast". Nobody can test "fast".
+
+Non-functional requirements are easily forgotten, and @ramesh2010 found their neglect to be a challenge of agile requirements work. A standard can serve as a memory aid: The product quality model of ISO/IEC 25010 names nine quality characteristics (@fig-06-iso25010).
+
+![The nine quality characteristics of ISO/IEC 25010:2023. The open rings mark what was renamed or added in 2023 [@isoiec2023].](figures/fig-06-iso25010.svg){#fig-06-iso25010 width=90%}
+
+Usability is now called *interaction capability* and portability *flexibility*; *safety* is new. Go through the nine and write one measurable requirement for each that matters for your product.
+
+## The requirements process {#sec-06-process}
+
+### A cycle with a centre
+
+::: {#def-06-requirements-engineering}
+## Requirements engineering
+
+Requirements engineering comprises the elicitation, analysis and negotiation, specification and validation of requirements. Requirements management keeps the result consistent as the requirements change [@sommerville1997; @wiegers2013].
+:::
+
+![The activities of requirements engineering overlap and repeat. Requirements management runs through all of them.](figures/fig-06-process.svg){#fig-06-process width=90%}
+
+- **Elicitation** finds out what people need.
+- **Analysis and negotiation** resolves conflicts, sets priorities and checks what is feasible.
+- **Specification** writes the result down.
+- **Validation** lets the stakeholders confirm that this is the real need, before it is built. A correction then costs only a conversation.
+
+### Finding out what people need
+
+Some requirements are in documents, some in people's heads, and some in habits that nobody would think of mentioning, which is called *tacit* knowledge. Each technique reaches a different part (@fig-06-elicitation).
+
+![Six elicitation techniques compared. An empty ball means low, a full ball high. A qualitative assessment for the course after Wiegers and Beatty [-@wiegers2013], not a measurement.](figures/fig-06-elicitation.svg){#fig-06-elicitation}
+
+No technique is good in every column, so combine them.
+
+- **Documents** give a first picture without disturbing anyone. They may be outdated, so check them against reality.
+- **Observation** can reveal gaps that interviews alone do not surface [@kodukula2025, p. 233]. It shows only a small excerpt of the work, and people must be told its purpose.
+- **Questionnaires** put the same question to many people. They can also supply numbers for performance requirements: How many route requests per day?
+- **Workshops** bring stakeholders, developers and users together to refine user stories.
+
+### Conducting an interview
+
+An *elicitation interview* is a planned conversation about a stakeholder's needs and knowledge. It has three stages (@fig-06-interview).
+
+![The steps of an elicitation interview.](figures/fig-06-interview.svg){#fig-06-interview}
+
+- **Prepare**: Set the goal, write an interview guide, find somebody who knows the subject, and agree on time and duration, at most one hour.
+- **Conduct**: Start with open questions for the overview ("How do you plan a day in a new city?"). Closed questions come later, for details and confirmation ("Do you save routes?"). Allow pauses, summarise, and keep facts apart from opinions. As a rule of thumb, your own share of the talk is 10 to 15 %.
+- **Follow up**: Send your notes to the interviewee for confirmation, and record what is still open.
+
+A language model can draft the interview guide and point out leading questions. Notes with personal data do not go into a prompt.
+
+### Fixed scope or fixed time
+
+Plan-driven and agile projects fix different things (@fig-06-triangles).
+
+![What is fixed and what is estimated. The agile triangle stands on its head.](figures/fig-06-triangles.svg){#fig-06-triangles width=80%}
+
+A *plan-driven* project documents the requirements up front, has them signed off and estimates time and cost. An *agile* project fixes time and cost for each release and lets the scope vary. It refines the requirements just in time and keeps them stable within a sprint.
+
+The agile way has its own difficulties, for example with quality requirements. In a study of seven large system companies, one company left quality thresholds "to be determined" while they were being negotiated, and others confirmed this [@kasauli2021, sec. 5.4.2].
+
+### Use cases and user stories
+
+A *use case* describes an actor's interaction with the system as a sequence of steps. A *user story* (Chapter 4) states a need in one sentence. Both are user requirements [@wiegers2013].
+
+::: {#exm-06-use-case}
+## Planning a route, written in two ways
+
+*Use case "Plan route"*: 1. The visitor enters start and destination. 2. The system shows routes. 3. The visitor selects one. Exception: No route found.
+
+*User story*: As a visitor, I want to plan a route from start to destination, so that I reach the venue on time.
+:::
+
+The use case makes you think about alternatives and exceptions, so it suits complex interactions. The user story is short and negotiable and says why somebody wants the function, which suits incremental delivery [@kodukula2025, pp. 232-234].
+
+### When is a requirement met?
+
+*Acceptance criteria* are the conditions under which a story counts as complete (Chapter 4). A fixed form makes them precise enough to serve as tests.
+
+::: {#def-06-given-when-then}
+## Given-when-then
+
+Given-when-then describes the behaviour of a system by an example: The state before (given), the behaviour that is specified (when) and the result that is expected (then) [@fowler2013].
+:::
+
+::: {#exm-06-given-when-then}
+## Two criteria for the step-free route
+
+*Functional*: Given a route with a lift out of order, when the user requests a step-free route, then the route avoids that lift. *Non-functional*: Given a 4G connection, when a route is requested, then it appears within three seconds in 95 % of requests.
+:::
+
+In the course project, the scenarios go into the prompt, and generated code is accepted only when it passes the scenarios of its story.
+
+## Why estimates fail {#sec-06-why-estimates-fail}
+
+### Three words that get mixed up
+
+The sponsor asks: "Can we launch before the tourist season?" The project manager says yes. What was that - a forecast, a wish or a promise?
+
+::: {#def-06-estimate}
+## Estimate, target and commitment
+
+An estimate is a prediction of how long a piece of work will take or what it will cost, with a range of uncertainty. A target is a desired outcome. A commitment is a promise to deliver [@mcconnell2006{}, Chapter 1].
+:::
+
+"Before the tourist season" is a target. That is legitimate, but it says nothing about how much work there is. Reported as an estimate, it gives the project a plan that it may be unable to meet. The commitment comes last and should rest on the estimate. A good estimate gives a picture of reality clear enough for the project to make good decisions [@mcconnell2006{}, Chapter 1].
+
+The right order helps to keep wishes out: Estimate the size of the product first, derive the effort from it, and then the duration and the cost. If you start with the date, you will find an effort that fits it.
+
+### The cone of uncertainty
+
+How wrong may an early estimate be? Boehm drew the answer as a cone (@fig-06-cone). At the initial concept, it reaches from a quarter to four times the estimate.
+
+![The cone of uncertainty: The range narrows from concept to completion. The vertical axis is logarithmic [@boehm1981; @boehm1984, Fig. 3; milestones after @mcconnell2006].](figures/fig-06-cone.svg){#fig-06-cone}
+
+An estimate of 100 hours means 25 to 400 hours at the start. When the requirements are complete, the factors are 0.67 and 1.5, so it means 67 to 150 hours [@mcconnell2006].
+
+Two warnings: First, the limits are subjective 80 % ranges [@boehm1984]: Even at the wide end, the truth can lie outside. Second, time alone does not narrow the cone. Decisions on requirements and design do. So report a range, before an early single figure becomes the budget, and estimate again at each milestone.
+
+### Why your own plan is too optimistic
+
+Think of the last three times you handed in a piece of work. How often did you finish on the day you had planned?
+
+::: {#def-06-planning-fallacy}
+## Planning fallacy
+
+The planning fallacy is the tendency to underestimate what one's own plans will take, even after similar plans have overrun [@flyvbjerg2023].
+:::
+
+People know that similar plans overran, and they still believe in this one. Look at how such an estimate is made. If you add up the tasks of your own project, you take the *inside view*: You see the steps you have thought of. An illness, or a task that nobody wrote down, is not in your plan.
+
+### The outside view
+
+The remedy is to look at your project as an outsider would: As one more case of its kind.
+
+::: {#def-06-reference-class}
+## Outside view and reference class forecasting
+
+The outside view builds a forecast on the outcomes of comparable projects. Reference class forecasting is the method for it: It takes the results of a class of similar, finished projects and adjusts the forecast accordingly [@flyvbjerg2023].
+:::
+
+In practice this takes three steps:
+
+1. **Find the reference class.** Which finished projects, sprints or features are comparable to this one?
+2. **Look at their outcomes.** Divide the actual value by the estimated value for each. How do the results spread?
+3. **Adjust your forecast.** Move your own estimate to where the class says it should be, and state the range.
+
+::: {#exm-06-outside-view}
+## The outside view on one feature
+
+A group adds up the tasks for "saved routes" and arrives at 40 hours. That is the inside view. Then it looks up its last five features and divides actual by estimated hours: 1.0, 1.2, 1.3, 1.5 and 2.0. The median is 1.3, so the adjusted forecast is $40 \times 1.3 = 52$ hours. The worst case in the class would mean $40 \times 2.0 = 80$ hours. The group reports: "Probably about 52 hours, and it could be 80."
+:::
+
+Do not remove the worst case because "this time is different". That leads straight back to the inside view.
+
+Five features give only a rough correction. A large reference class exists for IT projects. @flyvbjerg2022 collected 5,392 of them, and for 4,677 both the estimated and the actual cost were known (@fig-06-outside-view).
+
+![Actual cost divided by estimated cost. The curve is schematic; the median, the mean and the 495 projects above a ratio of 2 are taken from the study [@flyvbjerg2022, pp. 615, 618-620].](figures/fig-06-outside-view.svg){#fig-06-outside-view}
+
+The median project met its budget. But 495 projects, about one in ten, cost more than twice the estimate, and these extreme cases pull the mean up to 1.8. The authors therefore advise reporting medians and quartiles instead of means [-@flyvbjerg2022, pp. 631-632]. Ask the sponsor: "Could we survive it if this project became the one in ten?"
+
+The class has limits, too. Terminated projects are missing, and the participating organisations may manage their projects better than average [-@flyvbjerg2022, pp. 614, 632-633].
+
+### Pressure, forgotten work and dropped requirements
+
+Three further effects push an estimate away from reality.
+
+**Pressure to estimate low.** The early estimate sets the financial frame of the project, and it is tempting to keep it low to win the sponsor. Wieczorrek and Mertens [-@wieczorrek2011, p. 63] advise against it: Later the sponsor will remember the overrun and not the warning.
+
+**Forgotten work.** Project management, reviews, quality assurance, coordination and the time of the users are easily left out, and then every method becomes optimistic. Estimate them as separate tasks, or add a percentage to each task [@cadle2008{}, Chapter 9].
+
+**Obsolete requirements.** This error goes in the other direction. In six experiments with 461 participants, requirements that were marked as dropped but left in the list *raised* the estimates [@gren2021]. Most participants were students, and with practitioners in the field the effect was smaller. Still, remove or hide dropped items before you estimate.
+
+### Learning to estimate
+
+People, technology, environment and politics all affect the cost of software, so estimating will not become an exact science [@pressman2005]. But it can improve, if it is treated as a loop (@fig-06-learning-loop).
+
+![Estimating as a learning loop: The actual effort of this project is the data for the next estimate.](figures/fig-06-learning-loop.svg){#fig-06-learning-loop width=90%}
+
+Two habits make the loop work. *Record the actual effort*, because without it there is no reference class. *Use two methods*, if possible with two people, and investigate large differences instead of averaging them [@wieczorrek2011, pp. 255-256].
+
+## Estimation methods {#sec-06-methods}
+
+### Overview
+
+The methods in @tbl-06-methods differ in the data they need, and therefore in the moment at which you can use them.
+
+::: {#tbl-06-methods}
+| Method | Basis | Usable when |
+|:------------|:--------------------------------------|:--------------------------------------|
+| Analogy | Actual figures of similar projects | Early, if data on past projects exist |
+| Bottom-up | Sum of estimated work packages | A detailed work breakdown exists |
+| Ratio | Share of each phase in past projects | One phase has been estimated |
+| Parametric | Formula on size (code, function points) | Size can be estimated or counted |
+| Three-point | Optimistic, likely and pessimistic values | Experts can name the best and the worst case |
+| Group | Delphi, planning poker | Several experts are available |
+
+Estimation methods [after @cadle2008{}, Chapter 9; @wieczorrek2011, pp. 256, 260].
+:::
+
+Analogy is close to the outside view. This section covers the next three methods, and @sec-06-ranges-and-groups the last two.
+
+### Bottom-up: Add up the work packages
+
+::: {#def-06-bottom-up}
+## Bottom-up estimation
+
+Bottom-up estimation estimates each work package and adds the figures up through the work breakdown structure (WBS) [@kodukula2025, p. 152].
+:::
+
+::: {#exm-06-bottom-up}
+## Version 1.0 of the STN app, bottom-up
+
+The WBS of Chapter 5 has four branches (@fig-06-bottom-up): $40 + 120 + 50 + 20 = 230$ hours. At an internal rate of 1,600 NOK per hour this is $230 \times 1{,}600 = 368{,}000$ NOK. With a contingency reserve of 32,000 NOK, an amount set aside for risks (Chapter 8), the total is 400,000 NOK. Once it is approved and spread over time, it becomes the cost baseline against which Chapter 7 measures progress.
+:::
+
+![Bottom-up estimation: Each branch of the WBS adds its hours to the running total.](figures/fig-06-bottom-up.svg){#fig-06-bottom-up width=90%}
+
+Every hour can be traced to a work package. But the method needs a detailed WBS and much work, so it is often used for the next stage only [@cadle2008{}, Chapter 9]. And it is an inside view: What is not in the WBS is not in the sum.
+
+### Ratios: From one phase to all of them
+
+Projects that follow the same process model distribute their effort over the phases in a similar way [@wieczorrek2011, p. 264]. The *analysis effort method* uses this: It estimates the analysis phase and derives the others from ratios, which depend on size, familiarity and complexity [@cadle2008{}, Chapter 9].
+
+Say a team estimates 500 hours of analysis for a web shop, and analysis took 5 % of the effort in its past projects. Then analysis to testing need $500 / 0.05 = 10{,}000$ hours, with project management on top [example after @cadle2008{}, Chapter 9]. Small errors grow: 100 hours more of analysis mean 2,000 more in total. And borrowed ratios import another organisation's productivity.
+
+### Parametric models: A formula on size
+
+*Parametric models* compute the effort from the size of the software. The best known is the *Constructive Cost Model* (COCOMO) by @boehm1981, calibrated on 63 completed projects [@boehm1984]. For the class of projects with the lowest effort, called *organic*, it reads
+
+$$E = 2.4 \times \mathit{KDSI}^{1.05} \qquad T = 2.5 \times E^{0.38}$$
+
+with the effort $E$ in person-months, the development time $T$ in months and the size $\mathit{KDSI}$ in thousands of delivered source instructions, roughly thousands of lines of code.
+
+For 10 KDSI, $E = 26.9$ person-months and $T = 8.7$ months, so about three people ($26.9 / 8.7 = 3.1$). For 20 KDSI, $E = 55.8$, more than double. This is what the exponent above 1 says: Effort grows faster than size. The weak point is the input, because the number of lines is hard to predict before the work starts.
+
+### Why more people do not mean less time
+
+If 27 person-months take three people almost nine months, could 27 people finish in one? Brooks [-@brooks1995, p. 16] answered: Only if the task can be divided among workers who do not need to talk to each other. In software they do, and among $n$ people there are $n(n-1)/2$ communication paths (@fig-06-paths).
+
+![Communication paths in teams of three, five and eight [@brooks1995, p. 18].](figures/fig-06-paths.svg){#fig-06-paths width=85%}
+
+This is the background of *Brooks's law*: "Adding manpower to a late software project makes it later" [@brooks1995, p. 25].
+
+### Function points: Count what the user gets
+
+Lines of code have another flaw: They capture only the programming work [@wieczorrek2011, p. 258].
+
+::: {#def-06-function-points}
+## Function point analysis
+
+Function point analysis measures the size of software by the functions it delivers. Each function is rated low, average or high and weighted by its type. The method goes back to @albrecht1979.
+:::
+
+There are five types. *Internal logical files* are data that the application keeps itself, *external interface files* are data maintained elsewhere. An *external input* changes data, an *external output* delivers something that was computed, and an *external inquiry* looks something up. @tbl-06-function-points shows the count.
+
+::: {#tbl-06-function-points}
+| Type | Weight: Low / average / high | Functions of the app and their rating | Points |
+|:----------------|:-----------------|:--------------------------------------------|-----:|
+| Internal logical file | 7 / 10 / 15 | User settings (low), saved routes (low) | 14 |
+| External interface file | 5 / 7 / 10 | Transport and venue data (average), map data (low) | 12 |
+| External input | 3 / 4 / 6 | Change settings, save route, delete route (all low) | 9 |
+| External output | 4 / 5 / 7 | Step-free route (high), text route description (average) | 12 |
+| External inquiry | 3 / 4 / 6 | Search destination (average), view saved routes, show venue details (both low) | 10 |
+| **Total** | | | **57** |
+
+A function point count for version 1.0 of the STN app [weights from @wieczorrek2011, p. 268, Table 9-1]. The ratings are assumed for teaching.
+:::
+
+From points to hours you need a rate, ideally your own. Count the function points of a finished piece, such as your prototype v0.1, and divide the hours you spent by them. This is the *sample method* [after @wieczorrek2011, p. 263].
+
+With an assumed rate of 5 hours per point, the app needs $57 \times 5 = 285$ hours. Bottom-up gave 230. The difference of 55 hours is 24 % of the bottom-up figure. Is work missing in the WBS? Is the rate too high? Find out before anybody writes a budget, and do not take the middle.
+
+A constant rate works only for small products, because effort grows faster than the number of points [@wieczorrek2011, p. 270]. But the count itself has a useful property: It stays the same whether a person or a language model writes the code.
+
+## Ranges and group judgement {#sec-06-ranges-and-groups}
+
+### Three points instead of one
+
+One number hides what could go wrong. Three numbers show it.
+
+::: {#def-06-three-point}
+## Three-point estimation
+
+Three-point estimation uses an optimistic value $O$, a most likely value $M$ and a pessimistic value $P$. The program evaluation and review technique (PERT) weights the most likely value four times:
+
+$$E = \frac{O + 4M + P}{6}$$
+:::
+
+::: {#exm-06-three-point}
+## A task of about six days
+
+A developer says: Four days if all goes well, most likely six, twelve if the interface gives trouble. $E = (4 + 4 \times 6 + 12)/6 = 6.67$ days (@fig-06-three-point).
+:::
+
+![The weights in PERT: The expected value lies to the right of the most likely one, because the pessimistic value is further away.](figures/fig-06-three-point.svg){#fig-06-three-point width=85%}
+
+How sure is 6.67 days? PERT, which goes back to @malcolm1959, assumes that durations follow a certain curve, the beta distribution. With it you can calculate:
+
+- 6 days, the *most likely* value, is met with a probability of only 37 %.
+- 6.67 days, the *expected* value, is met with about 54 %.
+- 7.9 days is met with 80 %.
+
+So if everybody reports the most likely value in good faith, most tasks of this kind will be late. An estimate is a statement about probability. "Six days" says little; "eight days, with a chance of about 80 %" can be planned with. P50 and P85 in Chapter 2 state a budget in the same way.
+
+### Estimating as a group
+
+If a group estimates aloud, it may follow the loudest voice. Two methods therefore start with independent estimates. In the *Delphi method*, experts estimate anonymously, see the results, reconsider and estimate again, until the figures come together [@cadle2008{}, Chapter 9].
+
+::: {#def-06-planning-poker}
+## Planning poker
+
+Planning poker is a consensus-based technique in which each team member estimates alone with numbered cards and the team then discusses the differences [@kodukula2025, p. 258].
+:::
+
+![A round of planning poker. The two people with the lowest and the highest card explain, then everybody estimates again. Values illustrative.](figures/fig-06-planning-poker.svg){#fig-06-planning-poker}
+
+The cards show story points on the Fibonacci scale 1, 2, 3, 5, 8, 13 and are revealed together, so nobody can adapt to the others. In @fig-06-planning-poker, one person sees 2 points and another 13. Perhaps the second knows that the data are incomplete. Such differences expose misunderstandings and gaps in knowledge.
+
+### From story points to a release date
+
+When will the release be finished? A sized backlog and the *velocity*, the points completed per sprint, allow a forecast.
+
+::: {#exm-06-release}
+## How many sprints for 120 points?
+
+The backlog holds 120 story points. In the last five sprints the team completed 18, 23, 20, 25 and 22 points. If all sprints went as well as the best one, it would need $120 / 25 = 4.8$, so 5 sprints. If all went like the worst, $120 / 18 = 6.7$, so 7 sprints. The forecast is "five to seven sprints" (@fig-06-release-forecast).
+:::
+
+![The release forecast: The shaded area lies between the best and the worst sprint so far.](figures/fig-06-release-forecast.svg){#fig-06-release-forecast}
+
+Velocity is volatile at first and tends to stabilise by the third or fourth sprint [@kodukula2025, p. 274]. The backlog moves, too, because new stories arrive. Update the forecast after each sprint.
+
+Points change as well. In seven open-source projects, about one item in ten got new points after it had been assigned to a sprint, and 57 % of these on average were raised (8 to 82 % per project). Review the points before sprint planning [@pasuksmit2022, pp. 2, 24-25].
+
+### In the tool: Estimates in Jira
+
+In Jira, an estimate is a field of a work item (@fig-06-jira). The team chooses one *estimation statistic*, story points or time; without a choice, Jira counts the work items [@atlassian-nd-c].
+
+![Story points in the backlog and the setting behind them. A schematic, not a screenshot; items and points are illustrative.](figures/fig-06-jira.svg){#fig-06-jira}
+
+Switch estimation on under *Space settings > Features > Estimation* in a team-managed space, or *Board settings > Estimation* in a company-managed one. The field *Story point estimate* takes numbers, *Original estimate* takes time, such as `1w 2d 3h 4m`. A team can also estimate in story points and track progress by the time spent [@atlassian-nd-b; @atlassian-nd-c].
+
+## Estimating with AI {#sec-06-estimating-with-ai}
+
+### What a language model can contribute
+
+Ask a chatbot for the effort of your backlog, and you get an answer at once. What is it based on? A large language model that gets no project data estimates from general industry benchmarks. It is fast and flexible and can play through scenarios. But it knows neither your organisation nor your last project, unless you supply the data [@kodukula2025, pp. 144-145].
+
+A review of 48 studies lists estimation among the main uses of AI in agile projects [@canlas2026, pp. 10-12]; it does not show that the estimates get better. A good use is the forgotten work of @sec-06-why-estimates-fail: Give the model your list of tasks and ask what is missing.
+
+AI also changes the work itself. In interviews, 15 developers in New Zealand said that they delegate routine code, tests and documentation and validate the result [@safari2024, pp. 4-5]. These findings are preliminary, but give this validation a line in your estimate.
+
+### The answer depends on the question
+
+::: {#def-06-anchoring}
+## Anchoring
+
+Anchoring is the pull that a number seen before has on a later estimate.
+:::
+
+The effect is known from people. Do language models show it, too? Çalıklı and Alhamed [-@calikli2025] tested three models with user stories from three open-source projects, eight stories per prompt (@fig-06-anchoring).
+
+![Median estimates of GPT-4. Left: Two ways to ask for the effort. Right: Three anchors in the prompt, with one week equal to 30 hours. The scales differ; 88 prompts per condition [@calikli2025, pp. 9-11, 15].](figures/fig-06-anchoring.svg){#fig-06-anchoring}
+
+The left panel changes the *wording*. Asked how much effort the stories need, GPT-4 gave a median of 4,000 hours. Asked how much can be completed in 30 hours, its answers corresponded to a median of 150 hours. The right panel changes a *number*. With one, two or four weeks in the prompt, the median rose from 150 to 220 and 360 hours.
+
+The *model* matters as well: For the first question, Gemini gave 1,000 hours [-@calikli2025, p. 11]. The study covers only three projects and three models, so do not transfer its numbers. The pattern is that the figure follows the question.
+
+### Rules for the course
+
+A figure from a language model is plausible and may still be wrong [@kodukula2025, p. 42]. If you see it first, it could become *your* anchor. The course therefore fixes the order:
+
+1. **The team estimates first**, without the model.
+2. **The model adds missing activities**, for example the review of generated code.
+3. **The team explains the differences and decides.**
+
+Two more rules follow from the evidence. *Keep deadlines and target figures out of the prompt*, because the model's estimate follows them. And *repeat the request*: In a test of user stories, ChatGPT gave the same answer in all three runs in only 61 % of the cases [@ronanki2024, p. 178]. Note prompts and figures in the prompt and decision log.
+
+These rules are precautions, and no study cited here has tested them. Çalıklı and Alhamed [-@calikli2025, p. 19] propose the opposite, also untested: Start from the model's figure and adjust it.
+
+## In practice: Fornebubanen {#sec-06-in-practice}
+
+Fornebubanen is a new metro line of about 7.7 km, entirely in tunnel, from Majorstuen in Oslo to Fornebu. It has six stations and has been under construction since December 2020 [@kommunerevisjonen2024, pp. 9-11].
+
+Its budget has two frames, as in Chapter 2. The project stays within the management frame, *P50*, with a probability of 50 %, and within the cost frame, *P85*, with 85 % [@kommunerevisjonen2024, p. 14]. @fig-06-fornebubanen shows how both moved.
+
+![The frames of Fornebubanen, P50 as a dot and P85 as a ring. Only the first two rows share a price level, so only they can be compared directly [@kommunerevisjonen2024, pp. 5, 9, 39-40; @fornebubanen2022].](figures/fig-06-fornebubanen.svg){#fig-06-fornebubanen}
+
+**2019: The approval.** The city council adopts a P50 of 16.2 and a P85 of 18.5 billion NOK, in 2018 prices. The opening is planned for 2027 [@kommunerevisjonen2024, pp. 5, 9, 39-40].
+
+**2022: The second look.** An external quality assurance arrives at a P50 of 20.5 and a P85 of 23.2 billion NOK in the same prices. Even the new P50 is above the old P85. Completion is now expected in June 2029, possibly a year earlier or later. The main cause of the delay is Skøyen station, which is more complicated to build than assumed. Stations, the depot and the design cost more, too, and the quality assurer asks for a larger allowance for uncertainty than calculated before [@fornebubanen2022].
+
+**2024: The audit.** The municipal audit office finds close follow-up of the contractors, established cost control and a gap: The project has not decided when an uncertainty is to be estimated with three values, best, worst and most likely [@kommunerevisjonen2024, pp. 5-8].
+
+**2025: The status.** Fornebu station and the depot are about a year late, because a contractor fell behind its production plan. The costs are expected to exceed the price-adjusted P50 of 27.5 billion NOK, but not the P85 of 31.2 billion [@akershus2025].
+
+What does the case teach? This is our reading: The first frames were set before the detailed design, where the cone is wide. The correction came from outside, from people who had not made the plan. And two figures say more than one: Instead of "over budget", the news of 2025 is "above the management frame, inside the cost frame".
+
+## What to remember {#sec-06-what-to-remember}
+
+- Requirements exist on the levels of business, user and function. Non-functional requirements apply to all of them and must be measurable.
+- Combine elicitation techniques, and write acceptance criteria as given-when-then, so that they can be tested.
+- An estimate is not a target. Report it as a range with a probability, and estimate again when decisions have been made.
+- Your own plan shows the inside view. Correct it with the outside view: What did comparable projects need?
+- Effort grows faster than size, and communication paths grow faster than the team.
+- Use at least two methods and explain the difference. Function points stay the same whoever writes the code.
+- A language model estimates quickly, but wording and numbers in the prompt shift its answer. The team estimates first.
+
+## Self-check {#sec-06-self-check .unnumbered}
+
+Try these before the next lecture. All of them can be answered from this chapter.
+
+::: {#exr-06-testable}
+## Ready for a test?
+
+Which of these is a non-functional requirement that can be tested?
+
+a. The app must be fast on all phones
+b. The user can save a route and open it again
+c. A route is displayed within three seconds for 95 % of requests on a 4G connection
+d. Oslo attracts more visitors with disabilities
+
+*Basic · @sec-06-requirements*
+:::
+
+::: {#exr-06-target}
+## Before the season
+
+The sponsor writes: "The app must be online before the tourist season." What is this?
+
+a. An estimate, because it contains a date
+b. A target, because it states a desired outcome
+c. A commitment, because the sponsor has written it down
+d. An outside view, because the sponsor is not on the team
+
+*Basic · @sec-06-why-estimates-fail*
+:::
+
+::: {#exr-06-two-methods}
+## Two methods, two results
+
+Bottom-up gives 230 hours, function points give 285 hours. What do you do first?
+
+a. Take the average, because errors cancel out
+b. Take the lower figure, because the sponsor will like it
+c. Take the higher figure, because it is safer
+d. Find out what explains the difference
+
+*Basic · @sec-06-methods*
+:::
+
+::: {#exr-06-median-mean}
+## On budget and 1.8 times over?
+
+In the study of IT projects, the median ratio of actual to estimated cost is 1.0 and the mean is 1.8. How can both be true?
+
+a. A small share of projects with very large overruns pulls the mean up
+b. Most projects cost 1.8 times their estimate
+c. Half of the projects were terminated and count as zero
+d. The median describes small projects, the mean large ones
+
+*Basic · @sec-06-why-estimates-fail*
+:::
+
+::: {#exr-06-criteria}
+## Write the test first
+
+Take the user story: "As a visitor, I want to save a route, so that I can use it again tomorrow." Write one functional and one non-functional acceptance criterion in the given-when-then form.
+
+*Applied · @sec-06-process*
+:::
+
+::: {#exr-06-outside}
+## Correct your own plan
+
+Your group adds up its tasks for a new feature and arrives at 60 hours. For your last five features, actual hours divided by estimated hours were 1.0, 1.1, 1.4, 1.5 and 2.5. Give a forecast from the outside view and a range. Then a member says: "The 2.5 does not count, that was the week when Kim was ill." What do you answer?
+
+*Applied · @sec-06-why-estimates-fail*
+:::
+
+::: {#exr-06-three-values}
+## Five days, says the developer
+
+For one task, a developer names 3 days as the best case, 5 as most likely and 13 as the worst case. Compute the expected value with PERT. The project manager wants to put "5 days" into the plan. Explain in two or three sentences why this is risky.
+
+*Applied · @sec-06-ranges-and-groups*
+:::
+
+::: {#exr-06-fornebu}
+## Seventy per cent more?
+
+A commentator writes: "The P50 of Fornebubanen rose from 16.2 to 27.5 billion NOK. The estimate was wrong by 70 %." Use @fig-06-fornebubanen to judge the statement. Which comparison would be fair, and what does it show?
+
+*Applied · @sec-06-in-practice*
+:::
+
+{{< include _06-interactive.qmd >}}
+
+## Related milestone {#sec-06-related-milestone .unnumbered}
+
+**Milestone 6: Requirements and estimate.** Specify the requirements of your product, break the work up to version 1.0 down into work packages and estimate them. The scope of your PID is the basis.
+
+- **Requirements**: Functional and non-functional, including WCAG 2.1 AA and data minimisation
+- **WBS**: Six to ten work packages
+- **Estimate**: Effort and cost for each work package; the budget is hours times rate
+- **Resources**: An owner for each work package, linked to the schedule and the budget
+- **Timeline**: A Gantt chart with milestones and dependencies, with the critical path marked
+- **Recommended**: A second estimation method with the differences explained, and a reserve for risks (Chapter 8)
+
+Upload the result to Canvas by the deadline set there. It feeds sections 4 (project plan) and 8 (funding and budget) of the project proposal.
+
+## Glossary terms introduced {#sec-06-glossary .unnumbered}
+
+Analysis effort method, anchoring, bottom-up estimation, Brooks's law, business requirement, COCOMO, commitment, cone of uncertainty, Delphi method, elicitation, estimate, function point analysis, functional requirement, given-when-then, inside view, ISO/IEC 25010, non-functional requirement, outside view, parametric model, PERT, planning fallacy, planning poker, reference class forecasting, requirement, requirements engineering, sample method, tacit knowledge, target, three-point estimation, traceability, use case, user requirement.
+
+## Further reading {#sec-06-further-reading .unnumbered}
+
+Before the next chapter, read Chapters 11 to 13 of Cadle and Yeates [-@cadle2008], Kodukula and Vinueza [-@kodukula2025, pp. 178-197] and @philipp2022.
+
+## References {#sec-06-references .unnumbered}
+
+::: {#refs}
+:::

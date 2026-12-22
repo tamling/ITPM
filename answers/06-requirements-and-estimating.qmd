@@ -1,0 +1,19 @@
+<!-- Answer key - source-only. answers/ is excluded from every render (see _quarto.yml), so this never appears on the site. DRAFT for review by the lecturer. -->
+
+# Chapter 6 - answer key {.unnumbered}
+
+1. **Ready for a test? - c.** It says how well the system works, and with a number, a share and a condition it can be measured. (a) is non-functional, but nobody can test "fast"; (b) is a functional requirement; (d) is a business requirement. (*Requirements*)
+
+2. **Before the season - b.** The sentence states a desired outcome and says nothing about the amount of work. (a) A date alone is not a prediction, and there is no range. (c) A commitment is a promise to deliver, and it would have to come from those who deliver, based on an estimate. (d) The outside view is a method that uses the outcomes of comparable projects; who speaks is irrelevant. (*Why estimates fail*)
+
+3. **Two methods, two results - d.** A large difference is a hint, for example at work missing in the WBS or at a rate that does not fit. (a) An average hides the reason. (b) follows the pressure to estimate low, and the overrun will be remembered. (c) is more cautious, but it still puts an unexplained number into the budget. (*Estimation methods*)
+
+4. **On budget and 1.8 times over? - a.** The median is the middle project; the mean reacts to extreme values. About one project in ten cost more than twice its estimate, and these pull the mean up. (b) contradicts the median. (c) is wrong, because terminated projects are not in the data at all. (d) is invented; both figures describe the same projects. (*Why estimates fail*)
+
+5. **Write the test first.** *Functional*, for example: Given a visitor has planned a route, when they press "Save" and open the app again the next day, then the route appears in the list of saved routes. *Non-functional*, for example: Given ten saved routes, when the visitor opens the list, then it is displayed within two seconds in 95 % of cases; or: Given a visitor who uses only the keyboard, when they save a route, then every step works without a mouse; or, on privacy: Given a saved route, when the network traffic is checked, then no personal data has left the device. A good answer has an observable "then"; "works well" or "fast" does not count.
+
+6. **Correct your own plan.** The median ratio is 1.4, so the forecast is 60 x 1.4 = 84 hours. The range from the class is 60 x 1.0 = 60 to 60 x 2.5 = 150 hours. To the member: The outside view keeps the bad week in, because something of this kind can happen again even if it will not be the same illness. Removing it with the argument "this was special" leads back to the inside view. A strong answer adds that five features are a small class, so the result is a rough correction.
+
+7. **Five days, says the developer.** (3 + 4 x 5 + 13)/6 = 36/6 = 6.0 days. Five days is only the most likely value. The worst case is much further away (8 days) than the best case (2 days), so an overrun can be larger than any gain. As in the example of the chapter, the most likely value is then met with a probability below 50 %. The plan should state a range or a duration with its probability.
+
+8. **Seventy per cent more?** The arithmetic is right (27.5 / 16.2 = 1.70), the comparison is not: 16.2 billion is in 2018 kroner, 27.5 billion in current kroner with price growth, so part of the difference is inflation and no error of the estimate. The fair comparison is between the first two rows, both in 2018 kroner: P50 from 16.2 to 20.5 billion, plus 4.3 billion or about 27 %; P85 from 18.5 to 23.2 billion, plus 4.7 billion. This is still a large increase, and the new P50 lies above the old P85. A strong answer names causes (Skøyen station more complicated than assumed, costlier stations, depot and design) and the larger allowance for uncertainty.

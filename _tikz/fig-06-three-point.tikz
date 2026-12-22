@@ -1,0 +1,13 @@
+% BU5300_Lecture6_v1.8.tex: Three-point estimation
+\begin{tikzpicture}[font=\scriptsize,x=0.62cm]
+    \draw[kgrey,->] (3,0) -- (13,0) node[right,font=\tiny]{days};
+    \foreach \x in {4,6,8,10,12}{\draw[kgrey] (\x,0) -- (\x,-0.06); \node[font=\tiny,text=kgrey,anchor=north] at (\x,-0.06) {\x};}
+    \node[kdot=7pt] at (4,0.18) {};
+    \foreach \k in {0,...,3}{\node[kdot=7pt] at (6,0.18+\k*0.27) {};}
+    \node[kdot=7pt] at (12,0.18) {};
+    \node[ktiny,anchor=south] at (4,0.34) {O = 4: Weight 1};
+    \node[ktiny,anchor=south] at (6,1.15) {M = 6: Weight 4};
+    \node[ktiny,anchor=south] at (12,0.34) {P = 12: Weight 1};
+    \draw[kristiania,thick,dashed] (6.667,0) -- (6.667,0.9);
+    \node[font=\tiny,text=kristiania,anchor=west] at (6.75,0.72) {E = 6.67};
+  \end{tikzpicture}

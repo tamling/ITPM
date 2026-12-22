@@ -1,0 +1,8 @@
+% BU5300_Lecture6_v1.8.tex: Elicitation techniques compared
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t [count=\j] in {{people\\reached},depth,{tacit\\knowledge},{effort for\\the team},disturbance}{\node[ktiny] at (\j*1.55+1.6,0.25) {\t};}
+    \foreach \o/\a/\b/\c/\d/\e [count=\i] in {document analysis/0/2/0/1/0,observation/1/4/4/3/3,questionnaire/4/1/0/2/1,interview/1/4/2/2/2,workshop/2/3/2/3/2,prototype review/2/3/3/2/1}{
+      \pgfmathsetmacro{\yy}{-\i*0.275+0.11}
+      \node[klab,font=\tiny,anchor=east] at (2.35,\yy) {\o};
+      \kball{3.15,\yy}{\a} \kball{4.7,\yy}{\b} \kball{6.25,\yy}{\c} \kball{7.8,\yy}{\d} \kball{9.35,\yy}{\e}}
+  \end{tikzpicture}

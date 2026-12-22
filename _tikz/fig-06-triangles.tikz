@@ -1,0 +1,11 @@
+% BU5300_Lecture6_v1.8.tex: Plan-driven and agile requirements
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kristiania,thick,fill=kristiania!8] (0,0) -- (2.6,0) -- (1.3,0.8) -- cycle;
+    \node[above,font=\scriptsize\bfseries] at (1.3,0.8) {Fixed: Requirements};
+    \node[below,font=\scriptsize\bfseries] at (1.3,-0.02) {Estimated: Cost, time};
+    \node[font=\tiny,text=kgrey] at (1.3,-0.62) {plan-driven};
+    \draw[kristiania,thick,fill=kristiania!30] (5.6,0.8) -- (8.2,0.8) -- (6.9,0) -- cycle;
+    \node[above,font=\scriptsize\bfseries] at (6.9,0.8) {Fixed: Cost, time};
+    \node[below,font=\scriptsize\bfseries] at (6.9,-0.02) {Estimated: Scope};
+    \node[font=\tiny,text=kgrey] at (6.9,-0.62) {agile};
+  \end{tikzpicture}

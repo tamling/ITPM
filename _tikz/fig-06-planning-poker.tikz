@@ -1,0 +1,16 @@
+% BU5300_Lecture6_v1.8.tex: Group estimation: Delphi and planning poker
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\scriptsize\bfseries] at (1.6,1.0) {Round 1};
+    \foreach \x/\v/\c in {0/2/kristiania,1.05/5/kgrey,2.1/5/kgrey,3.15/13/kristiania}{
+      \kperson{\x,0}{\c}{1.2}
+      \node[draw=\c,thick,fill=white,minimum width=0.34cm,minimum height=0.44cm,inner sep=0pt,rounded corners=1pt,font=\tiny\bfseries,text=\c] at (\x+0.38,0.62) {\v};}
+    \draw[arr] (3.95,0.35) -- (5.45,0.35);
+    \node[ktiny] at (4.7,0.62) {lowest and highest};
+    \node[ktiny] at (4.7,0.08) {explain, all re-estimate};
+    \node[klab,font=\scriptsize\bfseries] at (7.85,1.0) {Round 2};
+    \foreach \x in {6.25,7.3,8.35,9.4}{
+      \kperson{\x,0}{kgrey}{1.2}
+      \node[draw=kgrey,thick,fill=white,minimum width=0.34cm,minimum height=0.44cm,inner sep=0pt,rounded corners=1pt,font=\tiny\bfseries,text=ink] at (\x+0.38,0.62) {5};}
+    \node[ktiny] at (7.85,-0.28) {agreed: 5 story points};
+    \node[ktiny] at (1.6,-0.28) {cards revealed together};
+  \end{tikzpicture}

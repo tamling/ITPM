@@ -1,0 +1,82 @@
+# Questions file for chapters/06-requirements-and-estimating.qmd.
+# Content matches the chapter's Self-check section and the answer key in
+# answers/ (same numbering). DRAFT for review by the lecturer.
+quiz_title: "Chapter 06 - Self-check"
+chapter: 06-requirements-and-estimating
+
+questions:
+  - id: q1
+    type: mcq
+    section: sec-06-requirements
+    difficulty: basic
+    text: "Which of these is a non-functional requirement that can be tested?"
+    options:
+      - "The app must be fast on all phones"
+      - "The user can save a route and open it again"
+      - "A route is displayed within three seconds for 95 % of requests on a 4G connection"
+      - "Oslo attracts more visitors with disabilities"
+    correct: 3
+
+  - id: q2
+    type: mcq
+    section: sec-06-why-estimates-fail
+    difficulty: basic
+    text: "The sponsor writes: \"The app must be online before the tourist season.\" What is this?"
+    options:
+      - "An estimate, because it contains a date"
+      - "A target, because it states a desired outcome"
+      - "A commitment, because the sponsor has written it down"
+      - "An outside view, because the sponsor is not on the team"
+    correct: 2
+
+  - id: q3
+    type: mcq
+    section: sec-06-methods
+    difficulty: basic
+    text: "Bottom-up gives 230 hours, function points give 285 hours. What do you do first?"
+    options:
+      - "Take the average, because errors cancel out"
+      - "Take the lower figure, because the sponsor will like it"
+      - "Take the higher figure, because it is safer"
+      - "Find out what explains the difference"
+    correct: 4
+
+  - id: q4
+    type: mcq
+    section: sec-06-why-estimates-fail
+    difficulty: basic
+    text: "In the study of IT projects, the median ratio of actual to estimated cost is 1.0 and the mean is 1.8. How can both be true?"
+    options:
+      - "A small share of projects with very large overruns pulls the mean up"
+      - "Most projects cost 1.8 times their estimate"
+      - "Half of the projects were terminated and count as zero"
+      - "The median describes small projects, the mean large ones"
+    correct: 1
+
+  - id: q5
+    type: applied
+    section: sec-06-process
+    difficulty: applied
+    text: "Take the user story: \"As a visitor, I want to save a route, so that I can use it again tomorrow.\" Write one functional and one non-functional acceptance criterion in the given-when-then form."
+    sample_answer: "Functional: Given a visitor has planned a route, when they save it and open the app again the next day, then the route appears in the list of saved routes. Non-functional: Given a visitor who uses only the keyboard, when they save a route, then every step works without a mouse. The result must be observable."
+
+  - id: q6
+    type: applied
+    section: sec-06-why-estimates-fail
+    difficulty: applied
+    text: "Your group adds up its tasks for a new feature and arrives at 60 hours. For your last five features, actual hours divided by estimated hours were 1.0, 1.1, 1.4, 1.5 and 2.5. Give a forecast from the outside view and a range. Then a member says: \"The 2.5 does not count, that was the week when Kim was ill.\" What do you answer?"
+    sample_answer: "The median ratio is 1.4, so the forecast is 84 hours, with a range from 60 to 150 hours. The bad week stays in, because something of this kind can happen again; leaving it out leads back to the inside view. Five features are a small class, so the correction is rough."
+
+  - id: q7
+    type: applied
+    section: sec-06-ranges-and-groups
+    difficulty: applied
+    text: "For one task, a developer names 3 days as the best case, 5 as most likely and 13 as the worst case. Compute the expected value with PERT. The project manager wants to put \"5 days\" into the plan. Explain in two or three sentences why this is risky."
+    sample_answer: "(3 + 4 x 5 + 13)/6 = 6 days. Five days is only the most likely value. The worst case is much further away than the best case, so the task will probably take longer than five days. The plan should state a range or a duration with its probability."
+
+  - id: q8
+    type: applied
+    section: sec-06-in-practice
+    difficulty: applied
+    text: "A commentator writes: \"The P50 of Fornebubanen rose from 16.2 to 27.5 billion NOK. The estimate was wrong by 70 %.\" Use the figure in the chapter to judge the statement. Which comparison would be fair, and what does it show?"
+    sample_answer: "The two figures have different price levels: 2018 kroner and current kroner with price growth. In 2018 kroner, the P50 rose from 16.2 to 20.5 billion NOK, by 4.3 billion or about 27 %, and the P85 from 18.5 to 23.2 billion. This is still a large increase, and the new P50 is above the old P85."

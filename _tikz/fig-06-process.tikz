@@ -1,0 +1,8 @@
+% BU5300_Lecture6_v1.8.tex: The requirements engineering process
+\begin{tikzpicture}[font=\scriptsize]
+    \node[klab,font=\scriptsize\bfseries,text=kristiania] at (0,0.1) {requirements management};
+    \node[ktiny] at (0,-0.2) {traceability, change control, versions};
+    \foreach \a/\t/\p [count=\i] in {90/elicitation/above,0/analysis and negotiation/right,-90/specification/below,180/validation/left}{
+      \node[kdot=8pt,label={[klab,label distance=2pt]\p:\t}] (p\i) at (\a:2.4 and 0.62) {};}
+    \foreach \i/\j in {1/2,2/3,3/4,4/1}{\draw[carr=22,shorten >=3pt,shorten <=3pt] (p\i) to (p\j);}
+  \end{tikzpicture}
