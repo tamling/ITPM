@@ -492,5 +492,4 @@ Before the next chapter, read the complete Scrum Guide [@schwaber2020], Kodukula
 
 ## References {#sec-03-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>

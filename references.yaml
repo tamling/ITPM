@@ -57,7 +57,7 @@ references:
   x-check: verified
 - id: boehm2001
   type: article-journal
-  author: [{family: Boehm, given: B. W.}, {family: Basili, given: V. R.}]
+  author: [{family: Boehm, given: Barry W.}, {family: Basili, given: V. R.}]
   issued: {date-parts: [[2001]]}
   title: Software defect reduction top 10 list
   container-title: Computer
@@ -181,20 +181,6 @@ references:
   number: GAO-14-694
   URL: https://www.gao.gov/products/gao-14-694
   x-check: verified
-- id: github-issues
-  type: webpage
-  author: [{literal: GitHub}]
-  accessed: {date-parts: [[2026, 12, 7]]}
-  title: About issues
-  container-title: GitHub Docs
-  x-missing: [URL]
-- id: github-linking
-  type: webpage
-  author: [{literal: GitHub}]
-  accessed: {date-parts: [[2026, 12, 7]]}
-  title: Linking a pull request to an issue
-  container-title: GitHub Docs
-  x-missing: [URL]
 - id: github-nd-a
   type: webpage
   author: [{literal: GitHub}]
@@ -243,27 +229,6 @@ references:
   container-title: GitHub Docs
   URL: https://docs.github.com/en/pull-requests/reference/pull-requests
   x-check: verified
-- id: github-protected-branches
-  type: webpage
-  author: [{literal: GitHub}]
-  accessed: {date-parts: [[2026, 12, 7]]}
-  title: About protected branches
-  container-title: GitHub Docs
-  x-missing: [URL]
-- id: github-pull-requests
-  type: webpage
-  author: [{literal: GitHub}]
-  accessed: {date-parts: [[2026, 12, 7]]}
-  title: Pull requests
-  container-title: GitHub Docs
-  x-missing: [URL]
-- id: github-releases
-  type: webpage
-  author: [{literal: GitHub}]
-  accessed: {date-parts: [[2026, 12, 7]]}
-  title: About releases
-  container-title: GitHub Docs
-  x-missing: [URL]
 - id: griffiths2026
   type: post-weblog
   author: [{family: Griffiths, given: Mike}]
@@ -381,7 +346,7 @@ references:
   type: webpage
   author: [{literal: Likestillings- og diskrimineringsloven}]
   issued: {date-parts: [[2017]]}
-  title: Lov om likestilling og forbud mot diskriminering (LOV-2017-06-16-51)
+  title: Lov om likestilling og forbud mot diskriminering
   container-title: Lovdata
   number: LOV-2017-06-16-51
   URL: https://lovdata.no/dokument/NL/lov/2017-06-16-51

@@ -510,5 +510,4 @@ Before the next chapter, read Cadle and Yeates [-@cadle2008{}, Chapters 3 and 4]
 
 ## References {#sec-01-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>

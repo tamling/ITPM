@@ -551,5 +551,4 @@ Before the next chapter, read Cadle and Yeates [-@cadle2008{}, Chapter 6], Koduk
 
 ## References {#sec-02-references .unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>

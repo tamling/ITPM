@@ -20,5 +20,4 @@ You can highlight and annotate any passage of this script with Hypothesis - sele
 
 ## References {.unnumbered}
 
-::: {#refs}
-:::
+<div id="refs"></div>
