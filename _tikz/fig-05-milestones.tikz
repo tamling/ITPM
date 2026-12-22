@@ -1,0 +1,10 @@
+% BU5300_Lecture5_v1.8.tex: Milestones
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kgrey,thick] (0,0) -- (11.6,0);
+    \foreach \s [count=\i from 0] in {1,G,2,3,4,5,6,7,8,G,9,10,11}{
+      \draw[kgrey] (\i*0.96,-0.07) -- (\i*0.96,0.07);
+      \node[ktiny,anchor=north] at (\i*0.96,-0.13) {\s};}
+    \foreach \p/\t [count=\k] in {0/{M1 team,\\problem},2/{M2 business\\case},3/{M3 lifecycle,\\prototype},4/{M4 product\\backlog},5/{M5 Project\\Initiation Document},6/{M6 require-\\ments, estimate},7/{M7 progress\\report},8/{M8 Definition\\of Done, risks},10/{M9 stakeholders,\\user tests},11/{M10 change\\plan, demo},12/{proposal,\\reflection}}{
+      \ifnum\k=5 \node[diamond,fill=kristiania,inner sep=2.6pt] at (\p*0.96,0) {};\else\node[diamond,fill=kgrey!70,inner sep=1.8pt] at (\p*0.96,0) {};\fi
+      \ifodd\k \node[klab,font=\tiny,anchor=south] at (\p*0.96,0.14) {\t};\else\node[klab,font=\tiny,anchor=north] at (\p*0.96,-0.36) {\t};\fi}
+  \end{tikzpicture}

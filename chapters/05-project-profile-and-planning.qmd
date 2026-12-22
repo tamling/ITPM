@@ -1,3 +1,590 @@
+{{< include ../includes/ai-note.qmd >}}
+
 # Project profile and planning {#sec-05-project-profile-and-planning}
 
-This chapter is being written.
+::: {.callout-note}
+## Learning outcomes
+
+After this chapter you can:
+
+- **name** the stages of a development project and check whether a project is ready to start
+- **write** the core of a Project Initiation Document: Measurable objectives, scope, assumptions, constraints and roles
+- **break down** the work of a project into products and work packages
+- **calculate** a critical path and total float, also with a lag, and explain what a delay does to the end date
+- **distinguish** resource smoothing from resource levelling, and explain what a baseline is for
+- **judge** a plan that a language model has drafted, and name what the team has to check
+:::
+
+The backlog of Chapter 4 says what to build and in which order. It does not say who builds it, under which conditions, and by when. What is *not* part of the project? What happens to the end date if one task takes three days longer?
+
+This chapter defines the project, breaks down the work, puts it on a time axis and checks whether the team can do it. The Smart Tourist Navigation (STN) app returns as the example. All its figures are invented for teaching.
+
+## The profile of a project {#sec-05-profile}
+
+### Stages and their products
+
+Development projects differ, but they pass through similar stages. The *generic process model* of Cadle and Yeates names them (@tbl-05-process-model).
+
+::: {#tbl-05-process-model}
+| Stage | Main activities | Main products |
+|:------------|:--------------------------------|:-------------------------------------------|
+| Pre-project | Scope, tender, supplier choice | Statement of work, proposal, contract |
+| Start-up | Agree the scope, organise, plan | Project Initiation Document, project plan, quality plan |
+| Development | Requirements, design, build, test | Specification, design, tested system |
+| Completion | Delivery, training, acceptance | Acceptance certificate, trained users |
+| Operation | Live running, fixes, changes | Fixes and enhancements |
+| Review | Compare plan and actual results | Lessons learned |
+
+The generic process model: Each stage ends with defined products [after @cadle2008{}, Chapter 7].
+:::
+
+The model assumes that an external supplier builds the system, which explains the tender and the contract. It leaves the method open: The development stage can run in one pass or in sprints. Read the third column as a checklist. A stage is not finished because time has passed; it is finished when its products exist.
+
+### How much planning up front?
+
+The *start-up stage* turns an approved business case into a managed project. How long should it take? Flyvbjerg and Gardner [-@flyvbjerg2023{}, Chapter 1] answer with "think slow, act fast": Projects do not go wrong so much as start wrong. So plan slowly, then deliver fast.
+
+But a slow start can become very slow. @jorgensen2024 reviewed 42 studies and added Norwegian data (@fig-05-startup). His span is wider than the start-up stage above: It begins with the first study and ends with the start of development.
+
+![Time from the first study to the start of development. The bars use different measures: A median for 17 state projects, means for a survey of 2018 with 66 projects of 20 to 100 million Norwegian kroner (NOK), which is not representative [@jorgensen2024, p. 80].](figures/fig-05-startup.svg){#fig-05-startup width=90%}
+
+In the survey, the length of the start-up was almost unrelated to the outcome of the project [-@jorgensen2024, p. 80]. Agile development has hardly shortened the start-up either [-@jorgensen2024, p. 82].
+
+The advice is not "plan less" but "plan to fit": The detail should follow the risk and the complexity of the project. For projects with low risk, a high level of detail seems to do harm. On the other hand, some failures came from too little early detail on the architecture [-@jorgensen2024, p. 84]. The evidence on causes is weak, as the paper itself says [-@jorgensen2024, pp. 83, 85].
+
+### Is the project ready to start?
+
+"Could you build us an app by summer?" is an idea, not a project. Before the work starts, the sponsor and the project manager have to agree on a minimum.
+
+::: {#def-05-project-order}
+## Project order
+
+A project order is the order to carry out a project or a phase. It contains at least the objectives, the expected results, the constraints, the responsibilities, the planned resources and the agreement of sponsor and project manager [@din2009, p. 12].
+:::
+
+![The minimum content of a project order as traffic lights. Green: Met; yellow: Partly met; red: Missing. The status is illustrative: A student group before Milestone 5.](figures/fig-05-preconditions.svg){#fig-05-preconditions width=90%}
+
+@fig-05-preconditions works for your own group as well. Two habits help. If the order was only given orally, write it down and let the sponsor confirm it. And do not simply accept the sponsor's budget and date: Make your own estimate and compare. An estimate that is set low to please the sponsor still fixes the budget for the whole project [@wieczorrek2011, pp. 62-63].
+
+PRINCE2 (Chapter 2) checks the prerequisites in a process of its own; then the project board decides whether the initiation may begin [@peoplecert2023].
+
+## Defining the project {#sec-05-initiation}
+
+### Charter and Project Initiation Document
+
+Two departments disagree after four months. One says that the app was always meant to sell tickets; the other has never heard of it. Who is right, if nothing was written down? Two documents prevent this.
+
+::: {#def-05-charter}
+## Project charter
+
+A project charter formally authorises the project and gives the project manager the authority to use the resources of the organisation. It states the objectives, scope, stakeholders and high-level deliverables [@kodukula2025, p. 123].
+:::
+
+::: {#def-05-pid}
+## Project Initiation Document
+
+A Project Initiation Document (PID) defines the project as a basis for planning and control: What it is, why it is done, how it is run and who is involved [@cadle2008{}, Chapter 7].
+:::
+
+The charter is a term of the Project Management Institute (PMI), the PID comes from PRINCE2. The charter *authorises*; the PID also says how the project will be *run* (@fig-05-charter-pid).
+
+![A PID contains the content of a charter and adds how the project is run.](figures/fig-05-charter-pid.svg){#fig-05-charter-pid width=85%}
+
+No single format is prescribed. @tbl-05-pid lists the usual components.
+
+::: {#tbl-05-pid}
+| Component | Content |
+|:--------------------------|:-----------------------------------------------------|
+| Definition and scope | Objectives, deliverables, scope, assumptions, constraints |
+| Approach and milestones | Lifecycle, stages or releases, key milestones |
+| Business case and funding | Justification, success criteria, amount and status of the funding |
+| People and roles | Organisation chart, responsibilities, stakeholders |
+| Management approaches | Quality, change control, risk and communication |
+| Plan and controls | Project plan, tolerances, measurement of progress |
+
+Components of a Project Initiation Document [after @cadle2008{}, Chapter 7; @peoplecert2023].
+:::
+
+Regular revision is worth more than a perfect first version. The PID names the key milestones, but it does not yet need the detailed schedule.
+
+### Who does what: The RACI chart
+
+"I thought you were doing the accessibility test" - a small table can prevent this sentence.
+
+::: {#def-05-raci}
+## RACI chart
+
+A RACI chart assigns each task to roles as *responsible* (does the work), *accountable* (is ultimately answerable), *consulted* (gives input before a decision) or *informed* (is kept up to date) [@kodukula2025, pp. 155-156].
+:::
+
+::: {#tbl-05-raci}
+| Task | Sponsor | Product owner | Developers | Project manager |
+|:-------------------|:-------:|:-------:|:-------:|:-------:|
+| Business case | A | C | I | R |
+| Product backlog | I | A, R | C | I |
+| Build increment | I | C | A, R | I |
+| Accessibility test | I | A, R | C | I |
+| Progress report | I | C | C | A, R |
+
+A RACI chart for the course project. Adapt it to the roles in your group.
+:::
+
+Check the chart row by row. Each task needs at least one R and one A, and usually only one person is accountable. If two are, each may assume that the other one takes care of it.
+
+## Objectives and scope {#sec-05-objectives-and-scope}
+
+### From problem to objective
+
+Objectives often start as a wish: "We need an app." It is safer to start with a problem. *Objectives analysis*, a step of the logical framework approach, works in two moves [@norad1999, pp. 30-37]. First draw a *problem tree*: The main problem in the middle, its causes below, its effects above. Then reword every box into the state you want. The result is an *objective tree* (@fig-05-objective-tree). Causes become means, effects become ends.
+
+![A problem tree and the objective tree derived from it, for the STN app. Read both from the bottom to the top.](figures/fig-05-objective-tree.svg){#fig-05-objective-tree}
+
+Now test it: Every objective must answer a problem that you have documented, and every means must answer a cause. At the top, the tree connects to the goals of the sponsor; at the bottom, the means turn into work.
+
+Can a language model do this for you? ChatGPT has derived objectives for a fictional company from an attached company profile [@kodukula2025, pp. 83-85]. But it has no access to the problems of *your* users; you have to ask them.
+
+### Objectives you can fail
+
+"The app shall make Oslo more accessible to visitors." Nobody can disagree with this sentence, and nobody can ever show that it was missed.
+
+::: {#def-05-success-criterion}
+## Objective and success criterion
+
+An objective states what the project must achieve. A success criterion states how the achievement is measured, so that the result can be accepted or rejected.
+:::
+
+A common test is *SMART*: Specific, measurable, agreed to, realistic and time-bound [@kodukula2025, p. 83]. "Screen-reader users can follow routes by 1 June" is better, but how many of them, and how do you find out?
+
+For @gilb2005, a *scale* says what is measured, and a *meter* says how. Then you set levels on the scale (@fig-05-success-criteria): *Past* is where you are, *goal* is the target, and *fail* is the limit at which the result is no longer acceptable.
+
+![One success criterion with three levels [after @gilb2005]. The figures are illustrative.](figures/fig-05-success-criteria.svg){#fig-05-success-criteria}
+
+Agree on the fail level before anybody has seen the result. Success criteria are not limited to usability; they can also concern adoption, money or sustainability.
+
+::: {#exm-05-okr}
+## Objectives and key results at Google
+
+Google sets *objectives and key results* (OKRs): Three to five ambitious objectives, each with around three measurable key results. Every key result is graded from 0.0 to 1.0, and the objective gets the rough average. The best range is 0.6 to 0.7. Whoever reaches 1.0 every time has set the goals too low [@google2016].
+:::
+
+An OKR grade shows how far a team came with an ambitious goal. A success criterion in a PID decides whether the result is accepted.
+
+### What is in, what is out
+
+Scope grows by one small wish at a time.
+
+::: {#def-05-scope}
+## Scope statement and scope creep
+
+The scope statement separates what the project delivers from what it does not deliver. Scope creep is the uncontrolled growth of scope.
+:::
+
+![The scope of the STN app: What the project delivers, and what it does not.](figures/fig-05-scope.svg){#fig-05-scope}
+
+"Payment is out of scope" costs one line today; without that line, it costs a discussion in week eight (@fig-05-scope). Two more lists belong next to the scope [@kodukula2025, pp. 122-123]:
+
+- **Assumptions** are what the plan takes as given. *An open data source for public transport is available and free of charge.*
+- **Constraints** are the limits of the plan. *The product stores no personal data; it meets the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA; it is a single HTML file.*
+
+An assumption that may turn out to be false is also a risk (Chapter 8).
+
+To *draw* the boundary, use a *context diagram* [@wiegers2013, p. 92]. It shows the system as a single circle, surrounded by the people and systems that exchange data with it (@fig-05-context-diagram).
+
+![Context diagram of the STN app. Each arrow names the data that crosses the boundary.](figures/fig-05-context-diagram.svg){#fig-05-context-diagram}
+
+The route planner fails if the transport data fail, although the project does not build them. Every external source in the diagram belongs in your list of assumptions.
+
+## Breaking down the work {#sec-05-breaking-down}
+
+### Nine steps, and the way back
+
+Wieczorrek and Mertens [-@wieczorrek2011, pp. 136-139] divide project planning into nine steps (@fig-05-planning-sequence). Each uses the results of the steps before it. You cannot schedule work that you have not listed.
+
+![The nine steps of project planning [after @wieczorrek2011, pp. 136-139]. Red steps are covered in this chapter, grey steps in the chapters named below them.](figures/fig-05-planning-sequence.svg){#fig-05-planning-sequence}
+
+If the schedule misses a fixed date, you go back (dashed arrow): More people on the tasks that cause the delay, or a better sequence. Cutting the scope comes last in this method, and it needs the consent of the sponsor [-@wieczorrek2011, pp. 151-152].
+
+### Products first
+
+::: {#def-05-pbs}
+## Product breakdown structure
+
+A product breakdown structure (PBS) decomposes the output of the project into products and their parts.
+:::
+
+![Product breakdown structure of the STN app. The products of one level together form the product above them.](figures/fig-05-pbs.svg){#fig-05-pbs}
+
+The PBS contains *things*, not activities. It fixes what is built, and through the gaps also what is not built [@wieczorrek2011, p. 140]. PRINCE2 starts its planning here. Each product gets a short description with its purpose, its composition and its quality criteria [@peoplecert2023].
+
+### Then the work
+
+::: {#def-05-wbs}
+## Work breakdown structure and work package
+
+A work breakdown structure (WBS) decomposes the total scope of work of a project hierarchically [@kodukula2025, p. 140]. Its smallest element is the work package: A self-contained task with a defined result and effort that can be completed by a fixed date [@din2009, p. 7].
+:::
+
+![Work breakdown structure for the same project. The nine entries on the lowest level are the work packages.](figures/fig-05-wbs.svg){#fig-05-wbs}
+
+"Report progress" and "Run user tests" in @fig-05-wbs are work, but they are not products. A plan made from the product alone forgets them. Four rules make a WBS usable [@kodukula2025, pp. 140-142]:
+
+- **Complete**: The *100 % rule* says that the WBS contains all the work in scope, including project management, and nothing else.
+- **Verb first**: "Import open data", not "data".
+- **Output and owner**: Each work package has a measurable outcome and one accountable person.
+- **Balanced**: Neither too broad nor too detailed. Four to five levels are enough for most projects. For your course project, six to ten work packages will do.
+
+The WBS says *what* must be done, not *when*. The order comes from the schedule, and the effort for each package from the estimate in Chapter 6.
+
+### In agile projects
+
+Agile projects split the product into *epics* and *user stories* (Chapter 4) instead of a PBS, and they add detail only when it is needed (@fig-05-agile-breakdown).
+
+![The grain of agile planning: Many small tasks for the next sprint, a few large themes for later.](figures/fig-05-agile-breakdown.svg){#fig-05-agile-breakdown width=90%}
+
+The *release plan* assigns epics to releases and milestones. The *sprint plan* contains the stories and tasks of the next sprint only [@kodukula2025, pp. 227-228].
+
+Hybrid projects do both: Planning and gates for the governance, Scrum for the delivery. Decide early which part runs in which way [@reiff2022, p. 57]. The mixture costs extra reports and documentation. It suits large or uncertain projects; the smallest ones do not justify the effort [-@reiff2022, pp. 55-56]. This advice rests mostly on experience: Only two of the 34 papers reviewed measured project success [-@reiff2022, p. 59].
+
+## Scheduling {#sec-05-scheduling}
+
+### Dependencies
+
+You cannot test what has not been built. *Dependencies* like this one determine the order of the activities and the earliest date of delivery. In a *network diagram*, the nodes are usually activities and the arrows dependencies [@kodukula2025, p. 148].
+
+![Network diagram for seven activities. Dark: Critical path, explained below.](figures/fig-05-network.svg){#fig-05-network}
+
+In @fig-05-network, every arrow means "finish first, then start". This is the default; @fig-05-dependency-types shows three other types and two adjustments: A *lag* delays the successor by a fixed time, and a *lead* lets it start before the predecessor has finished [@microsoft-nd-d].
+
+![Four dependency types, a lag and a lead. The arrow runs from the end of the predecessor that sets the condition to the end of the successor that has to wait.](figures/fig-05-dependency-types.svg){#fig-05-dependency-types}
+
+A lag is waiting time; extra people do not shorten it. In calculations, a lead is a negative lag.
+
+### The critical path
+
+::: {#def-05-critical-path}
+## Critical path and total float
+
+The critical path is the longest chain of dependent activities; it sets the shortest possible duration of the project [@kodukula2025, p. 145]. Total float is the time by which an activity can slip without delaying the end of the project.
+:::
+
+How can the *longest* chain set the *shortest* duration? Think of a dinner: The potatoes take 40 minutes, the salad takes ten. Dinner is ready after 40 minutes at the earliest, and making the salad faster does not help.
+
+The *critical path method* (CPM) finds this chain with two passes. Each activity gets an earliest start (ES), an earliest finish (EF), a latest start (LS) and a latest finish (LF).
+
+1. The **forward pass** runs from the start to the end. An activity can start when *all* its predecessors have finished, so the *largest* EF counts.
+2. The **backward pass** runs from the end to the start. An activity must finish before *any* successor has to start, so the *smallest* LS counts.
+3. The difference between LS and ES is the total float.
+
+$$\text{EF} = \text{ES} + \text{duration}$$
+
+$$\text{LS} = \text{LF} - \text{duration}$$
+
+$$\text{Total float} = \text{LS} - \text{ES}$$
+
+Activities without float form the critical path [@wieczorrek2011, pp. 183-186].
+
+::: {#exm-05-cpm}
+## Critical path for seven activities
+
+This is the network of @fig-05-network. The clock starts at 0, so "EF 3" means the end of the third working day.
+
+| Activity | Days | After | ES | EF | LS | LF | Float |
+|:---------|----:|:------|---:|---:|---:|---:|---:|
+| **A** Requirements workshop | 3 | - | 0 | 3 | 0 | 3 | 0 |
+| **B** User experience design | 4 | A | 3 | 7 | 3 | 7 | 0 |
+| C Data study | 2 | A | 3 | 5 | 5 | 7 | 2 |
+| **D** Build | 6 | B, C | 7 | 13 | 7 | 13 | 0 |
+| E Accessibility review | 2 | B | 7 | 9 | 11 | 13 | 4 |
+| **F** Integration and test | 3 | D, E | 13 | 16 | 13 | 16 | 0 |
+| **G** User test | 2 | F | 16 | 18 | 16 | 18 | 0 |
+
+*Forward*: D waits for B (day 7) and C (day 5), so it starts on day 7. *Backward*: B must be finished before D (latest start 7) and before E (latest start 11), so its latest finish is 7. *Result*: The critical path is A-B-D-F-G, and the project takes 18 days.
+
+If E slips by up to four days, the end date does not move. If D slips by one day, the project ends one day later.
+:::
+
+### A critical path that nobody works on
+
+A lag is added in the forward pass and subtracted in the backward pass.
+
+::: {#exm-05-lag}
+## Test users who need notice
+
+The test users need eight days' notice after the problem and the target users have been defined (A). So the user test (F) has a third predecessor: A, with a lag of eight days.
+
+| Activity | Description | Days | Predecessors |
+|:-----|:---------------------------------------------|----:|:------------------|
+| A | Define problem, users and sustainability target | 3 | - |
+| B | Set up repository and rules for AI use | 1 | - |
+| C | Generate first prototype with AI | 2 | B |
+| D | Build core features in AI iterations | 6 | A, C |
+| E | Prepare user test: Recruit users, oral consent | 4 | A, B |
+| F | Run user test | 2 | D, E; A with a lag of 8 days |
+| G | Revise product and submit | 1 | F |
+
+F can start on the largest of three values: 9 (EF of D), 7 (EF of E) and 3 + 8 = 11 (EF of A plus the lag). So it starts on day 11, and the project ends on day 14 (@fig-05-cpm-solution).
+
+A has to finish by the smallest of three values: 5 (LS of D), 7 (LS of E) and 11 - 8 = 3 (LS of F minus the lag). Its float is zero.
+:::
+
+![Solution of @exm-05-lag. Top row of each box: Earliest start, days, earliest finish. Bottom row: Latest start, total float, latest finish. Red: Critical path.](figures/fig-05-cpm-solution.svg){#fig-05-cpm-solution}
+
+The critical path runs from A through eight days of *waiting* to F and G. Suppose that the group builds twice as fast with AI. The project still ends on day 14. What helps is to define the users earlier, or to agree on a shorter notice. So invite your test users early.
+
+One more reading of the numbers: The two days of float at B, C and D are not two days *each*. The three form one chain, and whoever uses the float first takes it from the others.
+
+### Milestones
+
+::: {#def-05-milestone}
+## Milestone
+
+A milestone is a decisive date at which a defined result must be reached. It consumes no time itself [@wieczorrek2011, p. 151].
+:::
+
+A *milestone plan* is a schedule that shows mainly milestones [@din2009, p. 10]. Yours looks like @fig-05-milestones.
+
+![The milestones of the course project, each at the chapter that introduces it. G: Guest lecture. The due dates are on Canvas.](figures/fig-05-milestones.svg){#fig-05-milestones}
+
+Milestones belong at the end of stages and at key deliverables. They are the check points for reviews and progress reports [@wieczorrek2011, pp. 64, 71, 151, 251]. Word them as a result plus a date: "Prototype accepted by the product owner, week 3".
+
+### The Gantt chart
+
+A network diagram shows the logic, but not the calendar. The *Gantt chart* shows each activity as a bar on a time axis (@fig-05-gantt).
+
+![Gantt chart of the seven activities in @exm-05-cpm. Dark: Critical; dashed: Float.](figures/fig-05-gantt.svg){#fig-05-gantt width=85%}
+
+It is easy to read, and progress can be tracked against it [@kodukula2025, p. 148]. Its limit: Without links between the bars, it does not show *why* an activity cannot start earlier.
+
+*Microsoft Project* calculates the schedule from durations and links [@microsoft-nd-d]. The option "Critical Tasks" turns the critical bars red; the tool calls float *slack* [@microsoft-nd-k]. The roadmap view in GitHub Projects is a free alternative with date bars [@github-nd-h], but you calculate the critical path by hand.
+
+## From a schedule to a baseline {#sec-05-resources-and-baseline}
+
+### Can the team do it?
+
+The critical path method assumes that all resources are available [@kodukula2025, p. 145]. A *resource histogram* checks this: It shows, day by day, how many people the plan needs and how many you have.
+
+![The staffing of @exm-05-cpm in three versions, for a team of four (dashed line). Red: Overload. Illustrative staffing: A 4, B 2, C 2, D 3, E 2, F 3 and G 4 people.](figures/fig-05-histogram.svg){#fig-05-histogram}
+
+On the left of @fig-05-histogram, the build (three people) and the accessibility review (two people) overlap after day 7. For two days the plan needs five people, and the team has four.
+
+::: {#def-05-smoothing-levelling}
+## Resource smoothing and resource levelling
+
+Resource smoothing evens out the demand within the float and keeps the end date [@apm-nd]. Resource levelling removes the overload even if the end date moves.
+:::
+
+::: {#exm-05-smoothing}
+## Two ways to remove an overload
+
+*Smoothing*: Moving E inside its float does not help, because D runs all the time. Stretching E does: One person works on it for four days instead of two people for two days. The peak falls to four people, and the project still ends on day 18.
+
+*Levelling*: E waits until D is finished. Nobody is overloaded, but F and G move back by two days, and the project ends on day 20.
+:::
+
+Try smoothing first: It costs float, but not the date. Scarce people must not be planned more often than they are available [@wieczorrek2011, pp. 145-146].
+
+### The baseline
+
+At some point the plan has to stand still, so that you can compare reality with it.
+
+::: {#def-05-baseline}
+## Integrated performance measurement baseline
+
+The integrated performance measurement baseline combines the scope baseline (WBS), the schedule baseline (Gantt chart) and the cost baseline (bottom-up estimate) into one curve of planned cumulative cost [@kodukula2025, pp. 158-160].
+:::
+
+![An integrated baseline: Planned cumulative cost, week by week. Illustrative budget of 400,000 NOK over ten weeks.](figures/fig-05-baseline.svg){#fig-05-baseline width=80%}
+
+The curve has the shape of an S, because spending starts slowly, accelerates during execution and tapers off at the end. Chapter 6 supplies the costs, and Chapter 7 measures progress against this curve.
+
+### Kick-off
+
+When the plan stands, the work begins with a meeting, or with two [@wieczorrek2011, pp. 64-65]. In the *kick-off meeting*, the sponsor, the steering committee and the project manager agree on objectives and roles. In the *team start session*, the project manager briefs the team on roles, methods and the plan. In a small project, one meeting can serve both purposes; with 30 or more team members they should be separate.
+
+## Planning with AI {#sec-05-planning-with-ai}
+
+### Generating a WBS
+
+Kodukula and Vinueza [-@kodukula2025, pp. 142-145] document a use case. Asked for a WBS in one step, the model gave a meaningful structure but too little detail. Phase by phase, it worked better:
+
+1. Give the model a role, the project description and the limits: Four levels, an action verb for each work package.
+2. Ask for the first phase, then for the next one, with one prompt each.
+3. Ask for all phases combined into one WBS.
+
+We add a fourth step: Check the result against your scope statement and your PBS. The model can only be complete for the scope you described.
+
+### GPT-4 against a project manager
+
+Barcaui and Monat [-@barcaui2023] compared two complete plans for the same fictitious project, a mobile app. One came from GPT-4 after about 15 rounds of prompts, the other from a project manager with ten years of experience (@fig-05-gpt4-plan).
+
+![Two plans for one fictitious project, one plan each. Each pair of bars has its own scale [@barcaui2023, Tables 2-4].](figures/fig-05-gpt4-plan.svg){#fig-05-gpt4-plan}
+
+GPT-4 listed more deliverables, and it gave each risk a rating and a response. But its schedule had 25 activities and no milestones, against 175 activities with milestones in the human plan. Only the human plan contained a RACI chart. The authors conclude that the two complement each other: AI for first drafts, with a human in the loop [-@barcaui2023, sec. 5, 7].
+
+This does not carry far: One project, one planner, the two authors as judges, and a model version that is now outdated [-@barcaui2023, sec. 6]. The project was fictitious, so nobody can say which plan would have worked.
+
+### What works, and what does not
+
+@tbl-05-ai-tasks sums up the use cases for other planning tasks.
+
+::: {#tbl-05-ai-tasks}
+| Task | Our rating | Observation |
+|:--------------------------|:-------------|:-------------------------------------------------|
+| Critical path calculation | Little rework | Accurate for a short list of high-level tasks; may fail with dozens (p. 149) |
+| Task dependencies | Rework needed | Plausible sequences that the team must validate (p. 149) |
+| Gantt chart | Rework needed | Several rounds of prompts for the larger project (p. 149) |
+| RACI chart | Rework needed | High quality, some allocations debatable (p. 158) |
+| Resource levelling | No use case | The input data are too complex (p. 155) |
+
+AI for schedules and responsibilities. The rating is our own reading of the use cases in Kodukula and Vinueza [-@kodukula2025].
+:::
+
+One reason for the pattern: A model does not know your team, its skills or its other commitments. Two recent papers fit this picture without settling the question:
+
+- **Little help in planning.** In a small survey with a non-random sample (n = 62), software professionals rated AI as most helpful in implementation and least helpful in planning and maintenance [@paweloszek2025, p. 4].
+- **Bias in assigning people.** Poniszewska-Maranda et al. tested a neural network that proposed a developer for each issue. It favoured those who had already solved many issues [-@poniszewskamaranda2025, pp. 9-10]. The teams were simulated.
+
+So use the draft, but check the dependencies, the roles and the float before it becomes your baseline. Record in the prompt and decision log what the model drafted and what you changed.
+
+## In practice: The Follo Line {#sec-05-in-practice}
+
+The Follo Line (*Follobanen*) is a double-track railway of about 22 km between Oslo Central Station and Ski, built from 2015. It was to open by 1 December 2021. It opened a year late, and eight days later it closed again (@fig-05-follobanen).
+
+![The Follo Line: Two plans and what happened. Black: Closed after the overheating of cable joints [@banenor2019; @osloeconomics2020; @implement2023].](figures/fig-05-follobanen.svg){#fig-05-follobanen}
+
+**The first delay.** In January 2018, Bane NOR, which ran the project, terminated two contracts with the contractor Condotte after Condotte's financial problems. The ground was also harder than expected. A year later, 72 % of the work was complete instead of the planned 79 %. Bane NOR moved the opening to December 2022 and called the original date unrealistic [@banenor2019].
+
+**The estimate behind the date.** An evaluation compared the schedule with other projects. The Follo Line had planned about 3.4 months of construction per kilometre, against an average of 4.8 in four other double-track projects: About 30 % less time. The forecasts appear optimistic from as early as 2014 [@osloeconomics2020, pp. 30, 37].
+
+**The opening.** Trains started on 11 December 2022. On 19 December, cable joints overheated and burnt. Normal traffic returned on 5 March 2023 [@implement2023, pp. 5, 57]. An external review named faulty joints among the causes [-@implement2023, pp. 11-13].
+
+**The tests.** Before the opening, the time for the project's own tests after the handover was squeezed, and the requirements for them were not fully followed. The project felt strong pressure from the group's management to open on the agreed date [-@implement2023, pp. 5-6, 79].
+
+The review recommends: Plan real slack before the start of operation, and do not let a delay eat up the time for testing [-@implement2023, p. 85].
+
+In your own network (@exm-05-lag), the user test lies at the end of the critical path as well, and a late project is tempted to shorten it. The case does not prove that longer tests would have found the faulty joints. It shows how a fixed date can push the tests aside.
+
+## What to remember {#sec-05-what-to-remember}
+
+- A stage is finished when its products exist, and a project starts once its project order is agreed. The depth of the planning should follow risk and complexity.
+- The charter authorises the project; the PID also says how it is run. Objectives come from documented problems, and success criteria make them measurable.
+- The PBS lists products; the WBS contains all the work in scope, down to work packages with an output and an owner.
+- The critical path sets the duration. Total float is the time an activity can slip without moving the end, and a lag can be critical, too.
+- Smoothing keeps the end date; levelling may move it. The baseline freezes the plan so that deviations become visible.
+- AI drafts plans quickly. The team checks dependencies, roles and completeness.
+
+## Self-check {#sec-05-self-check .unnumbered}
+
+All of these can be answered from this chapter.
+
+::: {#exr-05-charter-pid}
+## Charter or PID?
+
+What does a Project Initiation Document add to the content of a project charter?
+
+a. The authority of the project manager
+b. The objectives and the scope
+c. How the project is run: Approach, plans, controls and roles
+d. A detailed schedule with all activities
+
+*Basic · @sec-05-initiation*
+:::
+
+::: {#exr-05-success-criterion}
+## A usable success criterion
+
+Which sentence is a success criterion in the sense of this chapter?
+
+a. In a user test before 1 June, 8 of 10 test users with a screen reader complete a route
+b. The app shall be easy to use for everybody
+c. The team tests the app with users in May
+d. Visitors with disabilities are important to the sponsor
+
+*Basic · @sec-05-objectives-and-scope*
+:::
+
+::: {#exr-05-hundred-per-cent}
+## The 100 % rule
+
+A group's WBS lists the functions of its app and nothing else. What does the 100 % rule say?
+
+a. Nothing is missing, because the functions are the whole product
+b. The WBS must be finished completely before the project starts
+c. Every work package must be broken down to the same level
+d. Work such as testing, documentation and project management is missing
+
+*Basic · @sec-05-breaking-down*
+:::
+
+::: {#exr-05-float}
+## Three days late
+
+In @exm-05-cpm, activity E starts three days later than its earliest start. What happens?
+
+a. The project ends on day 21
+b. The project still ends on day 18, because E has four days of float
+c. The project ends on day 19, because one day of float is left
+d. E becomes the first activity of the critical path
+
+*Basic · @sec-05-scheduling*
+:::
+
+::: {#exr-05-weather-app}
+## Two breakdowns of a weather app
+
+Plan a small weather app with a forecast for seven days, warnings and settings. Write a PBS with the three functions on level 2 and two parts below each. Then write a WBS for the same app with six to ten work packages. Which elements appear only in the WBS, and why?
+
+*Applied · @sec-05-breaking-down*
+:::
+
+::: {#exr-05-notice}
+## A shorter notice
+
+The test users of @exm-05-lag agree to six days' notice instead of eight. When does the project end now, and which activities are critical? Would a notice of four days bring the date forward again?
+
+*Applied · @sec-05-scheduling*
+:::
+
+::: {#exr-05-ai-plan}
+## "The machine plans better"
+
+A manager reads about the comparison of GPT-4 with a project manager and says: "The AI found 13 main deliverables, the human only six. So the AI makes better plans, and we can save the project manager." Give two objections to the conclusion, and name three things that you would check before you use a plan drafted by AI.
+
+*Applied · @sec-05-planning-with-ai*
+:::
+
+::: {#exr-05-cut-the-test}
+## Shorten the test?
+
+The build of your app is four days late. A team member suggests: "The date is fixed, so we run the user test in half a day instead of two days." Use the case of the Follo Line to respond, and propose two alternatives from this chapter.
+
+*Applied · @sec-05-in-practice*
+:::
+
+{{< include _05-interactive.qmd >}}
+
+## Related milestone {#sec-05-related-milestone .unnumbered}
+
+**Milestone 5: Project Initiation Document.** Combine your business case and your lifecycle with the objectives, scope and roles of this chapter in the document that a sponsor would approve.
+
+- **Objectives**: Measurable objectives and success criteria, including sustainability targets
+- **Scope**: What is in and what is out, assumptions and constraints
+- **Approach**: The lifecycle from Milestone 3, releases or sprints, key milestones
+- **Roles**: The project management team and the role of each member
+- **Funding**: Amount and status, based on the business case
+- **Recommended**: A RACI chart for the main deliverables
+
+Upload it to Canvas by the deadline set there. It becomes section 3 of the project proposal, the project charter.
+
+## Glossary terms introduced {#sec-05-glossary .unnumbered}
+
+100 % rule, assumption, constraint, context diagram, critical path, critical path method (CPM), dependency, Gantt chart, generic process model, integrated performance measurement baseline, kick-off meeting, lag, lead, milestone, network diagram, objective tree, objectives and key results (OKR), problem tree, product breakdown structure (PBS), project charter, Project Initiation Document (PID), project order, RACI chart, resource histogram, resource levelling, resource smoothing, scope creep, scope statement, SMART, start-up stage, success criterion, total float, work breakdown structure (WBS), work package.
+
+## Further reading {#sec-05-further-reading .unnumbered}
+
+Before the next chapter, read Cadle and Yeates [-@cadle2008{}, Chapter 9], Kodukula and Vinueza [-@kodukula2025, pp. 144-145, 152-154, 252-256] and @flyvbjerg2022.
+
+## References {#sec-05-references .unnumbered}
+
+::: {#refs}
+:::

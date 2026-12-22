@@ -1,0 +1,10 @@
+% BU5300_Lecture5_v1.8.tex: The start-up stage: How much planning up front
+\begin{tikzpicture}[font=\scriptsize,x=0.17cm,y=0.36cm]
+    \draw[kgrey] (0,0.5) -- (0,-2.5) -- (37,-2.5);
+    \foreach \m in {0,12,24,36}{\draw[kgrey] (\m,-2.5) -- (\m,-2.62); \node[ktiny,anchor=north] at (\m,-2.6) {\m};}
+    \node[ktiny,anchor=north west] at (38,-2.6) {months};
+    \foreach \v/\c/\t/\l [count=\i from 0] in {36/kristiania/{state projects (n = 17): Median}/{about 3 years},16/kristiania!55/{survey, public sector: Mean}/{16 months},9/kgrey!55/{survey, private sector: Mean}/{9 months}}{
+      \fill[\c] (0,-\i-0.32) rectangle (\v,-\i+0.32);
+      \node[klab,anchor=east] at (-0.5,-\i) {\t};
+      \node[klab,anchor=west] at (\v+0.5,-\i) {\l};}
+  \end{tikzpicture}

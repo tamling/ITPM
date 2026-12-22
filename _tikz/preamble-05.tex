@@ -1,0 +1,28 @@
+% Macros that only the figures of Chapter 5 need.
+% activity-on-node box: #1 id, #2 position, #3 ES, #4 duration, #5 EF, #6 LS, #7 total float, #8 LF, #9 colour
+\newcommand{\cpmnode}[9]{%
+  \node[draw=#9,thick,fill=white,minimum width=1.6cm,minimum height=0.72cm,inner sep=0pt] (n#1) at (#2) {};
+  \begin{scope}[shift={(n#1.center)}]
+    \fill[#9!15] (-0.8,-0.12) rectangle (0.8,0.12);
+    \draw[#9] (-0.8,0.12) -- (0.8,0.12) (-0.8,-0.12) -- (0.8,-0.12)
+      (-0.267,0.12) -- (-0.267,0.36) (0.267,0.12) -- (0.267,0.36)
+      (-0.267,-0.12) -- (-0.267,-0.36) (0.267,-0.12) -- (0.267,-0.36);
+    \draw[#9,thick] (-0.8,-0.36) rectangle (0.8,0.36);
+    \node[font=\tiny] at (-0.533,0.24) {#3}; \node[font=\tiny] at (0,0.24) {#4}; \node[font=\tiny] at (0.533,0.24) {#5};
+    \node[font=\tiny\bfseries,text=#9] at (0,0) {#1};
+    \node[font=\tiny] at (-0.533,-0.24) {#6}; \node[font=\tiny] at (0,-0.24) {#7}; \node[font=\tiny] at (0.533,-0.24) {#8};
+  \end{scope}}
+
+% resource histogram: #1 x-offset (cm), #2 daily loads, #3 end day
+\newcommand{\khist}[3]{%
+  \begin{scope}[xshift=#1cm,x=0.17cm,y=0.17cm]
+    \foreach \v [count=\d from 0] in {#2}{%
+      \ifnum\v>4 \fill[kristiania!55] (\d,0) rectangle ++(0.9,4); \fill[riskCrit] (\d,4) rectangle ++(0.9,\v-4);%
+      \else \fill[kristiania!55] (\d,0) rectangle ++(0.9,\v);\fi}
+    \draw[kgrey,->] (0,0) -- (21.2,0);
+    \draw[kgrey] (0,0) -- (0,5.6);
+    \draw[ink,dashed] (0,4) -- (20.6,4);
+    \foreach \t in {0,10,20}{\node[ktiny,anchor=north] at (\t,0) {\t};}
+    \foreach \t in {0,2,4}{\node[ktiny,anchor=east] at (0,\t) {\t};}
+    \draw[kristiania,very thick] (#3,0) -- (#3,5.4);
+  \end{scope}}

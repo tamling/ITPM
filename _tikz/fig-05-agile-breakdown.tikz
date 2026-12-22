@@ -1,0 +1,13 @@
+% BU5300_Lecture5_v1.8.tex: Breaking down the work in agile projects
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \i in {0,...,9}{\fill[kristiania] (\i*0.27,0) rectangle ++(0.22,0.55);}
+    \node[klab,anchor=south] at (1.33,0.6) {Sprint 1: Tasks};
+    \foreach \i in {0,...,4}{\fill[kristiania!55] (3.05+\i*0.6,0) rectangle ++(0.53,0.55);}
+    \node[klab,anchor=south] at (4.5,0.6) {Sprints 2-4: Stories};
+    \foreach \i in {0,1}{\fill[kristiania!25] (6.35+\i*1.36,0) rectangle ++(1.28,0.55);}
+    \node[klab,anchor=south] at (7.67,0.6) {Release 2: Epics};
+    \fill[gray!15] (9.4,0) rectangle (12.0,0.55);
+    \node[klab,anchor=south] at (10.7,0.6) {Later: Themes};
+    \node[ktiny,text=ink] at (10.7,0.275) {groups of epics};
+    \draw[kgrey,->] (0,-0.18) -- (12.2,-0.18) node[below left,ktiny]{time, decreasing detail};
+  \end{tikzpicture}

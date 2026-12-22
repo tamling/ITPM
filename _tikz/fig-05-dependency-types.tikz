@@ -1,0 +1,47 @@
+% BU5300_Lecture5_v1.8.tex: Dependency types, leads and lags
+\begin{tikzpicture}[font=\scriptsize,
+    ba/.style={fill=kristiania!70},bb/.style={fill=kgrey!45},
+    dep/.style={-{Stealth[length=1.5mm]},ink,thick}]
+    % row 1: FS, SS, lag
+    \begin{scope}[shift={(0,0)}]
+      \node[klab,anchor=west] at (0,0) {\textbf{Finish-to-start (FS)}};
+      \fill[ba] (0.35,-0.24) rectangle (1.75,-0.36); \fill[bb] (1.75,-0.6) rectangle (3.15,-0.72);
+      \draw[dep] (1.75,-0.36) -- (1.75,-0.6);
+      \node[ktiny,anchor=west] at (0,-0.84) {Review starts after the build};
+    \end{scope}
+    \begin{scope}[shift={(4.3,0)}]
+      \node[klab,anchor=west] at (0,0) {\textbf{Start-to-start (SS)}};
+      \fill[ba] (0.35,-0.24) rectangle (2.25,-0.36); \fill[bb] (0.35,-0.6) rectangle (1.55,-0.72);
+      \draw[dep] (0.35,-0.36) -- (0.35,-0.6);
+      \node[ktiny,anchor=west] at (0,-0.84) {Logging starts with test execution};
+    \end{scope}
+    \begin{scope}[shift={(8.6,0)}]
+      \node[klab,anchor=west] at (0,0) {\textbf{Lag (FS + 2 days)}};
+      \fill[ba] (0.35,-0.24) rectangle (1.55,-0.36); \fill[bb] (2.15,-0.6) rectangle (3.35,-0.72);
+      \draw[dep] (1.55,-0.36) -- (2.15,-0.6);
+      \node[ktiny,text=kristiania,anchor=west] at (2.2,-0.3) {+2};
+      \node[ktiny,anchor=west] at (0,-0.84) {Feedback 2 days after sharing the prototype};
+    \end{scope}
+    % row 2: FF, SF, lead
+    \begin{scope}[shift={(0,-1.24)}]
+      \node[klab,anchor=west] at (0,0) {\textbf{Finish-to-finish (FF)}};
+      \fill[ba] (0.35,-0.24) rectangle (2.55,-0.36); \fill[bb] (1.35,-0.6) rectangle (2.55,-0.72);
+      \draw[dep] (2.55,-0.36) -- (2.55,-0.6);
+      \node[ktiny,anchor=west] at (0,-0.84) {Load test ends with acceptance test};
+    \end{scope}
+    \begin{scope}[shift={(4.3,-1.24)}]
+      \node[klab,anchor=west] at (0,0) {\textbf{Start-to-finish (SF)}};
+      \fill[ba] (1.75,-0.24) rectangle (3.15,-0.36); \fill[bb] (0.35,-0.6) rectangle (1.75,-0.72);
+      \draw[dep] (1.75,-0.36) -- (1.75,-0.6);
+      \node[ktiny,anchor=west] at (0,-0.84) {Old system runs until go-live};
+    \end{scope}
+    \begin{scope}[shift={(8.6,-1.24)}]
+      \node[klab,anchor=west] at (0,0) {\textbf{Lead (FS $-$ 2 days)}};
+      \fill[ba] (0.35,-0.24) rectangle (2.15,-0.36); \fill[bb] (1.55,-0.6) rectangle (2.95,-0.72);
+      \draw[dep] (2.15,-0.36) -- (1.55,-0.6);
+      \node[ktiny,text=kristiania,anchor=west] at (2.2,-0.3) {$-$2};
+      \node[ktiny,anchor=west] at (0,-0.84) {User guide starts 2 days before build end};
+    \end{scope}
+    \fill[ba] (12.0,-1.6) rectangle (12.3,-1.48); \node[ktiny,anchor=west] at (12.33,-1.54) {predecessor};
+    \fill[bb] (12.0,-1.9) rectangle (12.3,-1.78); \node[ktiny,anchor=west] at (12.33,-1.84) {successor};
+  \end{tikzpicture}

@@ -1,0 +1,9 @@
+% BU5300_Lecture5_v1.8.tex: Work breakdown structure and work packages
+\begin{tikzpicture}[font=\scriptsize]
+    \node[flowdark,minimum width=2.6cm,minimum height=0.45cm] (r) at (0,0) {1 Navigation project};
+    \foreach \x/\t/\n in {-4.5/1.1 Management/a,-1.5/1.2 Product/b,1.5/1.3 Testing/c,4.5/1.4 Hand-over/d}{\node[flowfill,minimum width=2.4cm,minimum height=0.45cm] (\n) at (\x,-0.8) {\t}; \draw[arr] (r.south) -- ++(0,-0.15) -| (\n.north);}
+    \node[font=\tiny,text=kgrey,align=center,anchor=north] at (-4.5,-1.17) {1.1.1 Plan project\\1.1.2 Report progress};
+    \node[font=\tiny,text=kgrey,align=center,anchor=north] at (-1.5,-1.17) {1.2.1 Build route planner\\1.2.2 Build accessibility layer\\1.2.3 Import open data};
+    \node[font=\tiny,text=kgrey,align=center,anchor=north] at (1.5,-1.17) {1.3.1 Run functional tests\\1.3.2 Run user tests};
+    \node[font=\tiny,text=kgrey,align=center,anchor=north] at (4.5,-1.17) {1.4.1 Write documentation\\1.4.2 Present demo};
+  \end{tikzpicture}

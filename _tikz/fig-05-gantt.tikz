@@ -1,0 +1,8 @@
+% BU5300_Lecture5_v1.8.tex: Gantt charts
+\begin{tikzpicture}[font=\scriptsize,x=0.52cm,y=0.24cm]
+    \foreach \d in {0,3,...,18}{\draw[gray!30] (\d,0.4) -- (\d,-6.6); \node[font=\tiny,text=kgrey] at (\d,0.9) {\d};}
+    \foreach \t/\s/\e/\f/\crit [count=\i from 0] in {A/0/3/0/1,B/3/7/0/1,C/3/5/2/0,D/7/13/0/1,E/7/9/4/0,F/13/16/0/1,G/16/18/0/1}{
+      \node[anchor=east,font=\tiny] at (-0.2,-\i) {\t};
+      \ifnum\crit=1 \fill[kristiania] (\s,-\i-0.35) rectangle (\e,-\i+0.35); \else \fill[kristiania!30] (\s,-\i-0.35) rectangle (\e,-\i+0.35); \draw[kgrey,dashed] (\e,-\i) -- (\e+\f,-\i); \fi}
+    \node[font=\tiny,text=kgrey,anchor=west] at (18.3,0.9) {day};
+  \end{tikzpicture}

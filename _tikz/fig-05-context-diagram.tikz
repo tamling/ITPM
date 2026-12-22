@@ -1,0 +1,14 @@
+% BU5300_Lecture5_v1.8.tex: Drawing the scope boundary: The context diagram
+\begin{tikzpicture}[font=\scriptsize,
+    ent/.style={draw=kgrey,fill=gray!8,minimum width=2.6cm,minimum height=0.55cm,align=center,font=\scriptsize},
+    df/.style={-{Stealth[length=2mm]},kgrey,thick}]
+    \node[circle,fill=kristiania,text=white,minimum size=1.55cm,align=center,font=\scriptsize\bfseries] (s) at (0,0) {navigation\\web app};
+    \node[ent] (v) at (-5.0,0.5) {visitor, also with\\wheelchair or screen reader};
+    \node[ent] (e) at (-5.0,-0.6) {points-of-interest\\file (open data)};
+    \node[ent] (o) at (5.0,0.5) {open transport data};
+    \node[ent] (m) at (5.0,-0.6) {map service};
+    \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]},kgrey,thick] (v.east) -- node[above,ktiny,sloped,pos=0.5]{route request, route} (s.165);
+    \draw[df] (e.east) -- node[below,ktiny,sloped,pos=0.45]{points of interest} (s.197);
+    \draw[df] (o.west) -- node[above,ktiny,sloped,pos=0.45]{timetables, lift status} (s.15);
+    \draw[df] (m.west) -- node[below,ktiny,sloped,pos=0.45]{map tiles} (s.343);
+  \end{tikzpicture}

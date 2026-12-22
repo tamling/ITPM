@@ -1,0 +1,22 @@
+{
+  "fig-05-startup": "The start-up stage: How much planning up front",
+  "fig-05-preconditions": "Preconditions for starting a project",
+  "fig-05-charter-pid": "Project charter and PID",
+  "fig-05-objective-tree": "From problem to objective",
+  "fig-05-success-criteria": "Objectives and success criteria",
+  "fig-05-scope": "Scope, assumptions and constraints",
+  "fig-05-context-diagram": "Drawing the scope boundary: The context diagram",
+  "fig-05-planning-sequence": "The planning sequence",
+  "fig-05-pbs": "Product breakdown structure",
+  "fig-05-wbs": "Work breakdown structure and work packages",
+  "fig-05-agile-breakdown": "Breaking down the work in agile projects",
+  "fig-05-network": "Dependencies and network diagrams",
+  "fig-05-dependency-types": "Dependency types, leads and lags",
+  "fig-05-cpm-solution": "Solution: Critical path and float",
+  "fig-05-milestones": "Milestones",
+  "fig-05-follobanen": "Case: Follobanen (Oslo-Ski)",
+  "fig-05-gantt": "Gantt charts",
+  "fig-05-histogram": "Resource histogram, smoothing and levelling",
+  "fig-05-baseline": "The integrated baseline",
+  "fig-05-gpt4-plan": "GPT-4 against a project manager"
+}

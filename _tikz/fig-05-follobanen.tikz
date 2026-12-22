@@ -1,0 +1,17 @@
+% BU5300_Lecture5_v1.8.tex: Case: Follobanen (Oslo-Ski)
+\begin{tikzpicture}[font=\scriptsize,x=0.98cm,y=0.32cm]
+    \foreach \yr in {2015,...,2023}{\pgfmathtruncatemacro{\xx}{\yr-2015}\draw[gray!30] (\xx,0.5) -- (\xx,-2.5); \node[ktiny] at (\xx,-2.95) {\yr};}
+    \node[klab,anchor=east] at (-0.1,0) {original plan};
+    \fill[kgrey!40] (0,-0.3) rectangle (6.92,0.3);
+    \node[diamond,draw=kgrey,thick,fill=white,inner sep=2.2pt] at (6.92,0) {};
+    \node[ktiny,anchor=west] at (7.08,0) {1 Dec 2021};
+    \node[klab,anchor=east] at (-0.1,-1) {plan 2019};
+    \fill[kristiania!35] (0,-1.3) rectangle (7.92,-0.7);
+    \node[diamond,fill=kristiania,inner sep=2.2pt] at (7.92,-1) {};
+    \node[ktiny,anchor=west] at (8.08,-1) {Dec 2022};
+    \node[klab,anchor=east] at (-0.1,-2) {actual};
+    \fill[kristiania] (0,-2.3) rectangle (7.94,-1.7);
+    \fill[ink] (7.97,-2.3) rectangle (8.17,-1.7);
+    \node[diamond,fill=kristiania,inner sep=2.2pt] at (8.17,-2) {};
+    \node[ktiny,anchor=north west,align=left] at (8.3,-1.6) {open 11 Dec 2022\\black: Closed to 5 Mar 2023};
+  \end{tikzpicture}

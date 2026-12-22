@@ -1,0 +1,12 @@
+% BU5300_Lecture5_v1.8.tex: Product breakdown structure
+\begin{tikzpicture}[font=\scriptsize]
+    \fill[kristiania] (0,1.0) rectangle (11.4,1.45);
+    \node[text=white,font=\scriptsize\bfseries] at (5.7,1.225) {navigation web app};
+    \foreach \x/\t in {0/route planner,3.82/accessibility layer,7.64/documentation}{
+      \fill[kristiania!35] (\x,0.5) rectangle ++(3.76,0.45); \node at (\x+1.88,0.725) {\t};}
+    \foreach \x/\t in {0/map view,1.27/route steps,2.54/data import}{
+      \fill[kristiania!12] (\x,0) rectangle ++(1.22,0.45); \node[font=\tiny] at (\x+0.61,0.225) {\t};}
+    \foreach \x/\t in {3.82/screen-reader text,5.73/contrast mode,7.64/user guide,9.55/test report}{
+      \fill[kristiania!12] (\x,0) rectangle ++(1.85,0.45); \node[font=\tiny] at (\x+0.925,0.225) {\t};}
+    \foreach \y/\t in {1.225/level 1,0.725/level 2,0.225/level 3}{\node[ktiny,anchor=west] at (11.5,\y) {\t};}
+  \end{tikzpicture}

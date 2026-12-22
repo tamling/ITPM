@@ -1,2 +1,134 @@
 # New sources of Chapter 5 (CSL YAML, same format as references.yaml).
-references: []
+references:
+- id: apm-nd
+  type: webpage
+  author: [{literal: Association for Project Management}]
+  title: What is resource optimisation?
+  accessed: {date-parts: [[2026, 12]]}
+  x-missing: [URL, day of access]
+- id: banenor2019
+  type: webpage
+  author: [{literal: Bane NOR}]
+  issued: {date-parts: [[2019, 1, 24]]}
+  genre: Press release
+  container-title: NTB Kommunikasjon
+  x-missing: [title, URL]
+- id: barcaui2023
+  type: article-journal
+  author: [{family: Barcaui, given: A.}, {family: Monat, given: A.}]
+  issued: {date-parts: [[2023]]}
+  container-title: Project Leadership and Society
+  volume: 4
+  number: 100101
+  x-missing: [title, DOI]
+- id: din2009
+  type: standard
+  author: [{literal: German Institute for Standardization}]
+  issued: {date-parts: [[2009]]}
+  number: DIN 69901-5:2009
+  x-missing: [title]
+- id: flyvbjerg2022
+  type: article-journal
+  author: [{family: Flyvbjerg}, {family: Budzier}, {family: Lee}, {family: Keil}, {family: Lunn}, {family: Bester}]
+  issued: {date-parts: [[2022]]}
+  container-title: Journal of Management Information Systems
+  volume: 39
+  issue: 3
+  page: 607-639
+  x-missing: [given names, title, DOI]
+- id: flyvbjerg2023
+  type: book
+  author: [{family: Flyvbjerg}, {family: Gardner}]
+  issued: {date-parts: [[2023]]}
+  x-missing: [given names, title, publisher]
+- id: gilb2005
+  type: article-journal
+  author: [{family: Gilb}]
+  issued: {date-parts: [[2005]]}
+  title: "How to quantify quality: Finding scales of measure"
+  container-title: Overload
+  volume: 13
+  issue: 70
+  x-missing: [given names, pages, URL]
+- id: github-nd-h
+  type: webpage
+  author: [{literal: GitHub}]
+  title: Customizing the roadmap layout
+  container-title: GitHub Docs
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: google2016
+  type: webpage
+  author: [{literal: Google}]
+  issued: {date-parts: [[2016]]}
+  title: Set goals with OKRs
+  container-title: "Google re:Work"
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: implement2023
+  type: report
+  author: [{literal: Implement Consulting Group}, {literal: Schjødt}]
+  issued: {date-parts: [[2023, 6, 23]]}
+  x-missing: [title (external review of the stoppage for the Ministry of Transport, version 1.0), URL]
+- id: jorgensen2024
+  type: article-journal
+  author: [{family: Jørgensen, given: M.}]
+  issued: {date-parts: [[2024]]}
+  container-title: Magma
+  volume: 27
+  issue: 1
+  page: 79-85
+  language: "no"
+  x-missing: [title (Norwegian, with an English translation), DOI or URL]
+- id: microsoft-nd-d
+  type: webpage
+  author: [{literal: Microsoft}]
+  title: Link tasks in a project
+  container-title: Microsoft Support
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: microsoft-nd-k
+  type: webpage
+  author: [{literal: Microsoft}]
+  title: Show the critical path of your project in Project
+  container-title: Microsoft Support
+  accessed: {date-parts: [[2026, 12, 7]]}
+  x-missing: [URL]
+- id: norad1999
+  type: book
+  author: [{literal: Norwegian Agency for Development Cooperation}]
+  issued: {date-parts: [[1999, 1]]}
+  title: The logical framework approach (LFA)
+  edition: 4
+  x-missing: [subtitle, URL]
+- id: osloeconomics2020
+  type: report
+  author: [{literal: Oslo Economics}]
+  issued: {date-parts: [[2020]]}
+  x-missing: [title (evaluation for the Norwegian Railway Directorate), report number, URL]
+- id: paweloszek2025
+  type: paper-conference
+  author: [{family: Pawełoszek}]
+  issued: {date-parts: [[2025]]}
+  container-title: Information Systems Development (ISD 2025)
+  publisher: Association for Information Systems
+  x-missing: [given names, title, exact proceedings title, printed page numbers, DOI or URL]
+- id: peoplecert2023
+  type: book
+  author: [{literal: PeopleCert}]
+  issued: {date-parts: [[2023]]}
+  x-missing: [title (PRINCE2, 7th edition), publisher]
+- id: poniszewskamaranda2025
+  type: paper-conference
+  author: [{family: Poniszewska-Maranda}, {family: Wawrzynkiewicz}, {family: Ochelska-Mierzejewska}]
+  issued: {date-parts: [[2025]]}
+  container-title: Information Systems Development (ISD 2025)
+  publisher: Association for Information Systems
+  x-missing: [given names, title, exact proceedings title, printed page numbers, DOI or URL]
+- id: wiegers2013
+  type: book
+  author: [{family: Wiegers}, {family: Beatty}]
+  issued: {date-parts: [[2013]]}
+  title: Software requirements
+  edition: 3
+  x-missing: [given names, publisher]

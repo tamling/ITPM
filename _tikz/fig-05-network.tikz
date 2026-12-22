@@ -1,0 +1,14 @@
+% BU5300_Lecture5_v1.8.tex: Dependencies and network diagrams
+\begin{tikzpicture}[font=\scriptsize]
+    \tikzset{nd/.style={flowfill,minimum width=1.5cm,minimum height=0.45cm,inner sep=1pt},cr/.style={flowdark,minimum width=1.5cm,minimum height=0.45cm,inner sep=1pt}}
+    \node[cr] (A) at (0,0) {A \,3d};
+    \node[cr] (B) at (2.3,0.5) {B \,4d};
+    \node[nd] (C) at (2.3,-0.5) {C \,2d};
+    \node[cr] (D) at (4.6,-0.5) {D \,6d};
+    \node[nd] (E) at (4.6,0.5) {E \,2d};
+    \node[cr] (F) at (6.9,0) {F \,3d};
+    \node[cr] (G) at (9.2,0) {G \,2d};
+    \draw[arr] (A)--(B); \draw[arr] (A)--(C); \draw[arr] (B)--(D); \draw[arr] (C)--(D);
+    \draw[arr] (B)--(E); \draw[arr] (D)--(F); \draw[arr] (E)--(F); \draw[arr] (F)--(G);
+    \node[font=\tiny,text=kgrey,anchor=north,align=center] at (4.6,-0.85) {A requirements workshop, B user experience (UX) design, C data study, D build, E accessibility review, F integration and test, G user test;\\durations in days; dark: Critical path};
+  \end{tikzpicture}

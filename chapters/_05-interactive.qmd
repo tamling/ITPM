@@ -1,0 +1,244 @@
+::: {#exr-05-scope-interactive}
+## Scope, assumption or constraint, interactive
+
+Sort each statement about the STN app to its list. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "i",
+   "label": "In scope"
+  },
+  {
+   "id": "o",
+   "label": "Out of scope"
+  },
+  {
+   "id": "a",
+   "label": "Assumption"
+  },
+  {
+   "id": "c",
+   "label": "Constraint"
+  }
+ ],
+ "chips": [
+  {
+   "t": "The app shows step-free alternatives on a route",
+   "b": "i"
+  },
+  {
+   "t": "The project does not build a payment function",
+   "b": "o"
+  },
+  {
+   "t": "The open transport data will stay free of charge",
+   "b": "a"
+  },
+  {
+   "t": "The app must not store personal data",
+   "b": "c"
+  },
+  {
+   "t": "Operating the app after the launch is the task of others",
+   "b": "o"
+  },
+  {
+   "t": "The app must be a single HTML file",
+   "b": "c"
+  }
+ ],
+ "explain": "Scope says what the project delivers and what it does not. An assumption is taken as given and may turn out to be false; a constraint is a limit that the plan has to respect.",
+ "ref": "sec-05-objectives-and-scope",
+ "reflabel": "Objectives and scope"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-05-breakdown-interactive}
+## Product or work package, interactive
+
+Sort each element: Does it belong in the PBS or in the WBS? Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "p",
+   "label": "Product breakdown structure"
+  },
+  {
+   "id": "w",
+   "label": "Work breakdown structure"
+  }
+ ],
+ "chips": [
+  {
+   "t": "Contrast mode",
+   "b": "p"
+  },
+  {
+   "t": "User guide",
+   "b": "p"
+  },
+  {
+   "t": "Route planner",
+   "b": "p"
+  },
+  {
+   "t": "Report progress",
+   "b": "w"
+  },
+  {
+   "t": "Run user tests",
+   "b": "w"
+  },
+  {
+   "t": "Import open data",
+   "b": "w"
+  }
+ ],
+ "explain": "The PBS lists things, the WBS lists work. Work packages begin with a verb, and some of them, such as reporting progress, do not belong to any single product.",
+ "ref": "sec-05-breaking-down",
+ "reflabel": "Breaking down the work"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-05-dependency-interactive}
+## Types of dependency, interactive
+
+Sort each example to its type of dependency. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="sort">
+<script type="application/json">
+{
+ "buckets": [
+  {
+   "id": "fs",
+   "label": "Finish-to-start"
+  },
+  {
+   "id": "ss",
+   "label": "Start-to-start"
+  },
+  {
+   "id": "ff",
+   "label": "Finish-to-finish"
+  },
+  {
+   "id": "sf",
+   "label": "Start-to-finish"
+  }
+ ],
+ "chips": [
+  {
+   "t": "The review starts after the build",
+   "b": "fs"
+  },
+  {
+   "t": "Logging starts when the test execution starts",
+   "b": "ss"
+  },
+  {
+   "t": "The load test ends together with the acceptance test",
+   "b": "ff"
+  },
+  {
+   "t": "The old system runs until the new one goes live",
+   "b": "sf"
+  },
+  {
+   "t": "The revision starts after the user test",
+   "b": "fs"
+  }
+ ],
+ "explain": "The first word names the end of the predecessor that sets the condition, the last word the end of the successor that has to wait. Finish-to-start is the default.",
+ "ref": "sec-05-scheduling",
+ "reflabel": "Scheduling"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-05-cpm-interactive}
+## Finding the critical path, interactive
+
+Put the steps of the critical path method in order. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="order">
+<script type="application/json">
+{
+ "steps": [
+  "List the activities with durations and predecessors",
+  "Draw the network diagram",
+  "Forward pass: Earliest start and finish",
+  "Read the project duration at the last activity",
+  "Backward pass: Latest finish and start",
+  "Calculate the total float and mark activities without float"
+ ],
+ "explain": "The backward pass needs the end date, and the end date comes from the forward pass. Float compares the results of both passes, so it comes last.",
+ "ref": "sec-05-scheduling",
+ "reflabel": "Scheduling",
+ "hint": "click the steps, first one first"
+}
+</script>
+</div>
+```
+:::
+
+::: {#exr-05-follo-interactive}
+## The Follo Line, interactive
+
+Select everything that the reports say about the Follo Line. Then press **Check**.
+
+```{=html}
+<div class="grc-ex" data-type="pick">
+<script type="application/json">
+{
+ "options": [
+  {
+   "t": "The plan had about 30 % less construction time per kilometre than four comparable projects",
+   "ok": true
+  },
+  {
+   "t": "The project felt strong pressure to open on the agreed date",
+   "ok": true
+  },
+  {
+   "t": "The time for the project's own tests was squeezed",
+   "ok": true
+  },
+  {
+   "t": "Future plans should contain real slack before the start of operation",
+   "ok": true
+  },
+  {
+   "t": "The line opened on the date of the original plan",
+   "ok": false
+  },
+  {
+   "t": "A delay should be made up by shorter tests",
+   "ok": false
+  }
+ ],
+ "explain": "The line opened a year late and closed eight days later. The review recommends real slack and enough time for tests even when dates slip.",
+ "ref": "sec-05-in-practice",
+ "reflabel": "In practice: The Follo Line"
+}
+</script>
+</div>
+```
+:::

@@ -1,0 +1,11 @@
+% BU5300_Lecture5_v1.8.tex: The planning sequence
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t/\g/\c [count=\i from 0] in {{execution\\objectives}/{}/1,{work\\breakdown}/{}/1,{sequence}/{}/1,{resources}/{}/1,{organisation}/{}/1,{costs}/{Chapter 6}/0,{schedule}/{}/1,{budget}/{Chapters 2, 6}/0,{documen-\\tation}/{Chapter 7}/0}{
+      \pgfmathsetmacro{\h}{0.2+0.1*\i}
+      \pgfmathtruncatemacro{\sh}{18+9*\i}
+      \ifnum\c=1 \fill[kristiania!\sh] (\i*1.36,0) rectangle ++(1.3,\h);\else \fill[gray!25] (\i*1.36,0) rectangle ++(1.3,\h);\fi
+      \node[klab,font=\tiny,anchor=south] at (\i*1.36+0.65,\h) {\t};
+      \node[font=\tiny\bfseries,text=ink] at (\i*1.36+0.65,0.1) {\the\numexpr\i+1\relax};
+      \node[ktiny,anchor=north] at (\i*1.36+0.65,-0.02) {\g};}
+    \draw[kristiania,thick,dashed,-{Stealth[length=2mm]}] (6*1.36+0.65,-0.4) to[bend left=8] node[below,ktiny,text=kristiania,pos=0.5]{return when the schedule misses a fixed date} (2*1.36+0.65,-0.4);
+  \end{tikzpicture}
