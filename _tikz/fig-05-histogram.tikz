@@ -1,0 +1,11 @@
+% BU5300_Lecture5_v1.8.tex: Resource histogram, smoothing and levelling
+\begin{tikzpicture}[font=\scriptsize]
+    \khist{0}{4,4,4,4,4,2,2,5,5,3,3,3,3,3,3,3,4,4}{18}
+    \khist{4.3}{4,4,4,4,4,2,2,4,4,4,4,3,3,3,3,3,4,4}{18}
+    \khist{8.6}{4,4,4,4,4,2,2,3,3,3,3,3,3,2,2,3,3,3,4,4}{20}
+    \node[klab,font=\tiny,anchor=south] at (1.8,0.98) {\textbf{Earliest start}: Peak 5, end day 18};
+    \node[klab,font=\tiny,anchor=south] at (6.1,0.98) {\textbf{Smoothing}: E stretched, end day 18};
+    \node[klab,font=\tiny,anchor=south] at (10.4,0.98) {\textbf{Levelling}: E after D, end day 20};
+    \node[ktiny,rotate=90] at (-0.45,0.5) {people};
+    \node[ktiny,anchor=west] at (12.25,0) {day};
+  \end{tikzpicture}

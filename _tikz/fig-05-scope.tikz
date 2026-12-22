@@ -1,0 +1,11 @@
+% BU5300_Lecture5_v1.8.tex: Scope, assumptions and constraints
+\begin{tikzpicture}[font=\scriptsize]
+    \draw[kristiania,thick,dashed,rounded corners=6pt] (0,0) rectangle (6.3,0.9);
+    \node[font=\tiny\bfseries,text=kristiania,anchor=south west] at (0.1,0.9) {IN SCOPE};
+    \foreach \t/\x/\y in {Route planner/0.2/0.65,Accessibility layer/0.2/0.25,Open-data import/3.4/0.65,User tests/3.4/0.25}{
+      \node[klab,anchor=west] at (\x,\y) {\kcheck\ \t};}
+    \node[ktiny,rotate=90] at (6.52,0.45) {boundary};
+    \node[font=\tiny\bfseries,text=kgrey,anchor=south west] at (6.85,0.9) {OUT OF SCOPE};
+    \foreach \t/\x/\y in {User accounts/6.85/0.65,Payment/6.85/0.25,Native mobile apps/9.15/0.65,Operation after launch/9.15/0.25}{
+      \node[klab,anchor=west,text=kgrey] at (\x,\y) {\kcross\ \t};}
+  \end{tikzpicture}

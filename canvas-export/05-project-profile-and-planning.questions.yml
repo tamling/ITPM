@@ -1,0 +1,82 @@
+# Questions file for chapters/05-project-profile-and-planning.qmd.
+# Content matches the chapter's Self-check section and the answer key in
+# answers/ (same numbering). DRAFT for review by the lecturer.
+quiz_title: "Chapter 05 - Self-check"
+chapter: 05-project-profile-and-planning
+
+questions:
+  - id: q1
+    type: mcq
+    section: sec-05-initiation
+    difficulty: basic
+    text: "What does a Project Initiation Document add to the content of a project charter?"
+    options:
+      - "The authority of the project manager"
+      - "The objectives and the scope"
+      - "How the project is run: Approach, plans, controls and roles"
+      - "A detailed schedule with all activities"
+    correct: 3
+
+  - id: q2
+    type: mcq
+    section: sec-05-objectives-and-scope
+    difficulty: basic
+    text: "Which sentence is a success criterion in the sense of the chapter?"
+    options:
+      - "In a user test before 1 June, 8 of 10 test users with a screen reader complete a route"
+      - "The app shall be easy to use for everybody"
+      - "The team tests the app with users in May"
+      - "Visitors with disabilities are important to the sponsor"
+    correct: 1
+
+  - id: q3
+    type: mcq
+    section: sec-05-breaking-down
+    difficulty: basic
+    text: "A group's work breakdown structure (WBS) lists the functions of its app and nothing else. What does the 100 % rule say?"
+    options:
+      - "Nothing is missing, because the functions are the whole product"
+      - "The WBS must be finished completely before the project starts"
+      - "Every work package must be broken down to the same level"
+      - "Work such as testing, documentation and project management is missing"
+    correct: 4
+
+  - id: q4
+    type: mcq
+    section: sec-05-scheduling
+    difficulty: basic
+    text: "A project takes 18 days. Activity E is not on the critical path and has four days of total float. E starts three days later than its earliest start. What happens?"
+    options:
+      - "The project ends on day 21"
+      - "The project still ends on day 18, because E has four days of float"
+      - "The project ends on day 19, because one day of float is left"
+      - "E becomes the first activity of the critical path"
+    correct: 2
+
+  - id: q5
+    type: applied
+    section: sec-05-breaking-down
+    difficulty: applied
+    text: "Plan a small weather app with a forecast for seven days, warnings and settings. Write a product breakdown structure (PBS) with the three functions on level 2 and two parts below each. Then write a work breakdown structure (WBS) for the same app with six to ten work packages. Which elements appear only in the WBS, and why?"
+    sample_answer: "PBS: Forecast (daily view, data import), warnings (alert rules, notification), settings (location, units). WBS: Plan project, report progress, design screens, build forecast, build warnings, build settings, run functional tests, run user tests, write documentation. Only in the WBS: Project management, design and testing, because they are work without being a part of the product."
+
+  - id: q6
+    type: applied
+    section: sec-05-scheduling
+    difficulty: applied
+    text: "Network (days; predecessors): A 3; none. B 1; none. C 2; B. D 6; A, C. E 4; A, B. F 2; D, E, and A with a lag. G 1; F. With a lag of eight days, the project ends on day 14. The test users now agree to six days' notice. When does the project end, and which activities are critical? Would a notice of four days bring the date forward again?"
+    sample_answer: "F starts on the largest of 9 (D), 7 (E) and 3 + 6 = 9 (A plus lag), so on day 9, and the project ends on day 12. Critical: A, B, C, D, F and G; E has two days of float. Four days gain nothing more, because D still ends on day 9."
+
+  - id: q7
+    type: applied
+    section: sec-05-planning-with-ai
+    difficulty: applied
+    text: "A manager reads about the comparison of GPT-4 with a project manager and says: \"The AI found 13 main deliverables, the human only six. So the AI makes better plans, and we can save the project manager.\" Give two objections to the conclusion, and name three things that you would check before you use a plan drafted by AI."
+    sample_answer: "Objections: More deliverables are not a better plan; the AI schedule had 25 activities and no milestones against 175; no responsibilities; one fictitious project, one planner, the authors as judges; the authors recommend AI for first drafts only. Checks: Completeness against scope and PBS, dependencies, roles, float, availability of the team."
+
+  - id: q8
+    type: applied
+    section: sec-05-in-practice
+    difficulty: applied
+    text: "The build of your app is four days late. A team member suggests: \"The date is fixed, so we run the user test in half a day instead of two days.\" Use the case of the Follo Line to respond, and propose two alternatives from the chapter."
+    sample_answer: "On the Follo Line, the time for the project's own tests was squeezed to keep the date, and the line closed eight days after the opening; the review recommends real slack and enough test time when dates slip. Alternatives: Re-plan the sequence, more people on the critical path, a lead or the float of other activities, or less scope as the last option with the sponsor's consent."

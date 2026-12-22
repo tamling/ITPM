@@ -1,0 +1,9 @@
+% BU5300_Lecture5_v1.8.tex: Preconditions for starting a project
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t/\s [count=\i] in {{order\\agreed}/3,{sponsor\\named}/3,{project manager\\appointed}/3,{objectives\\defined}/2,{expected\\results}/3,{constraints\\and boundary}/2,{planned\\resources}/1}{
+      \pgfmathsetmacro{\x}{(\i-1)*1.85}
+      \draw[kgrey,fill=gray!12,rounded corners=2pt] (\x-0.16,-0.01) rectangle (\x+0.16,0.77);
+      \foreach \yy in {0.635,0.38,0.125}{\fill[gray!35] (\x,\yy) circle (0.09);}
+      \ifcase\s\or \fill[riskCrit] (\x,0.635) circle (0.09);\or \fill[riskMod] (\x,0.38) circle (0.09);\or \fill[riskLow] (\x,0.125) circle (0.09);\fi
+      \node[klab,font=\tiny,anchor=north] at (\x,-0.06) {\t};}
+  \end{tikzpicture}

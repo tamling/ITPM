@@ -1,0 +1,15 @@
+% BU5300_Lecture5_v1.8.tex: GPT-4 against a project manager
+\begin{tikzpicture}[font=\scriptsize]
+    \foreach \t/\a/\b/\la/\lb/\mx [count=\i from 0] in {{WBS main deliverables}/13/6/13/6/13,{WBS sub-deliverables}/37/22/37/22/37,{schedule activities}/25/175/25/175/175,{budget in US dollars}/105/258.606/{105\,000}/{258\,606}/258.606}{
+      \pgfmathsetmacro{\x}{\i*3.0}
+      \pgfmathsetmacro{\ha}{0.85*\a/\mx}
+      \pgfmathsetmacro{\hb}{0.85*\b/\mx}
+      \fill[kristiania] (\x,0) rectangle ++(0.8,\ha);
+      \fill[kgrey!55] (\x+1.0,0) rectangle ++(0.8,\hb);
+      \node[ktiny,anchor=south,text=ink] at (\x+0.4,\ha) {\la};
+      \node[ktiny,anchor=south,text=ink] at (\x+1.4,\hb) {\lb};
+      \draw[kgrey] (\x-0.15,0) -- (\x+1.95,0);
+      \node[ktiny,text=ink,anchor=north] at (\x+0.9,-0.04) {\t};}
+    \fill[kristiania] (11.4,0.75) rectangle ++(0.25,0.16); \node[ktiny,anchor=west] at (11.7,0.83) {GPT-4};
+    \fill[kgrey!55] (11.4,0.4) rectangle ++(0.25,0.16); \node[ktiny,anchor=west] at (11.7,0.48) {project manager};
+  \end{tikzpicture}

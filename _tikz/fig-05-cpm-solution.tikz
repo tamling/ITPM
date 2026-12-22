@@ -1,0 +1,19 @@
+% BU5300_Lecture5_v1.8.tex: Solution: Critical path and float
+\begin{tikzpicture}[font=\scriptsize]
+    \cpmnode{B}{0,-0.75}{0}{1}{1}{2}{2}{3}{kgrey}
+    \cpmnode{C}{0,0.75}{1}{2}{3}{3}{2}{5}{kgrey}
+    \cpmnode{A}{2.5,0}{0}{3}{3}{0}{0}{3}{kristiania}
+    \cpmnode{D}{5.0,0.75}{3}{6}{9}{5}{2}{11}{kgrey}
+    \cpmnode{E}{5.0,-0.75}{3}{4}{7}{7}{4}{11}{kgrey}
+    \cpmnode{F}{7.8,0}{11}{2}{13}{11}{0}{13}{kristiania}
+    \cpmnode{G}{10.2,0}{13}{1}{14}{13}{0}{14}{kristiania}
+    \draw[arr,kgrey] (nB.north) -- (nC.south);
+    \draw[arr,kgrey] (nC.east) -- (nD.west);
+    \draw[arr,kgrey] (nB.east) -- (nE.west);
+    \draw[arr,kgrey] (nA) -- (nD);
+    \draw[arr,kgrey] (nA) -- (nE);
+    \draw[arr,very thick] (nA.east) -- node[above,font=\tiny\bfseries,text=kristiania,pos=0.42]{lag 8 days} (nF.west);
+    \draw[arr,kgrey] (nD) -- (nF);
+    \draw[arr,kgrey] (nE) -- (nF);
+    \draw[arr,very thick] (nF.east) -- (nG.west);
+  \end{tikzpicture}

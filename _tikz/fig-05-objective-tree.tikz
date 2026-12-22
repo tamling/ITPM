@@ -1,0 +1,25 @@
+% BU5300_Lecture5_v1.8.tex: From problem to objective
+\begin{tikzpicture}[font=\tiny,
+    pb/.style={draw=kgrey,fill=gray!8,rounded corners=2pt,text width=2.35cm,align=center,inner sep=1.5pt,minimum height=0.4cm,execute at begin node=\hyphenpenalty10000},
+    pc/.style={pb,fill=kgrey,text=white},
+    ob/.style={draw=kristiania,fill=kristiania!8,rounded corners=2pt,text width=2.35cm,align=center,inner sep=1.5pt,minimum height=0.4cm,execute at begin node=\hyphenpenalty10000},
+    oc/.style={ob,fill=kristiania,text=white},
+    up/.style={-{Stealth[length=1.5mm]},kgrey}]
+    \node[pb] (pe) at (-3.4,1.0) {Visitors with disabilities abandon planned routes};
+    \node[pc] (pp) at (-3.4,0.15) {Route information ignores accessibility};
+    \node[pb] (p1) at (-4.70,-0.75) {No data on step-free access and lift status};
+    \node[pb] (p2) at (-2.13,-0.75) {Map without text alternative};
+    \draw[up] (p1.north) -- (pp.south -| p1.north); \draw[up] (p2.north) -- (pp.south -| p2.north); \draw[up] (pp) -- (pe);
+    \node[ob] (oe) at (3.4,1.0) {Visitors with disabilities complete planned routes};
+    \node[oc] (op) at (3.4,0.15) {Routes show accessibility information};
+    \node[ob] (o1) at (2.13,-0.75) {Step-free alternatives and lift status shown};
+    \node[ob] (o2) at (4.70,-0.75) {Text-based route description};
+    \draw[up,kristiania] (o1.north) -- (op.south -| o1.north); \draw[up,kristiania] (o2.north) -- (op.south -| o2.north); \draw[up,kristiania] (op) -- (oe);
+    \node[ktiny] at (0,1.0) {effect $\rightarrow$ end};
+    \draw[arr] (-0.8,0.15) -- (0.8,0.15);
+    \node[ktiny,anchor=south] at (0,0.2) {reword as};
+    \node[ktiny,anchor=north] at (0,0.1) {desired state};
+    \node[ktiny] at (0,-0.75) {cause $\rightarrow$ means};
+    \node[klab,font=\scriptsize\bfseries,rotate=90,text=kgrey] at (-6.15,0.12) {problem tree};
+    \node[klab,font=\scriptsize\bfseries,rotate=90,text=kristiania] at (6.15,0.12) {objective tree};
+  \end{tikzpicture}
